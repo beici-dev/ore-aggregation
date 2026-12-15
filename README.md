@@ -4,7 +4,7 @@
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** v0.8.0 已发布并整合 Phase 1–14；发布后补充 Phase 15（分形/多孔絮体沉降）与 Phase 16（非均一快速路径旅行时间与部分通道化界限），详见 `docs/phase15_report.md`、`docs/phase16_report.md`。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
+**当前状态：** v0.8.0 已发布并整合 Phase 1–14；发布后补充 Phase 15（分形/多孔絮体沉降）、Phase 16（非均一快速路径旅行时间与部分通道化界限）与 Phase 17（$\\alpha$ × 分形维数 × 非均一旅行时间联合筛选），详见 `docs/phase15_report.md`–`docs/phase17_report.md`。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
 
 ## 文件
 
@@ -29,6 +29,7 @@
 - `docs/phase14_report.md`：Phase 14 CCC 经验代理与高盐自然流体稳定性情景
 - `docs/phase15_report.md`：Phase 15 分形/多孔絮体有效密度沉降敏感性
 - `docs/phase16_report.md`：Phase 16 非均一快速路径旅行时间与部分通道化界限
+- `docs/phase17_report.md`：Phase 17 α × 分形维数 × 非均一旅行时间联合筛选
 - `literature/web_evidence_excerpts.json`：网络核验来源的引文摘录（2026-12-16 获取）
 - `literature/fulltext_evidence_excerpts.json`：Phase 12 开放获取全文/作者稿的引文摘录（2026-12-16 获取）
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
@@ -38,7 +39,7 @@
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
 - `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/run_phase14.py`、`src/run_phase15.py`、`src/run_phase16.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`、`src/plot_phase14.py`、`src/plot_phase15.py`、`src/plot_phase16.py`：参数扫描、证据审计与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/run_phase14.py`、`src/run_phase15.py`、`src/run_phase16.py`、`src/run_phase17.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`、`src/plot_phase14.py`、`src/plot_phase15.py`、`src/plot_phase16.py`、`src/plot_phase17.py`：参数扫描、证据审计与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
@@ -171,6 +172,13 @@
 - 两群体部分通道化：达到下游回收率 0.01/0.05/0.10 所需最小快速流比例分别为 0.02244/0.1122/0.2244（0.10 时最高 0.2731），仍以通道内 $10^6$–$10^7$ 倍加速为前提。
 - 图见 `figures/phase16_heterogeneity.png`。
 
+## Phase 17 关键观察（α × 分形维数 × 非均一旅行时间联合）
+
+- 联合扫描 α∈{2.26×10⁻⁴, 0.0181, 0.0705, 0.3, 1}、$D_f$∈{2,3}、$\\sigma_{\\ln T}$∈{0,0.5,1,1.5,2}：最大期望下游回收率 0.10531–0.44554，最优中位 $T_{\\mathrm{eff}}$ 6791.45–923200 s，仍远低于二维 Darcy 时间。
+- 低 α 把最优中位时间推向更长（$D_f=2$、$\\sigma_{\\ln T}=0$ 时 42851→923200 s）；非均一性仍是更大的峰值削减因素。
+- 10 个 $(D_f,\\alpha)$ 组合均能达到 0.01/0.05/0.10 的均匀开放期目标；达到 0.10 所需最小快速流比例 0.22445–0.33395。
+- 最大质量误差 $3.25\\times10^{-7}$；输运扫描 $n_{\\mathrm{bins}}=64$；图见 `figures/phase17_joint_ensemble.png`。
+
 ## 复现
 
 ```bash
@@ -207,6 +215,8 @@ python src/run_phase15.py
 python src/plot_phase15.py
 python src/run_phase16.py
 python src/plot_phase16.py
+python src/run_phase17.py
+python src/plot_phase17.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```

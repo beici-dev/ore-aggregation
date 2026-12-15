@@ -1,0 +1,133 @@
+{
+  "n_open_pass_rows": 310,
+  "alphas": [
+    0.000226,
+    0.0181,
+    0.0705,
+    0.3,
+    1.0
+  ],
+  "Df_values": [
+    2.0,
+    3.0
+  ],
+  "sigma_values": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "union_max_yield_range": [
+    0.10531224494564867,
+    0.4455432791292915
+  ],
+  "union_median_T_eff_range_s": [
+    6791.452043719522,
+    923200.3738975171
+  ],
+  "examples": {
+    "Df2_alpha0.000226_sigma0": {
+      "median_T_eff_s": 923200.3738975171,
+      "expected_downstream_yield": 0.29944954179282945,
+      "expected_retained_fraction": 0.6892914402986862
+    },
+    "Df2_alpha0.000226_sigma1": {
+      "median_T_eff_s": 767361.4893618185,
+      "expected_downstream_yield": 0.16533399656309,
+      "expected_retained_fraction": 0.3677940080448218
+    },
+    "Df2_alpha0.000226_sigma2": {
+      "median_T_eff_s": 436515.83224016655,
+      "expected_downstream_yield": 0.10531224494564867,
+      "expected_retained_fraction": 0.2335120276370807
+    },
+    "Df2_alpha0.0705_sigma0": {
+      "median_T_eff_s": 198897.49113752125,
+      "expected_downstream_yield": 0.336848800371799,
+      "expected_retained_fraction": 0.7444323573529942
+    },
+    "Df2_alpha0.0705_sigma1": {
+      "median_T_eff_s": 165958.6907437563,
+      "expected_downstream_yield": 0.20602311877746476,
+      "expected_retained_fraction": 0.6014707686854344
+    },
+    "Df2_alpha0.0705_sigma2": {
+      "median_T_eff_s": 141253.75446227554,
+      "expected_downstream_yield": 0.12522956534015542,
+      "expected_retained_fraction": 0.43773447203370547
+    },
+    "Df2_alpha1_sigma0": {
+      "median_T_eff_s": 42851.16546669849,
+      "expected_downstream_yield": 0.4455432791292915,
+      "expected_retained_fraction": 0.7062054153185771
+    },
+    "Df2_alpha1_sigma1": {
+      "median_T_eff_s": 42851.16546669849,
+      "expected_downstream_yield": 0.22618554567232074,
+      "expected_retained_fraction": 0.6088613790923602
+    },
+    "Df2_alpha1_sigma2": {
+      "median_T_eff_s": 42851.16546669849,
+      "expected_downstream_yield": 0.13237369929092457,
+      "expected_retained_fraction": 0.5249943176219426
+    },
+    "Df3_alpha0.000226_sigma0": {
+      "median_T_eff_s": 270372.57570749475,
+      "expected_downstream_yield": 0.3310209367292575,
+      "expected_retained_fraction": 0.7737095443975216
+    },
+    "Df3_alpha0.000226_sigma1": {
+      "median_T_eff_s": 229086.76527677747,
+      "expected_downstream_yield": 0.2072719777004836,
+      "expected_retained_fraction": 0.593702162714564
+    },
+    "Df3_alpha0.000226_sigma2": {
+      "median_T_eff_s": 270372.57570749475,
+      "expected_downstream_yield": 0.12502821189622382,
+      "expected_retained_fraction": 0.3860619475877785
+    },
+    "Df3_alpha0.0705_sigma0": {
+      "median_T_eff_s": 23189.744927577387,
+      "expected_downstream_yield": 0.3407908568969561,
+      "expected_retained_fraction": 0.7230347083896111
+    },
+    "Df3_alpha0.0705_sigma1": {
+      "median_T_eff_s": 23189.744927577387,
+      "expected_downstream_yield": 0.20889117335546456,
+      "expected_retained_fraction": 0.6472703556620991
+    },
+    "Df3_alpha0.0705_sigma2": {
+      "median_T_eff_s": 23189.744927577387,
+      "expected_downstream_yield": 0.12699819115146982,
+      "expected_retained_fraction": 0.5801173255318002
+    },
+    "Df3_alpha1_sigma0": {
+      "median_T_eff_s": 6791.452043719522,
+      "expected_downstream_yield": 0.3607374339468413,
+      "expected_retained_fraction": 0.7154807247428356
+    },
+    "Df3_alpha1_sigma1": {
+      "median_T_eff_s": 6791.452043719522,
+      "expected_downstream_yield": 0.21300420556440008,
+      "expected_retained_fraction": 0.6356511865590249
+    },
+    "Df3_alpha1_sigma2": {
+      "median_T_eff_s": 6791.452043719522,
+      "expected_downstream_yield": 0.1282006130576432,
+      "expected_retained_fraction": 0.5812523875466705
+    }
+  },
+  "fastflow_targets_possible_fraction": {
+    "target_0.01_possible_combos": "10/10",
+    "target_0.05_possible_combos": "10/10",
+    "target_0.10_possible_combos": "10/10"
+  },
+  "min_fastflow_fraction_target_0.1_range_possible": [
+    0.2244450868957697,
+    0.33394607786437625
+  ],
+  "max_mass_relative_error": 3.246633519804476e-07,
+  "note": "Joint alpha x fractal-Df x lognormal travel-time screening at Ag 130 C; transport scans at n_bins=64; exploratory and uncalibrated.",
+  "runtime_s": 18.638485193252563
+}
