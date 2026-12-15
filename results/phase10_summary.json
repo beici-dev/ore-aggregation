@@ -1,0 +1,38 @@
+{
+  "n_records_screened": 53,
+  "n_curated_evidence_rows": 16,
+  "n_quote_mismatches": 0,
+  "quote_mismatches": [],
+  "conversions": {
+    "Au_focused_min_mg_per_L": 0.000315146512,
+    "Au_focused_max_mg_per_L": 0.001063619478,
+    "Au_diffuse_mg_per_L": 0.005259007418999999,
+    "model_C0_baseline_mg_per_L": 10.0,
+    "model_C0_lhs_range_mg_per_L": [
+      1.0,
+      100.0
+    ],
+    "ratio_baseline_to_Au_focused_max": 9401.858659831725,
+    "ratio_baseline_to_Au_focused_min": 31731.272976932076,
+    "note": "Conversion uses Au molar mass 196.96657 g/mol; only valid if C0 is interpreted as Au mass."
+  },
+  "flow_rate_bound": {
+    "v_max_m_per_s": 0.1,
+    "source_doi": "10.1038/s41467-025-57740-7",
+    "open_best_max_path_m": 445.2760178177777,
+    "open_window_upper_max_path_m": 1254.958328319032,
+    "local_best_max_path_m": 141.4213562373095,
+    "regional_path_m": 8000.0,
+    "regional_min_transit_at_vmax_s": 80000.0,
+    "regional_transit_over_open_window_upper": 6.374713661381642
+  },
+  "evidence_gaps": [
+    "No quantitative zeta-potential / surface potential or ionic strength table in screened abstracts for Au-Ag-S particles.",
+    "No aggregation rate constants or attachment efficiencies in screened abstracts.",
+    "No quantitative fault-valve period, open duration or duty cycle in screened abstracts.",
+    "No direct measurement of channelized fracture-core velocity or effective fast-path length; <0.1 m/s is an upper bound from a numerical study abstract.",
+    "No full-text extraction yet; all quotes are abstract-level and cannot substitute for calibrated experiments."
+  ],
+  "note": "Abstract-level evidence audit only; all external claims are quoted verbatim from the local OpenAlex screening records. This is not an independent experimental validation.",
+  "runtime_s": 0.008656740188598633
+}

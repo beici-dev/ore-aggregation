@@ -1,0 +1,9 @@
+case,description,T_eff_s,v_max_m_per_s,max_path_length_m,max_path_length_km
+open_pass_best_T_eff,Phase 7 open-pass optimum,4452.760178177777,0.1,445.2760178177777,0.4452760178177777
+open_pass_window_lower,Phase 7 yield>0.1 lower T_eff,1579.8989302635573,0.1,157.98989302635573,0.15798989302635574
+open_pass_window_upper,Phase 7 yield>0.1 upper T_eff,12549.583283190319,0.1,1254.958328319032,1.254958328319032
+local_valve_best_T_eff,Phase 7 local-valve optimum,1414.213562373095,0.1,141.4213562373095,0.1414213562373095
+lhs_median_T_eff,Phase 9 LHS median,14224.483193588268,0.1,1422.448319358827,1.4224483193588269
+lhs_q05_T_eff,Phase 9 LHS 5%,2692.5536528738476,0.1,269.2553652873848,0.2692553652873848
+lhs_q95_T_eff,Phase 9 LHS 95%,99975.13818663897,0.1,9997.513818663898,9.997513818663897
+regional_8km_at_vmax,2-D Darcy path length at reported v_max,80000.0,0.1,8000.0,8.0

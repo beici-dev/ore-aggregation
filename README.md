@@ -1,10 +1,10 @@
 # 物以类聚：流体中成矿微粒的聚集—输运—定位—放大机制
 
-**Project AGGREGATE**（Phase 9）
+**Project AGGREGATE**（Phase 10）
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** 已建立 Phase 1–9 的可复现探索性模型链：分段聚集、1D 流动—沉降、DLVO 筛选、DLVO—输运耦合可行域、周期性流动（断层阀运动学代理）、二维 Darcy 断层阀离线耦合与绝对时间尺度约束、三类候选桥接机制检验、单因素敏感性，以及高分辨率收敛与 64 样本联合 LHS 不确定性审计；结果仍是探索性模型约束，不是自然发现，也未经过外部评审。
+**当前状态：** 已建立 Phase 1–10 的可复现探索性模型链：分段聚集、1D 流动—沉降、DLVO 筛选、DLVO—输运耦合可行域、周期性流动（断层阀运动学代理）、二维 Darcy 断层阀离线耦合与绝对时间尺度约束、三类候选桥接机制检验、单因素敏感性、高分辨率收敛与联合 LHS 不确定性审计，以及摘要级文献证据与模型参数对照；结果仍是探索性模型约束，不是自然发现，也未经过外部评审。
 
 ## 文件
 
@@ -12,7 +12,7 @@
 - `RESEARCH_PLAN.md`：12 个月路线图
 - `PROPOSAL.md`：一页中文提案
 - `MANUSCRIPT.md`：v0.1 工作论文（方法、结果、局限；编号数字可经 `src/audit_manuscript.py` 追溯到 `results/`）
-- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 9 幅图）
+- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 10 幅图）
 - `docs/phase1_report.md`：Phase 1 模型、结果与局限
 - `docs/phase2_report.md`：Phase 2 1D 流动—聚集—沉降结果与局限
 - `docs/phase3_dlvo_report.md`：Phase 3 DLVO 筛选与流体化学约束
@@ -22,6 +22,7 @@
 - `docs/phase7_report.md`：Phase 7 跨越尺度差距的候选机制检验与求解器回归验证
 - `docs/phase8_report.md`：Phase 8 单因素参数敏感性与分箱分辨率审计
 - `docs/phase9_report.md`：Phase 9 高分辨率收敛与联合 LHS 不确定性审计
+- `docs/phase10_report.md`：Phase 10 文献证据约束审计与模型参数对照
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
 - `literature/evidence_notes.md`：初步证据笔记（天然 Au/Ag 微粒与聚集线索）
 - `src/aggregation.py`：分段 Smoluchowski 模型（Brownian + shear + differential settling）
@@ -29,7 +30,7 @@
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
 - `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`：参数扫描与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`：参数扫描、证据审计与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
@@ -108,6 +109,14 @@
 - 64 样本联合 LHS（$\\alpha$ 0.01–1、$C_0$ 1–100 mg/L、$H$ 0.1–10 mm、$G_{\\mathrm{mean}}$ 10–1000 s$^{-1}$、$f$ 0.04–0.16，种子 20261215）：最优 $T_{\\mathrm{eff}}$ 中位 14224.5 s；最大回收率 5/50/95% 分位 0.3253/0.3455/0.4856；所需加速因子下界 5/50/95% 分位 $1.6128\\times10^{5}$/$1.1219\\times10^{6}$/$5.9281\\times10^{6}$；98.4% 样本的加速下界 $>10^{5}$，53.1% $>10^{6}$。
 - 最大质量守恒误差 $6.54\\times10^{-7}$；图见 `figures/phase9_uq.png`。
 
+## Phase 10 关键观察
+
+- 对 53 条 OpenAlex 筛选记录整理出 16 条摘要级证据行，逐字引文校验 0 条不匹配；全部仅为摘要证据，不是全文/实验标定。
+- 黑烟囱高温聚焦流总 Au 1.6–5.4 nM 换算为 $3.15\\times10^{-4}$–$1.06\\times10^{-3}$ mg/L，250°C 弥散流 26.7 nM 为 $5.26\\times10^{-3}$ mg/L；模型基准 $C_0=10$ mg/L 若解释为 Au 质量浓度则比观测高 $9.40\\times10^{3}$–$3.17\\times10^{4}$ 倍。$C_0$ 只能解释为总悬浮颗粒/脉石负载或 Ag 主导体系，这是关键未标定项。
+- 摘要报道的流体流速上界 $<0.1$ m/s 给出：Phase 7 开放期最优最大路径长度 445.3 m，回收率 $>0.1$ 窗口对应 158.0–1255.0 m，局部阀最优 141.4 m，LHS 中位 1422.45 m；8 km 区域路径即使以 0.1 m/s 也至少需 80000 s，超过窗口上界 12549.6 s 约 6.375 倍。
+- 证据缺口：摘要中无 ζ 电位/离子强度、聚集速率/α、天然断层阀定量周期与占空比、通道化流速/路径长度直接测量；尚无全文核对与独立实验。
+- 图见 `figures/phase10_evidence.png`。
+
 ## 复现
 
 ```bash
@@ -130,6 +139,8 @@ python src/run_phase8.py
 python src/plot_phase8.py
 python src/run_phase9.py
 python src/plot_phase9.py
+python src/run_phase10.py
+python src/plot_phase10.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```
@@ -138,7 +149,7 @@ python src/audit_manuscript.py
 
 ## 下一步
 
-1. 完成 30–50 篇核心文献的全文筛选与参数提取（含 Au–Ag–S 体系的实验约束）；
+1. 完成 30–50 篇核心文献的全文筛选与参数提取，优先核对 $C_0$ 的物理含义（总颗粒/脉石负载 vs Au/Ag 质量浓度）；
 2. 用实验 ξ 电位/聚集数据标定 DLVO 与 $\alpha$，替换示例参数并做基于观测分布的概率不确定性传播；
-3. 对 Phase 7 三类桥接机制分别寻找独立观测/实验判据：通道化倍率、局部快速阀周期、再悬浮/沉降抑制与下游触发沉积；
+3. 对 Phase 7/10 的桥接与观测判据做独立检验：局部快速路径长度（约 $10^2$–$10^3$ m）、通道化流速、局部阀周期、再悬浮/截留高度；
 4. 采用 ≥192 分箱或自适应离散并升级为裂隙尺度流动—颗粒输运—局部沉积触发模型；在外部验证前保持工作论文与探索性结果定位，不将模型结果表述为已证实的成矿机制。
