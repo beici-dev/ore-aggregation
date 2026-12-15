@@ -1,0 +1,33 @@
+anchor_id,gap_ids,quantity,value_min,value_max,unit,source,note
+A01,G1,classical_DLVO_upper_limit_NaCl,0.2,0.2,mol/L,results/phase13_summary.json,Barton 2019 probable upper limit for DLVO applicability
+A02,G1,poshan_early_max_salinity,0.9195889761837274,0.9195889761837274,mol/kg,results/phase13_summary.json,5.1 wt% NaCl equivalent conversion
+A03,G1,elhilo_salinity_range,2.7624946240662176,3.9358709808864,mol/kg,results/phase13_summary.json,13.9-18.7 wt% NaCl equivalent conversion
+A04,"G1,G3",ccc_anchor_roomT_citrate_AuNP_NaNO3,0.075,0.075,mol/L,results/phase14_summary.json,Pamies 2014 room-temperature analogue; not Ag2S calibration
+A05,"G1,G3",phase14_natural_scenario_alpha_p4_ST1,0.00022596013614666101,0.9999998681495607,1,results/phase14_summary.json,"silica_factor 1-100, three natural salinity cases, p=4, S_T=1"
+A06,"G1,G3",phase14_alpha_at_silica_factor100_p4_ST1,0.00022596013614666101,0.0704967768431653,1,results/phase14_summary.json,Poshan early / El Hilo low / El Hilo high at S_silica=100
+A07,G2,phase15_fractal_dimension_scan,2.0,3.0,1,results/phase15_summary.json,effective-density settling proxy only
+A08,G2,settling_velocity_at_r_1um_Df2_Df3,3.236021308445249e-07,6.47204261689049e-05,m/s,results/phase15_settling_scaling.csv,Df=2 vs Df=3 endpoints
+A09,G2,effective_density_at_r_1um_Df2_Df3,965.33,7200.0,kg/m3,results/phase15_settling_scaling.csv,Df=2 vs Df=3 endpoints
+A10,"G2,G8",aggregation_gt1um_10mgL_Df2_to_Df3,0.0012314008692019037,0.003098567202806053,mass_fraction,results/phase15_summary.json,"C0=10 mg/L, 1800 s, G=100 s^-1, alpha=1, compact mass grid"
+A11,"G2,G8",aggregation_gt1um_30mgL_compact,0.2753869513999614,0.2753869513999614,mass_fraction,results/phase13_summary.json,"C0=30 mg/L, 1800 s, G=100 s^-1, alpha=1"
+A12,"G2,G4",steady_transport_max_yield_Df2_to_Df3,0.32309372938450837,0.3405506950172521,downstream_half_yield,results/phase15_summary.json,best transit time 630.96-10000 s
+A13,G4,open_pass_T_eff_optima_Df2_to_Df3,6791.4520437195215,42851.16546669848,s,results/phase15_fractal_open_pass_optima.csv,Df=3 to Df=2 endpoints
+A14,G4,phase15_open_pass_acceleration_range,372419.1065777029,46996114.10399068,factor,results/phase15_summary.json,relative to Phase 6 2-D mean-flux mapping
+A15,G4,phase16_ensemble_yield_range,0.1285174548831277,0.44565243867668175,downstream_half_yield,results/phase16_summary.json,"lognormal sigma_ln 0-2, Df 2-3"
+A16,G4,phase16_ensemble_T_eff_range,6791.4520437195215,58210.321777087214,s,results/phase16_summary.json,optimal median T_eff
+A17,"G1,G4",phase17_joint_yield_range,0.10531224494564867,0.4455432791292915,downstream_half_yield,results/phase17_summary.json,alpha x Df x sigma_ln
+A18,"G1,G4",phase17_joint_optimal_T_eff_range,6791.452043719522,923200.3738975171,s,results/phase17_summary.json,"alpha in {2.26e-4,...,1}, Df 2-3, sigma_ln 0-2"
+A19,"G4,G5",phase6_2D_Darcy_meanflux_transit_range,15958592758.921165,319171855178.42334,s,results/phase6_transit_mapping.csv,"porosity 0.005-0.1, L=8000 m"
+A20,G4,derived_acceleration_phase17_T_eff_vs_Darcy,17286.163665151096,46996114.103990674,factor,results/phase18_summary.json,computed as T2D_min/phase17_T_eff_max and T2D_max/phase17_T_eff_min
+A21,G4,derived_T_eff_over_Darcy_ratio,2.1278355010102527e-08,5.7849735740730026e-05,1,results/phase18_summary.json,phase17 optimal T_eff divided by phase6 2-D Darcy T
+A22,"G4,G5",phase6_fault_valve_period,1168.3812499994992,1168.3812499994992,yr,results/phase6_summary.json,2-D single-phase transient Darcy model value; not natural measurement
+A23,"G4,G5",phase6_fault_valve_open_duration,93.10000000034825,93.10000000034825,yr,results/phase6_summary.json,2-D model value
+A24,G5,phase6_fault_valve_duty,0.07968392076727052,0.07968392076727052,1,results/phase6_summary.json,2-D model value
+A25,G5,bhuyan_2026_modelled_rupture_interval,58.3,147.6,yr,literature/web_evidence_excerpts.json,model result reported in source; not natural measurement
+A26,"G4,G6",phase6_capture_height,0.001,0.001,m,results/phase6_summary.json,model assumption H=1 mm
+A27,"G2,G4,G6",phase6_shear_rate_assumption,100.0,100.0,1/s,results/phase6_summary.json,model assumption G=100 s^-1
+A28,G4,phase17_fastflow_fraction_target_0.10,0.2244450868957697,0.33394607786437625,flow_fraction,results/phase17_joint_fastflow_fraction.csv,"two-population bound; all 10 (Df,alpha) combinations possible"
+A29,G8,model_C0_baseline,10.0,10.0,mg/L,results/phase6_summary.json,baseline
+A30,G8,model_C0_LHS_range,1.0,100.0,mg/L,results/phase10_summary.json,LHS range
+A31,"G1,G8",natural_fluid_Ag_range_upper_bound,,30.0,mg/L_approx_ppm,results/phase12_parameter_table.csv,verified excerpt says ppb to <30 ppm; lower bound not resolved
+A32,G3,colloidal_silica_stabilization_AuNP_range,0.5,1.5,wt_percent,literature/web_evidence_excerpts.json,Liu 2019 analogue experiment; not Ag2S

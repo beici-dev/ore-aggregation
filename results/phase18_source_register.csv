@@ -1,0 +1,10 @@
+source_id,title,year,doi,source_type,n_saved_excerpts,used_in_gaps
+ag2024,The hyper-enrichment of silver through the aggregation of silver sulfide nanoparticles,2024,10.1038/s41467-024-54726-9,open_access_article_HTML,12,G1;G2;G7;G8
+au2025,Transient non-soluble noble metal transport in hydrothermal ore systems,2025,10.1038/s41467-025-57740-7,open_access_article_HTML,8,G4;G6;G8
+elhilo2023,Nanomaterial accumulation in boiling brines enhances epithermal bonanzas,2023,10.1038/s41598-023-41756-4,open_access_article_HTML,9,G2;G7;G8
+saunders2017,Formation and Aggregation of Gold (Electrum) Nanoparticles in Epithermal Ores,2017,10.3390/min7090163,open_access_article_HTML,4,G6
+saunders2012,Textural Evidence of Episodic Introduction of Metallic Nanoparticles into Bonanza Epithermal Ores,2012,10.3390/min2030228,open_access_article_HTML,7,G5;G6
+pamies2014,Aggregation behaviour of gold nanoparticles in saline aqueous media,2014,10.1007/s11051-014-2376-4,author_repository_PDF_text_extracted,5,G1
+liu2019,Colloidal gold in sulphur and citrate-bearing hydrothermal fluids: An experimental study,2019,10.1016/j.oregeorev.2019.103142,abstract_via_SemanticScholar_API,1,G3
+barton2019,The effects of temperature and pressure on the stability of mineral colloids,2019,10.2475/09.2019.01,publisher_PDF_text_extracted_locally,7,G1;G3
+bhuyan2026,A numerical appraisal of the ‘fault-valve’ model of origin of lode-type gold deposits,2026,10.1038/s41598-026-36077-1,open_access_article_page_accessed_via_webfetch,5,G5

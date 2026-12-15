@@ -1,0 +1,81 @@
+{
+  "n_sources": 9,
+  "n_saved_excerpts": 58,
+  "n_gaps": 8,
+  "n_protocols": 8,
+  "n_falsification_criteria": 10,
+  "n_quote_checks": 26,
+  "n_quote_mismatches": 0,
+  "all_protocols_not_started": true,
+  "priorities": {
+    "P1": 3,
+    "P2": 3,
+    "P3": 2
+  },
+  "model_anchors": {
+    "dlvo_upper_limit_M": 0.2,
+    "poshan_early_salinity_mol_per_kg": 0.9195889761837274,
+    "elhilo_salinity_mol_per_kg": [
+      2.7624946240662176,
+      3.9358709808864
+    ],
+    "phase14_ccc_anchor_M": 0.075,
+    "phase14_alpha_scenario_range": [
+      0.00022596013614666101,
+      0.9999998681495607
+    ],
+    "phase15_Df_range": [
+      2.0,
+      3.0
+    ],
+    "phase15_settling_1um_m_per_s": [
+      3.236021308445249e-07,
+      6.47204261689049e-05
+    ],
+    "phase15_gt1um_10mgL_range": [
+      0.0012314008692019037,
+      0.003098567202806053
+    ],
+    "phase13_gt1um_30mgL_compact": 0.2753869513999614,
+    "phase17_joint_yield_range": [
+      0.10531224494564867,
+      0.4455432791292915
+    ],
+    "phase17_joint_T_eff_range_s": [
+      6791.452043719522,
+      923200.3738975171
+    ],
+    "phase6_T2D_range_s": [
+      15958592758.921165,
+      319171855178.42334
+    ],
+    "derived_acceleration_range": [
+      17286.163665151096,
+      46996114.103990674
+    ],
+    "derived_T_eff_over_Darcy_ratio_range": [
+      2.1278355010102527e-08,
+      5.7849735740730026e-05
+    ],
+    "phase17_fastflow_fraction_target_0.10_range": [
+      0.2244450868957697,
+      0.33394607786437625
+    ],
+    "phase6_period_yr": 1168.3812499994992,
+    "phase6_open_duration_yr": 93.10000000034825,
+    "phase6_duty": 0.07968392076727052,
+    "bhuyan_period_range_yr": [
+      58.3,
+      147.6
+    ],
+    "model_C0_baseline_mg_L": 10.0,
+    "model_C0_LHS_range_mg_L": [
+      1.0,
+      100.0
+    ],
+    "capture_H_m": 0.001,
+    "G_mean_per_s": 100.0
+  },
+  "note": "Evidence-gap matrix and pre-registered validation protocol compiled from verified saved excerpts and saved results; no new experiments, citations or measurements; all protocols not started.",
+  "runtime_s": 0.0
+}
