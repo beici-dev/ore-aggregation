@@ -1,0 +1,9 @@
+sigma_sample_over_sigma_analytical,n_per_group,power,min_detectable_offset_over_sigma_analytical,note
+0.0,5,0.8,1.7719,extra sample/pathway heterogeneity inflates required offset
+0.0,10,0.8,1.2529,extra sample/pathway heterogeneity inflates required offset
+0.5,5,0.8,1.981,extra sample/pathway heterogeneity inflates required offset
+0.5,10,0.8,1.4008,extra sample/pathway heterogeneity inflates required offset
+1.0,5,0.8,2.5058,extra sample/pathway heterogeneity inflates required offset
+1.0,10,0.8,1.7719,extra sample/pathway heterogeneity inflates required offset
+2.0,5,0.8,3.962,extra sample/pathway heterogeneity inflates required offset
+2.0,10,0.8,2.8016,extra sample/pathway heterogeneity inflates required offset

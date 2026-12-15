@@ -1,0 +1,13 @@
+alpha_two_sided,power,n_per_group,z_critical,z_power,min_detectable_difference_over_sigma,formula
+0.05,0.8,3,1.959964,0.841621,2.2875,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.8,5,1.959964,0.841621,1.7719,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.8,8,1.959964,0.841621,1.4008,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.8,10,1.959964,0.841621,1.2529,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.8,15,1.959964,0.841621,1.023,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.8,20,1.959964,0.841621,0.8859,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.9,3,1.959964,1.281552,2.6467,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.9,5,1.959964,1.281552,2.0501,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.9,8,1.959964,1.281552,1.6208,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.9,10,1.959964,1.281552,1.4496,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.9,15,1.959964,1.281552,1.1836,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)
+0.05,0.9,20,1.959964,1.281552,1.0251,MDS/sigma = (z_{1-alpha/2}+z_power)*sqrt(2/n)

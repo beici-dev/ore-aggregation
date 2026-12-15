@@ -33,6 +33,7 @@
 - `docs/phase18_validation_protocol.md`：Phase 18 证据缺口矩阵与预注册验证方案（无新实验）
 - `docs/phase19_research_opportunities.md`：Phase 19 独立论文级科研机会组合（8 个方向，含快速新颖性筛选）
 - `docs/phase20_isotope_sediment_opportunities.md`：Phase 20 面向同位素地球化学+沉积学+矿床学的 7 个定制独立论文方向
+- `docs/phase21_t3_detection_design.md`：Phase 21 T3 颗粒附着碳酸盐团簇同位素的检测功效与分阶段实验设计（无新测量）
 - `literature/web_evidence_excerpts.json`：网络核验来源的引文摘录（2026-12-16 获取）
 - `literature/fulltext_evidence_excerpts.json`：Phase 12 开放获取全文/作者稿的引文摘录（2026-12-16 获取）
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
@@ -42,7 +43,7 @@
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
 - `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/run_phase14.py`、`src/run_phase15.py`、`src/run_phase16.py`、`src/run_phase17.py`、`src/run_phase18.py`、`src/run_phase19.py`、`src/run_phase20.py`、`src/screen_phase19.py`、`src/screen_phase20.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`、`src/plot_phase14.py`、`src/plot_phase15.py`、`src/plot_phase16.py`、`src/plot_phase17.py`、`src/plot_phase18.py`、`src/plot_phase19.py`、`src/plot_phase20.py`：参数扫描、证据审计与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/run_phase14.py`、`src/run_phase15.py`、`src/run_phase16.py`、`src/run_phase17.py`、`src/run_phase18.py`、`src/run_phase19.py`、`src/run_phase20.py`、`src/run_phase21.py`、`src/screen_phase19.py`、`src/screen_phase20.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`、`src/plot_phase14.py`、`src/plot_phase15.py`、`src/plot_phase16.py`、`src/plot_phase17.py`、`src/plot_phase18.py`、`src/plot_phase19.py`、`src/plot_phase20.py`、`src/plot_phase21.py`：参数扫描、证据审计与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
@@ -205,6 +206,14 @@
 - 近端试点：T3、T1、T5、T6；高风险高回报：T2、T4、T7。
 - 图见 `figures/phase20_isotope_sediment_opportunities.png`；详见 `docs/phase20_isotope_sediment_opportunities.md`。
 
+## Phase 21 关键观察（T3 检测功效与预注册设计）
+
+- 针对 Phase 20 近端方向 T3（颗粒附着碳酸盐团簇同位素）做统计功效/实验设计：无新测量，所有精度情景均标为假设。
+- 两组比较、双侧 α=0.05：每组 n=3/5/10 时，功效 0.8 的最小可检测差异为 2.2875σ/1.7719σ/1.2529σ；功效 0.9 为 2.6467σ/2.0501σ/1.4496σ。
+- 样品异质性会抬高门槛：n=5、功效 0.8 时，若样品/分析标准差比 r=1，则所需倍数从 1.7719σ 增至 2.5058σ。
+- 预注册分阶段设计 D1–D6：D1 测分析精度 σ；D2/D3 在 25/50 °C 比较经典 vs ACC→颗粒附着方解石；D4 混合线性校准；D5 天然沉积档案筛查；D6 决策门。
+- 条件性假设 σ 情景、功效表与设计矩阵见 `results/phase21_*.csv/json`；图见 `figures/phase21_t3_detection_design.png`；详见 `docs/phase21_t3_detection_design.md`。
+
 ## 复现
 
 ```bash
@@ -251,6 +260,8 @@ python src/plot_phase19.py
 python src/screen_phase20.py   # 可选：联网重新查询 Crossref
 python src/run_phase20.py
 python src/plot_phase20.py
+python src/run_phase21.py
+python src/plot_phase21.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```

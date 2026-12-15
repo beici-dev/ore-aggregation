@@ -1,0 +1,55 @@
+{
+  "candidate": "T3 clumped-isotope and trace-element biases of particle-attachment carbonate growth",
+  "phase20_reference": "results/phase20_opportunity_portfolio.csv (idea_id T3)",
+  "analysis_type": "statistical design / detection-power analysis only; no new measurements",
+  "no_new_measurements": true,
+  "assumptions": {
+    "test": "two-sided two-group normal approximation (equal n per group)",
+    "alpha": 0.05,
+    "powers": [
+      0.8,
+      0.9
+    ],
+    "n_per_group_grid": [
+      3,
+      5,
+      8,
+      10,
+      15,
+      20
+    ],
+    "per_measurement_sd": "sigma_analytical (to be measured in D1) or conditional scenario",
+    "formula_mds": "MDS = (z_{1-alpha/2}+z_power)*sigma*sqrt(2/n)",
+    "formula_power": "power = Phi(delta/(sigma*sqrt(2/n)) - z_{1-alpha/2})",
+    "heterogeneity_extension": "sigma_total = sigma_analytical*sqrt(1+r^2), r=sigma_sample/sigma_analytical"
+  },
+  "key_multipliers": {
+    "n3_power80": 2.2875,
+    "n3_power90": 2.6467,
+    "n5_power80": 1.7719,
+    "n5_power90": 2.0501,
+    "n10_power80": 1.2529,
+    "n10_power90": 1.4496
+  },
+  "scenario_sigma_permil": [
+    0.01,
+    0.02,
+    0.03
+  ],
+  "scenario_label": "hypothetical precision scenarios only; not measured laboratory precision",
+  "design_steps": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+  ],
+  "decision_gate": "Measure D1 sigma first; compute MDS for planned n; pathway effect must exceed MDS with 95% CI excluding 0; natural archive must exceed MDS adjusted for sample heterogeneity and pass diagenesis screening.",
+  "limitations": [
+    "No measurements were made; sigma values and offsets are conditional scenarios, not data.",
+    "Normal approximation ignores non-normal errors, heteroscedasticity and multiple-testing corrections.",
+    "Statistical detectability does not establish a geochemical mechanism or publication-level novelty.",
+    "Natural carbonate heterogeneity and diagenesis may dominate and require separate variance estimates (D5)."
+  ]
+}
