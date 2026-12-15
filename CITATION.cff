@@ -5,6 +5,11 @@ authors:
   - name: "beici-dev"
 version: "0.7.0"
 date-released: "2026-12-16"
+doi: "10.5281/zenodo.25247591"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25247591"
+    description: "This release (preprint)"
 url: "https://github.com/beici-dev/ore-aggregation"
 license: MIT
 keywords:
