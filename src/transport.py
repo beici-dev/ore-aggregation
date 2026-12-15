@@ -37,13 +37,14 @@ class PlugFlowTransport:
         dD_dxi = self.T * float(np.sum(dep_dw))
         return np.r_[dw_dxi, dD_dxi]
 
-    def simulate(self, n_out: int = 121):
+    def simulate(self, n_out: int = 121, method: str = "BDF",
+                 rtol: float = 1e-7, atol: float = 1e-11, max_step: float = float("inf")):
         w0 = np.zeros(self.n_bins)
         w0[0] = 1.0
         state0 = np.r_[w0, 0.0]
         xis = np.linspace(0.0, 1.0, n_out)
-        sol = solve_ivp(self.rhs, (0.0, 1.0), state0, method="BDF",
-                        t_eval=xis, rtol=1e-7, atol=1e-11)
+        sol = solve_ivp(self.rhs, (0.0, 1.0), state0, method=method,
+                        t_eval=xis, rtol=rtol, atol=atol, max_step=max_step)
         if not sol.success:
             raise RuntimeError(sol.message)
         return xis, sol.y
@@ -55,7 +56,8 @@ class PlugFlowTransport:
         mass_err = abs(D_end + flow_mass_end - 1.0)
         idx_half = int(np.argmin(np.abs(xis - 0.5)))
         D_half = float(states[-1, idx_half])
-        downstream = float((D_end - D_half) / D_end) if D_end > 1e-15 else 0.0
+        downstream = (float((D_end - D_half) / D_end) if D_end > 1e-15 else 0.0)
+        downstream = float(min(1.0, max(0.0, downstream)))
         local = np.diff(states[-1])
         peak_idx = int(np.argmax(local))
         peak_xi = float((xis[peak_idx] + xis[peak_idx + 1]) / 2.0)
@@ -85,10 +87,12 @@ class PlugFlowTransport:
 
 
 def run_transport(alpha: float, G: float, C0: float, transit_s: float,
-                  capture_H_m: float = 1e-3, n_bins: int = 48, r_max: float = 1e-3):
+                  capture_H_m: float = 1e-3, n_bins: int = 48, r_max: float = 1e-3,
+                  method: str = "BDF", rtol: float = 1e-7, atol: float = 1e-11,
+                  max_step: float = float("inf")):
     p = ModelParams(alpha=alpha, G=G, C0=C0, n_bins=n_bins, r_max=r_max)
     tr = PlugFlowTransport(p, transit_s=transit_s, capture_H_m=capture_H_m)
-    xis, states = tr.simulate()
+    xis, states = tr.simulate(method=method, rtol=rtol, atol=atol, max_step=max_step)
     out = tr.metrics(xis, states)
     out.update({"alpha": alpha, "G": G, "C0_mg_L": C0 * 1000.0,
                 "transit_s": transit_s, "capture_H_m": capture_H_m})

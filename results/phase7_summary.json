@@ -1,0 +1,49 @@
+{
+  "duty_2d": 0.07968392076727052,
+  "period_2d_s": 36871308134.98419,
+  "G_open_per_s": 1254.958328319032,
+  "open_pass_best": {
+    "value": 0.3650520400771303,
+    "t_open_s": 354.8133892335753,
+    "T_eff_s": 4452.760178177777,
+    "retained_fraction": 0.6796604664287867,
+    "downstream_half_fraction_of_deposit": 0.5371094217017839
+  },
+  "open_pass_yield_gt_0.1_T_eff_range_s": [
+    1579.8989302635573,
+    12549.583283190319
+  ],
+  "acceleration_factor_at_open_best_min": 3583977.6049766894,
+  "acceleration_factor_at_open_best_max": 71679552.0995338,
+  "local_valve_best": {
+    "value": 0.4641348362734923,
+    "T_eff_s": 1414.213562373095,
+    "period_s": 1414.213562373095,
+    "retained_fraction": 0.9719292859215796,
+    "downstream_half_fraction_of_deposit": 0.4775397171342578
+  },
+  "local_valve_period_reduction_vs_2d": 26071952.013466034,
+  "local_valve_yield_gt_0.1_T_eff_range_s": [
+    155.50791539731856,
+    8270.371084000279
+  ],
+  "local_alpha_0.1_at_T1000": 0.3048837442471341,
+  "local_alpha_0.3_at_T1000": 0.39903991952211076,
+  "capture_height": {
+    "max_H_tested_m": 1.0,
+    "max_share_across_rows": 3.352873532733789e-14,
+    "min_retained_fraction": 1.0000000002381921,
+    "max_outlet_median_radius_um": 999.9999999999974,
+    "max_settling_displacement_m": 12292372049104.951
+  },
+  "solver_check_max_yield_or_share_diff": 8.055326627953718e-09,
+  "bdf_diagnostic_at_sensitive_point": {
+    "t_open_s": 177.82794100389228,
+    "retained_fraction": 0.3890255970399218,
+    "downstream_half_yield": 0.2115457810112513,
+    "mass_relative_error": 0.07334356670931719
+  },
+  "max_mass_error": 1.2290281822480154e-05,
+  "note": "Bridge-mechanism screening from Phase 6 scale gap. Channelized open-pass and local-valve runs are reduced 1-D models; capture-height test uses the steady 1-D transport at 2-D-derived T. All illustrative, uncalibrated.",
+  "runtime_s": 60.196423292160034
+}

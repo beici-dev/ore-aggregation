@@ -20,3 +20,15 @@ def test_transport_mass_conservation_with_aggregation():
     assert out["mass_relative_error"] < 1e-5
     assert out["retained_fraction"] > 0.0
     assert 0.0 <= out["retained_fraction"] <= 1.0
+
+
+def test_lsoda_robust_at_high_shear_transition():
+    # Regression for a sharp transition where default BDF stalled with ~7% mass
+    # error at t_open=5*sqrt(1264) ~ 177.8 s and G_open ~ 1255 s^-1.
+    G_open = 100.0 / 0.07968392076727052
+    out, _, _, _ = tr.run_transport(
+        alpha=1.0, G=G_open, C0=1e-2, transit_s=177.82794100389228,
+        capture_H_m=1e-3, n_bins=48, method="LSODA")
+    assert out["mass_relative_error"] < 1e-8
+    assert 0.0 <= out["downstream_half_fraction_of_deposit"] <= 1.0
+    assert abs(out["retained_fraction"] - 0.3157) < 1e-3
