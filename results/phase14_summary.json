@@ -1,0 +1,95 @@
+{
+  "ccc_base_M_NaNO3": 0.075,
+  "proxy_model": "alpha = 1 / (1 + (CCC*silica_factor*temp_factor / I)^p)",
+  "proxy_validation": {
+    "I_0.02M_alpha_p4": 0.005031347654330693,
+    "I_0.075M_alpha_p4": 0.5,
+    "I_0.1M_alpha_p4": 0.7596439169139467,
+    "I_1.0M_alpha_p4": 0.9999683603760974
+  },
+  "natural_scenarios_temp_factor1_p4": [
+    {
+      "salinity_case": "Poshan_early_max",
+      "silica_factor": 1.0,
+      "alpha": 0.9999557563637872,
+      "approx_max_transport_yield": 0.33713269176779564
+    },
+    {
+      "salinity_case": "Poshan_early_max",
+      "silica_factor": 10.0,
+      "alpha": 0.6932620773121899,
+      "approx_max_transport_yield": 0.3367827331385177
+    },
+    {
+      "salinity_case": "Poshan_early_max",
+      "silica_factor": 50.0,
+      "alpha": 0.003603149655545718,
+      "approx_max_transport_yield": 0.3342595905504616
+    },
+    {
+      "salinity_case": "Poshan_early_max",
+      "silica_factor": 100.0,
+      "alpha": 0.00022596013614666101,
+      "approx_max_transport_yield": 0.33387571241644126
+    },
+    {
+      "salinity_case": "ElHilo_low",
+      "silica_factor": 1.0,
+      "alpha": 0.9999994567008176,
+      "approx_max_transport_yield": 0.337132733519175
+    },
+    {
+      "salinity_case": "ElHilo_low",
+      "silica_factor": 10.0,
+      "alpha": 0.9945963631551435,
+      "approx_max_transport_yield": 0.3371275575109725
+    },
+    {
+      "salinity_case": "ElHilo_low",
+      "silica_factor": 50.0,
+      "alpha": 0.2274991025942625,
+      "approx_max_transport_yield": 0.33571818927123
+    },
+    {
+      "salinity_case": "ElHilo_low",
+      "silica_factor": 100.0,
+      "alpha": 0.01807339497968121,
+      "approx_max_transport_yield": 0.33450706931108304
+    },
+    {
+      "salinity_case": "ElHilo_high",
+      "silica_factor": 1.0,
+      "alpha": 0.9999998681495607,
+      "approx_max_transport_yield": 0.33713273391226517
+    },
+    {
+      "salinity_case": "ElHilo_high",
+      "silica_factor": 10.0,
+      "alpha": 0.9986832315968898,
+      "approx_max_transport_yield": 0.33713147519455744
+    },
+    {
+      "salinity_case": "ElHilo_high",
+      "silica_factor": 50.0,
+      "alpha": 0.5482259707241371,
+      "approx_max_transport_yield": 0.3365584857331017
+    },
+    {
+      "salinity_case": "ElHilo_high",
+      "silica_factor": 100.0,
+      "alpha": 0.0704967768431653,
+      "approx_max_transport_yield": 0.3348458691854141
+    }
+  ],
+  "transport_alpha_scan": {
+    "max_yield_at_alpha1": 0.3371327340382325,
+    "best_transit_alpha1_s": 630.957344480193,
+    "max_yield_at_alpha_min": 0.3321766967261129,
+    "alpha_min": 1e-05,
+    "alpha_interp_for_yield_0.30": null,
+    "note": "Interpolation uses n_bins=64 Ag-130C transport scans; screening only."
+  },
+  "max_mass_relative_error": 2.61202459661547e-09,
+  "note": "Empirical CCC-proxy screening outside classical DLVO validity. CCC anchor is ambient AuNP in NaNO3; silica/temperature factors and linear alpha interpolation are illustrative, not calibrated.",
+  "runtime_s": 6.592992544174194
+}

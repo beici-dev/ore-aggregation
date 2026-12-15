@@ -4,7 +4,7 @@
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** v0.7.0 已发布（GitHub/Zenodo/公开平台）；Phase 1–11 的可复现探索性模型链已完成，并在发布后补充 Phase 12（全文/网络核验参数提取与 Au vs Ag 目标体系筛选）和 Phase 13（Ag-first、Poshan 型 ~130 °C 基准更新），详见 `docs/phase12_report.md`、`docs/phase13_report.md`；论文 v0.8 待整合。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
+**当前状态：** v0.7.0 已发布（GitHub/Zenodo/公开平台）；Phase 1–11 的可复现探索性模型链已完成，并在发布后补充 Phase 12（全文/网络核验参数提取与 Au vs Ag 目标体系筛选）、Phase 13（Ag-first、Poshan 型 ~130 °C 基准更新）和 Phase 14（CCC 经验代理与高盐自然流体稳定性情景），详见 `docs/phase12_report.md`–`docs/phase14_report.md`；论文 v0.8 待整合。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
 
 ## 文件
 
@@ -26,6 +26,7 @@
 - `docs/phase11_report.md`：Phase 11 网络核验证据更新与 DLVO/断层阀一致性检查
 - `docs/phase12_report.md`：Phase 12 全文/网络核验参数提取与 Au vs Ag 目标体系筛选
 - `docs/phase13_report.md`：Phase 13 Ag-first（Poshan 型 ~130 °C）基准更新
+- `docs/phase14_report.md`：Phase 14 CCC 经验代理与高盐自然流体稳定性情景
 - `literature/web_evidence_excerpts.json`：网络核验来源的引文摘录（2026-12-16 获取）
 - `literature/fulltext_evidence_excerpts.json`：Phase 12 开放获取全文/作者稿的引文摘录（2026-12-16 获取）
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
@@ -35,7 +36,7 @@
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
 - `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`：参数扫描、证据审计与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/run_phase14.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`、`src/plot_phase14.py`：参数扫描、证据审计与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
@@ -147,6 +148,13 @@
 - 通道化开放期通过：$\\alpha=1$ 最大 0.3662（$T_{\\mathrm{eff}}=6791.45$ s），所需加速 $2.350\\times10^{6}$–$4.700\\times10^{7}$ 倍；α=0.1/0.3 最大值 0.3427/0.3536。尺度差距结论未变。
 - 图见 `figures/phase13_ag_benchmark.png`。
 
+## Phase 14 关键观察（CCC 经验代理与高盐自然流体）
+
+- 以 Pamies 2014 室温 AuNP CCC=0.075 M 为锚点建立经验筛选代理 $\\alpha=1/[1+(\\mathrm{CCC}\\cdot S_{\\mathrm{silica}}\\cdot S_T/I)^p]$；定性复现低盐稳定—CCC 转变—高盐絮凝（$p=4$ 时 I=0.02/0.075/0.1/1 M 对应 α=0.00503/0.5/0.760/0.99997）。
+- 自然盐度下 α 可在 ~$10^{-4}$–1 间变化：无硅稳定化（$S_{\\mathrm{silica}}=1$）时三种自然盐度 α 均≈1；$S_{\\mathrm{silica}}=50$ 时 Poshan 早期≈0.0036、El Hilo 低/高盐端 0.2275/0.5482；$S_{\\mathrm{silica}}=100$ 时 0.000226/0.0181/0.0705。CCC、硅稳定化与温度因子（0.5–2）都是未测量情景参数。
+- 自由优化停留时间时，Ag 130 °C 基准最大回收率仅从 α=10⁻⁵ 的 0.3322 变到 α=1 的 0.3371，但最优停留时间从 63095.7 s 降到 631.0 s；若固定自然流动时间，低 α 仍会显著削弱保留——时间尺度差距并未因此消失。
+- 图见 `figures/phase14_ccc_stability.png`。
+
 ## 复现
 
 ```bash
@@ -177,6 +185,8 @@ python src/run_phase12.py
 python src/plot_phase12.py
 python src/run_phase13.py
 python src/plot_phase13.py
+python src/run_phase14.py
+python src/plot_phase14.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```
