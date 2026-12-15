@@ -1,0 +1,207 @@
+{
+  "Df_values": [
+    2.0,
+    2.3,
+    2.5,
+    2.8,
+    3.0
+  ],
+  "benchmark": {
+    "T_C": 130.0,
+    "mu_Pa_s": 0.00021105979686151892,
+    "rho_f": 934.0,
+    "rho_p": 7200.0
+  },
+  "aggregation_10mgL": {
+    "gt1um_min": 0.0012314008692019037,
+    "gt1um_max": 0.003098567202806053,
+    "median_um_min": 0.41339367975844754,
+    "median_um_max": 0.41339367975844754,
+    "rows": [
+      {
+        "Df": 2.0,
+        "C0_mg_L": 10.0,
+        "alpha": 1.0,
+        "G": 100.0,
+        "mass_fraction_gt1um": 0.0012314008692019037,
+        "mass_fraction_gt10um": 6.08738508836631e-19,
+        "median_mass_radius_um": 0.41339367975844754,
+        "mass_weighted_settling_m_per_s": 1.2865150346101404e-07,
+        "mass_relative_error": 2.594654662509411e-12
+      },
+      {
+        "Df": 2.3,
+        "C0_mg_L": 10.0,
+        "alpha": 1.0,
+        "G": 100.0,
+        "mass_fraction_gt1um": 0.0012590523940120793,
+        "mass_fraction_gt10um": 8.741079762174376e-19,
+        "median_mass_radius_um": 0.41339367975844754,
+        "mass_weighted_settling_m_per_s": 4.905353189926635e-07,
+        "mass_relative_error": 2.60064140607773e-12
+      },
+      {
+        "Df": 2.5,
+        "C0_mg_L": 10.0,
+        "alpha": 1.0,
+        "G": 100.0,
+        "mass_fraction_gt1um": 0.001326017949359681,
+        "mass_fraction_gt10um": 2.5992082027348818e-18,
+        "median_mass_radius_um": 0.41339367975844754,
+        "mass_weighted_settling_m_per_s": 1.2066455402101633e-06,
+        "mass_relative_error": 2.6301760076814364e-12
+      },
+      {
+        "Df": 2.8,
+        "C0_mg_L": 10.0,
+        "alpha": 1.0,
+        "G": 100.0,
+        "mass_fraction_gt1um": 0.0017637815924288957,
+        "mass_fraction_gt10um": 1.1412382375110369e-15,
+        "median_mass_radius_um": 0.41339367975844754,
+        "mass_weighted_settling_m_per_s": 4.753464073399152e-06,
+        "mass_relative_error": 2.5587342010994975e-12
+      },
+      {
+        "Df": 3.0,
+        "C0_mg_L": 10.0,
+        "alpha": 1.0,
+        "G": 100.0,
+        "mass_fraction_gt1um": 0.003098567202806053,
+        "mass_fraction_gt10um": 5.201304457266603e-12,
+        "median_mass_radius_um": 0.41339367975844754,
+        "mass_weighted_settling_m_per_s": 1.2300611661110476e-05,
+        "mass_relative_error": 2.6517282845273846e-12
+      }
+    ]
+  },
+  "transport_optima": [
+    {
+      "Df": 2.0,
+      "best_transit_s": 10000.0,
+      "max_yield": 0.32309372938450837,
+      "retained_fraction": 0.7842937593643875,
+      "downstream_half_fraction_of_deposit": 0.41195499202537594,
+      "max_localization_advantage": 0.11414229060975906,
+      "max_adv_transit_s": 3981.0717055349733,
+      "max_mass_relative_error": 2.6645352591003757e-15,
+      "radau_fallbacks": 0
+    },
+    {
+      "Df": 2.3,
+      "best_transit_s": 3981.0717055349733,
+      "max_yield": 0.3261271879750563,
+      "retained_fraction": 0.7597254105830752,
+      "downstream_half_fraction_of_deposit": 0.42926981700501465,
+      "max_localization_advantage": 0.13182680726705093,
+      "max_adv_transit_s": 630.957344480193,
+      "max_mass_relative_error": 5.773159728050814e-15,
+      "radau_fallbacks": 0
+    },
+    {
+      "Df": 2.5,
+      "best_transit_s": 2511.886431509582,
+      "max_yield": 0.32658634116017415,
+      "retained_fraction": 0.7886811077261333,
+      "downstream_half_fraction_of_deposit": 0.4140917513565953,
+      "max_localization_advantage": 0.14716328935500095,
+      "max_adv_transit_s": 251.18864315095823,
+      "max_mass_relative_error": 7.327471962526033e-15,
+      "radau_fallbacks": 0
+    },
+    {
+      "Df": 2.8,
+      "best_transit_s": 1000.0,
+      "max_yield": 0.33616295264645774,
+      "retained_fraction": 0.7036930949578564,
+      "downstream_half_fraction_of_deposit": 0.477712450292823,
+      "max_localization_advantage": 0.1702583226897338,
+      "max_adv_transit_s": 63.09573444801933,
+      "max_mass_relative_error": 1.2434497875801753e-14,
+      "radau_fallbacks": 0
+    },
+    {
+      "Df": 3.0,
+      "best_transit_s": 630.957344480193,
+      "max_yield": 0.3405506950172521,
+      "retained_fraction": 0.69462901179167,
+      "downstream_half_fraction_of_deposit": 0.4902627002849523,
+      "max_localization_advantage": 0.18502648807597033,
+      "max_adv_transit_s": 25.118864315095795,
+      "max_mass_relative_error": 1.5059587354926407e-08,
+      "radau_fallbacks": 0
+    }
+  ],
+  "transport_ranges": {
+    "max_yield_min": 0.32309372938450837,
+    "max_yield_max": 0.3405506950172521,
+    "best_transit_min_s": 630.957344480193,
+    "best_transit_max_s": 10000.0
+  },
+  "open_pass_optima": [
+    {
+      "Df": 2.0,
+      "best_t_open_s": 3414.5488738336007,
+      "best_T_eff_s": 42851.16546669848,
+      "max_yield": 0.4456524386766817,
+      "retained_fraction": 0.6925040018122928,
+      "downstream_half_fraction_of_deposit": 0.6435377088224804,
+      "acceleration_min": 372419.1065777029,
+      "acceleration_max": 7448382.131554059,
+      "max_mass_relative_error": 3.3306690738754696e-14
+    },
+    {
+      "Df": 2.3,
+      "best_t_open_s": 2511.88643150958,
+      "best_T_eff_s": 31523.127970145208,
+      "max_yield": 0.4028314734277604,
+      "retained_fraction": 0.815002806747811,
+      "downstream_half_fraction_of_deposit": 0.49427004433913546,
+      "acceleration_min": 506250.2926116711,
+      "acceleration_max": 10125005.852233423,
+      "max_mass_relative_error": 7.105427357601002e-15
+    },
+    {
+      "Df": 2.5,
+      "best_t_open_s": 1359.3563908785254,
+      "best_T_eff_s": 17059.35623886707,
+      "max_yield": 0.3863277576451285,
+      "retained_fraction": 0.6935216911698587,
+      "downstream_half_fraction_of_deposit": 0.5570521622668444,
+      "acceleration_min": 935474.500647452,
+      "acceleration_max": 18709490.012949042,
+      "max_mass_relative_error": 1.595612530991275e-11
+    },
+    {
+      "Df": 2.8,
+      "best_t_open_s": 735.6422544596413,
+      "best_T_eff_s": 9232.003738975154,
+      "max_yield": 0.36616239864101846,
+      "retained_fraction": 0.6695666708004766,
+      "downstream_half_fraction_of_deposit": 0.5468647329821033,
+      "acceleration_min": 1728616.3665151126,
+      "acceleration_max": 34572327.33030225,
+      "max_mass_relative_error": 4.729774971679035e-08
+    },
+    {
+      "Df": 3.0,
+      "best_t_open_s": 541.1695265464638,
+      "best_T_eff_s": 6791.4520437195215,
+      "max_yield": 0.3661975786278571,
+      "retained_fraction": 0.704335610986837,
+      "downstream_half_fraction_of_deposit": 0.5199191591559338,
+      "acceleration_min": 2349805.7051995336,
+      "acceleration_max": 46996114.10399068,
+      "max_mass_relative_error": 3.2938360927659005e-09
+    }
+  ],
+  "open_pass_ranges": {
+    "max_yield_min": 0.36616239864101846,
+    "max_yield_max": 0.4456524386766817,
+    "acceleration_min_low": 372419.1065777029,
+    "acceleration_max_high": 46996114.10399068
+  },
+  "max_mass_relative_error": 4.729774971679035e-08,
+  "note": "Effective-density fractal-floc settling sensitivity; mass grid remains compact-sphere labelled. Exploratory, not calibrated.",
+  "runtime_s": 35.86578369140625
+}

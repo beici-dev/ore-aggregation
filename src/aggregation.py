@@ -34,6 +34,7 @@ class ModelParams:
     alpha: float = 0.01        # attachment efficiency (0..1)
     G: float = 1.0             # s^-1, shear rate
     include_settling_kernel: bool = True
+    fractal_dimension: float = 3.0  # 3 = solid sphere; <3 = porous-aggregate effective-density proxy
 
 
 def make_grid(p: ModelParams):
@@ -46,6 +47,11 @@ def make_grid(p: ModelParams):
 
 
 def settling_velocity(r: np.ndarray, p: ModelParams) -> np.ndarray:
+    if p.fractal_dimension < 3.0:
+        # Effective-density proxy for a porous floc: rho_eff - rho_f scales as
+        # (r/r0)^(D_f - 3); the mass grid itself remains compact-sphere labelled.
+        rho_eff = p.rho_f + (p.rho_p - p.rho_f) * (r / p.r0) ** (p.fractal_dimension - 3.0)
+        return 2.0 * (rho_eff - p.rho_f) * GRAV * r ** 2 / (9.0 * p.mu)
     return 2.0 * (p.rho_p - p.rho_f) * GRAV * r ** 2 / (9.0 * p.mu)
 
 
