@@ -1,0 +1,79 @@
+{
+  "n_sources": 9,
+  "n_parameter_rows": 52,
+  "n_quote_mismatches": 0,
+  "quote_mismatches": [],
+  "categories": [
+    "DLVO_validity_M",
+    "aggregate_size_nm",
+    "aggregation_evidence",
+    "aggregation_mechanism",
+    "aggregation_texture",
+    "colloid_stability_CCC_M",
+    "colloid_stability_highT",
+    "colloidal_Au_concentration",
+    "dendrite_size",
+    "deposit_Ag_resource",
+    "electrum_Au_Ag_ratio",
+    "electrum_volume_fraction",
+    "episode_count_qualitative",
+    "experiment_conditions",
+    "fault_valve_period",
+    "fault_valve_sustainability",
+    "flow_rate_m_per_s",
+    "fluid_Ag_mg_per_L",
+    "fluid_metal_solubility_ppm",
+    "inclusion_composition_Ag_wt_percent",
+    "inclusion_size_nm",
+    "ionic_strength_M",
+    "mineral_stability_T",
+    "nanoparticle_size_nm",
+    "ore_grade_Ag_g_per_t",
+    "ore_grade_Ag_wt_percent",
+    "ore_grade_Au_wt_percent",
+    "particle_size_nm",
+    "salinity_context",
+    "salinity_wt_percent_NaCl",
+    "silica_wt_percent",
+    "temperature_C",
+    "vein_thickness_cm"
+  ],
+  "salinity_conversions_mol_per_kg_water": {
+    "elhilo_13.9_wt_percent": 2.7624946240662176,
+    "elhilo_18.7_wt_percent": 3.9358709808864,
+    "au2025_14_wt_percent": 2.785603998535568,
+    "au2025_19_wt_percent": 4.013824456443667,
+    "dlvo_validity_0.2M_approx_wt_percent": 1.169
+  },
+  "concentration_overlap": {
+    "model_C0_baseline_mg_per_L": 10.0,
+    "model_C0_LHS_range_mg_per_L": [
+      1.0,
+      100.0
+    ],
+    "Ag_fluid_max_mg_per_L": 30.0,
+    "Au_vent_focused_range_mg_per_L": [
+      0.000315146512,
+      0.001063619478
+    ],
+    "Au_experimental_colloid_max_mg_per_L": 95.0,
+    "Au_thermodynamic_solubility_ppm": 0.1,
+    "Ag2S_thermodynamic_solubility_ppm": 50.0
+  },
+  "scorecard": {
+    "weight_sum": 12,
+    "weighted_score_Ag": 18,
+    "weighted_score_Au": 19,
+    "Ag_first_decision": "Ag-first within the Au-Ag-S epithermal system: natural Ag2S nanoparticle aggregation at Poshan directly links 5-25 nm NPs and ~1 um microparticles to >1000 g/t ore, and fluid Ag (<30 ppm) overlaps the model C0 range; Au colloidal/DLVO experiments (Barton, Liu, Pamies) serve as provisional stability analogues. The top gap for Ag is the lack of quantitative hydrothermal Ag2S colloid stability/attachment data."
+  },
+  "objective_recommendation": "Primary natural target: Ag-rich Au-Ag-S epithermal system (acanthite/Ag2S nanoparticles, Poshan-type ~130 C low-T stage); secondary/co-target: boiling Au-Ag electrum bonanza (El Hilo-type 273-397 C, 13.9-18.7 wt% NaCl equiv). Use Au colloid experiments only as provisional DLVO/stability analogues until Ag2S hydrothermal data exist.",
+  "remaining_gaps": [
+    "No verified quantitative hydrothermal zeta potential/CCC/aggregation rate for Ag2S nanoparticles in S-/silica-bearing brines.",
+    "No direct measurement of natural fault-valve period/duty or channelized fast-path length/velocity.",
+    "C0 physical meaning (metal mass vs total particle/gangue load) still unresolved.",
+    "High-salinity (14-19 wt% NaCl) epithermal fluids are far outside classical DLVO validity (0.2 M).",
+    "No laboratory experiments calibrated to the model's 5 nm-1 mm bins."
+  ],
+  "note": "Full-text/web-verified parameter extraction from saved excerpts; not a new experimental calibration. Source excerpts retrieved 2026-12-15/16.",
+  "runtime_s": 0.00800466537475586
+}

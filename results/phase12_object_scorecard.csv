@@ -1,0 +1,8 @@
+criterion,weight,score_Ag,score_Au,weighted_Ag,weighted_Au,rationale
+direct_natural_NP_aggregation_evidence,2,2,2,4,4,Ag: Poshan Ag2S NPs -> ~1 um microparticles -> dendrites -> acanthite; Au: Sleeper/El Hilo electrum dendrites/NP clusters
+fluid_metal_concentration_matches_C0_1_100mgL,3,2,1,6,3,Ag fluids ppb-<30 ppm overlap C0=1-100 mg/L; Au vent fluids nM far below; only experimental high-colloid Au ~95 ppm or total-particle C0 reaches range
+particle_size_matches_model_5nm_1um,1,2,2,2,2,"Ag2S 5-25 nm and ~1 um intermediate; Au/electrum 5-30 nm, vent <50 nm-2 um"
+hydrothermal_T_salinity_compatibility,2,1,1,2,2,"Poshan Ag stage ~130 C; El Hilo Au-Ag 273-397 C and 13.9-18.7 wt% NaCl (~2.76-3.94 mol/kg), above classical DLVO validity; both need external constraints"
+quantitative_colloid_DLVO_experimental_data,2,0,2,0,4,"Au: Pamies CCC 0.075 M, Barton DLVO, Liu 300 C silica-stabilized colloid; Ag: no verified hydrothermal colloid/DLVO data in current corpus"
+ore_grade_enrichment_contrast,1,2,2,2,2,Ag: <30 ppm fluid to >1000 g/t ore; Au: ~0.1 ppm solubility to wt%-level bonanza
+observational_benchmark_completeness,1,2,2,2,2,"Poshan has direct TEM/SEM, T, grade, fluid Ag; El Hilo/vent/Au experiments provide additional benchmark data"

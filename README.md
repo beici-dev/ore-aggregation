@@ -4,7 +4,7 @@
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** 已建立 Phase 1–11 的可复现探索性模型链：分段聚集、1D 流动—沉降、DLVO 筛选、DLVO—输运耦合可行域、周期性流动（断层阀运动学代理）、二维 Darcy 断层阀离线耦合与绝对时间尺度约束、三类候选桥接机制检验、单因素敏感性、高分辨率收敛与联合 LHS 不确定性审计、摘要级文献证据审计，以及网络核验的外部证据更新（胶体金实验、DLVO 盐度边界、独立断层阀模型对照）。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
+**当前状态：** v0.7.0 已发布（GitHub/Zenodo/公开平台）；Phase 1–11 的可复现探索性模型链已完成，并在发布后补充 Phase 12：全文/网络核验参数提取与 Au vs Ag 目标体系筛选（详见 `docs/phase12_report.md`；论文 v0.8 待整合）。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
 
 ## 文件
 
@@ -24,7 +24,9 @@
 - `docs/phase9_report.md`：Phase 9 高分辨率收敛与联合 LHS 不确定性审计
 - `docs/phase10_report.md`：Phase 10 文献证据约束审计与模型参数对照
 - `docs/phase11_report.md`：Phase 11 网络核验证据更新与 DLVO/断层阀一致性检查
+- `docs/phase12_report.md`：Phase 12 全文/网络核验参数提取与 Au vs Ag 目标体系筛选
 - `literature/web_evidence_excerpts.json`：网络核验来源的引文摘录（2026-12-16 获取）
+- `literature/fulltext_evidence_excerpts.json`：Phase 12 开放获取全文/作者稿的引文摘录（2026-12-16 获取）
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
 - `literature/evidence_notes.md`：初步证据笔记（天然 Au/Ag 微粒与聚集线索）
 - `src/aggregation.py`：分段 Smoluchowski 模型（Brownian + shear + differential settling）
@@ -32,7 +34,7 @@
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
 - `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`：参数扫描、证据审计与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`：参数扫描、证据审计与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
@@ -127,6 +129,14 @@
 - Bhuyan & Panigrahi 2026 五旋回破裂间隔 58.3–147.6 yr，并警告重复旋回可能不自维持；Phase 6 周期 1168.38 yr 为其 7.92–20.04 倍，二者参数化不同，均非天然周期测量。
 - 图见 `figures/phase11_evidence_update.png`。
 
+## Phase 12 关键观察（v0.7.0 发布后续工作）
+
+- 6 个新增开放获取全文/作者稿 + 3 个既有网络核验来源，共整理 52 条可核查参数行，逐字引文校验 0 条不匹配。
+- 关键自然约束：Poshan 早白垩世 263–347 °C、盐度 ≤5.1 wt%；晚中新世 Ag₂S 高品位阶段约 130 °C，acanthite 稳定 <177 °C；Ag 流体 ppb–<30 ppm，矿体 >1000 g/t Ag 至 wt% 级；Ag₂S 纳米颗粒 ~5–25 nm → ~1 µm 微米颗粒 → acanthite。El Hilo 沸腾流体 273–397 °C、盐度 13.9–18.7 wt% NaCl 当量（约 2.76–3.94 mol/kg 水），acanthite 颗粒 10–25 nm、electrum 颗粒 5–30 nm、团簇至 100 nm；局部矿段最高 0.2 wt% Au/3.1 wt% Ag 或 2 wt% Au/31 wt% Ag。
+- 胶体数据：Pamies 2014 柠檬酸 AuNP（~13 nm）在 298 K、pH 7、NaNO₃ 中 CCC≈0.075 M，>0.1 M 快速絮凝；Barton 2019 经典 DLVO 上限 0.2 M NaCl；El Hilo 高盐远超该上限；Ag₂S 热液胶体稳定性数据仍缺失。
+- 目标评分：加权总分 Au 19、Ag 18（满分 24），但 Au 优势仅来自已有实验/DLVO 数据；把“流体浓度与 $C_0$ 重叠”作为硬门槛后，推荐**富 Ag 的 Au–Ag–S 浅成低温体系（Ag₂S/acanthite 为首要天然目标，Poshan 型 ~130 °C）**，El Hilo 型沸腾 Au–Ag 体系作为共同/次目标；Au 实验数据仅作临时 DLVO 类比。
+- 图见 `figures/phase12_evidence.png`。
+
 ## 复现
 
 ```bash
@@ -153,6 +163,8 @@ python src/run_phase10.py
 python src/plot_phase10.py
 python src/run_phase11.py
 python src/plot_phase11.py
+python src/run_phase12.py
+python src/plot_phase12.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```
