@@ -14,11 +14,13 @@
 - `docs/phase1_report.md`：Phase 1 模型、结果与局限
 - `docs/phase2_report.md`：Phase 2 1D 流动—聚集—沉降结果与局限
 - `docs/phase3_dlvo_report.md`：Phase 3 DLVO 筛选与流体化学约束
+- `docs/phase4_report.md`：Phase 4 DLVO—输运耦合可行域
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
+- `literature/evidence_notes.md`：初步证据笔记（天然 Au/Ag 微粒与聚集线索）
 - `src/aggregation.py`：分段 Smoluchowski 模型（Brownian + shear + differential settling）
 - `src/transport.py`：1D 栓塞流聚集—沉降输运模型
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`：参数扫描与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`：参数扫描与作图
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`：质量守恒、零黏附、核函数与 Debye 长度测试
 - `results/`、`figures/`：可复现结果与图
 
@@ -45,6 +47,15 @@
 - 这与 Phase 1 的浓度/黏附门槛相交：流体化学若使 $|\psi|$ 高或盐度低，微粒聚集—沉降路径会被 DLVO 能垒进一步抑制。
 - DLVO 参数尚未标定，仅提出待验证的物理化学窗口；图见 `figures/phase3_dlvo_alpha.png`。
 
+## Phase 4 关键观察
+
+- 将 DLVO 的 $\alpha(I,|\psi|)$ 输入 Phase 2 输运模型（$C_0=10$ mg L$^{-1}$、$G=100$ s$^{-1}$、$T=562$ s、$H=1$ mm），扫描 99 个化学点：
+  - 下游半段回收率 $>0.1$ 有 83 点，总保留率 $>0.5$ 有 60 点，最大下游半段回收率 0.333；
+  - $|\psi|=100$ mV、$I=0.001$ M 时 $\alpha\approx8.3\times10^{-4}$，下游半段回收率仅 0.012；
+  - $|\psi|=80$ mV 时从 $I=0.001$ M 提高到 $I=1$ M，下游半段回收率由 0.065 升至 0.327。
+- 这给出一个可检验的化学窗口假说；参数未标定，不能作为自然结论。图见 `figures/phase4_viability.png`。
+- 首期对象体系建议聚焦 Au–Ag–S 浅成低温热液体系，依据见 `literature/evidence_notes.md`。
+
 ## 复现
 
 ```bash
@@ -55,6 +66,8 @@ python src/run_phase2.py
 python src/plot_phase2.py
 python src/run_phase3.py
 python src/plot_phase3.py
+python src/run_phase4.py
+python src/plot_phase4.py
 python -m pytest tests -q
 ```
 

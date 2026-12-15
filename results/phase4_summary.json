@@ -1,0 +1,17 @@
+{
+  "n_points": 99,
+  "transit_s": 561.7740362082047,
+  "C0_mg_L": 10.0,
+  "max_downstream_half_yield": 0.333276416952582,
+  "max_downstream_half_yield_at": {
+    "psi_mV": 20.0,
+    "ionic_strength_M": 0.001,
+    "alpha": 0.808998894853093,
+    "retained_fraction": 0.728042471965656
+  },
+  "points_downstream_yield_gt_0.1": 83,
+  "points_downstream_yield_gt_0.01": 99,
+  "points_retention_gt_0.5": 60,
+  "max_mass_relative_error": 2.6787100737557523e-07,
+  "note": "Phase 4 DLVO-coupled screening; no site/experimental calibration."
+}
