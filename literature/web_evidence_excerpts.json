@@ -1,0 +1,51 @@
+[
+  {
+    "id": "liu2019",
+    "title": "Colloidal gold in sulphur and citrate-bearing hydrothermal fluids: An experimental study",
+    "authors": "Wei-Hua Liu, Miao Chen, Yi Yang, Yuan Mei, Barbara Etschmann, Joël Brugger, Bernt Johannessen",
+    "year": 2019,
+    "doi": "10.1016/j.oregeorev.2019.103142",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.oregeorev.2019.103142?fields=title,abstract,year,venue,authors",
+    "retrieved_date": "2026-12-16",
+    "source_type": "abstract_via_SemanticScholar_API",
+    "excerpts": [
+      "The stability of colloidal gold (gold nanoparticles) in sulphur-bearing and citrate-bearing solutions was investigated at temperatures up to 225 °C using Synchrotron X-ray Near-edge Spectroscopy (XANES), and up to 350 °C with a visual check of colour changes. The citrate-based colloidal gold solutions, with or without colloidal silica in the solution, are only stable up to 225 °C. In contrast, the gold colloids in Na 2S solutions are not stable upon heating to 150 °C, but stable up to 300 °C when 0.5–1.5 wt% of colloidal silica is present in the solution. The colloidal gold particles started to aggregate and deposit from the solution with the aggregation and growth of silica particles at 350 °C. The concentrations of gold as colloids in the solutions are up to 0.5 mmol (∼95 ppm), more than three orders of magnitude higher than gold solubility as aqueous complexes under the same condition calculated based on available thermodynamic data. These results provide the first evidence that high concentrations of colloidal gold are stable in sulphur-bearing fluids at elevated temperatures (∼300 °C). This implies that the formation of gold colloids is an effective way to concentrate gold in hydrothermal sulphur-bearing fluids to form high-grade gold ores."
+    ]
+  },
+  {
+    "id": "barton2019",
+    "title": "The effects of temperature and pressure on the stability of mineral colloids",
+    "authors": "Isabel Barton",
+    "year": 2019,
+    "doi": "10.2475/09.2019.01",
+    "url": "https://ajsonline.org/article/65772-the-effects-of-temperature-and-pressure-on-the-stability-of-mineral-colloids.pdf",
+    "retrieved_date": "2026-12-16",
+    "source_type": "publisher_PDF_text_extracted_locally",
+    "excerpts": [
+      "This study presents a first step toward quantitatively modeling the stability of mineral colloids for pressures from liquid-vapor equilibrium to 3000 bars and for temperatures from 25 to 400 °C, using the DLVO (Derjaguin-Landau-Verwey-Overbeek) theory as an approximation.",
+      "Stability was calculated for aqueous NaCl concentrations from 0 to 0.2 M, the probable upper limit for the applicability of DLVO theory (Butt and others, 2005).",
+      "Geological waters are extremely saline by the standards of colloid science: a “dilute” hydrothermal fluid is 0.5 M NaCl equivalent, whereas a monovalent electrolyte of 0.1 M is considered a concentrated solution in most of the colloid literature.",
+      "Frondel established that gold is stable as a colloid in solutions up to 0.075 M at high T (between 150 and 250 °C).",
+      "Increasing T would generally diminish colloid stability for all salinities, although he noted that these experimental results contradicted previous theoretical derivations by Freundlich and Hatfield (1926) and von Buzagh (1937). He also determined, unsurprisingly, that colloid stability decreases with increasing salinity, and found that coexisting silica colloids stabilize colloidal gold with respect to both T and salinity.",
+      "Thus, the Eelec calculated for each species represents its maximum possible stability at the P and T of interest.",
+      "By comparison, the typical concentration of Au in most ore-forming fluids below 350 °C is estimated around 1 ppm (Hayashi and Ohmoto, 1991), although the actual solubility of Au can be much higher (> 100 ppm with excess HS; Seward, 1973)."
+    ]
+  },
+  {
+    "id": "bhuyan2026",
+    "title": "A numerical appraisal of the ‘fault-valve’ model of origin of lode-type gold deposits",
+    "authors": "Swarnendu Bhuyan, Mruganka K. Panigrahi",
+    "year": 2026,
+    "doi": "10.1038/s41598-026-36077-1",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891479/",
+    "retrieved_date": "2026-12-16",
+    "source_type": "open_access_article_page_accessed_via_webfetch",
+    "excerpts": [
+      "Yellow markers denote rupture events at 58.3, 62.2, 75.4, 92.3, and 147.6 year.",
+      "extending the time to rupture from ~ 58 to ~ 148 years.",
+      "The host rock, assumed to be a mid-crustal crystalline rock, is assigned low porosity (~ 1%) and permeability (10−22 m2), while the fault zone is modelled with a permeability enhancement factor of 10⁷, reflecting crustal-scale permeability heterogeneity.",
+      "Simulations were run for 300 year with 10-yr time steps.",
+      "Continued sealing under the same conditions would halt the MSP cycle, as fluid pressure would no longer surpass the reactivation threshold."
+    ]
+  }
+]

@@ -1,10 +1,10 @@
 # 物以类聚：流体中成矿微粒的聚集—输运—定位—放大机制
 
-**Project AGGREGATE**（Phase 10）
+**Project AGGREGATE**（Phase 11）
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** 已建立 Phase 1–10 的可复现探索性模型链：分段聚集、1D 流动—沉降、DLVO 筛选、DLVO—输运耦合可行域、周期性流动（断层阀运动学代理）、二维 Darcy 断层阀离线耦合与绝对时间尺度约束、三类候选桥接机制检验、单因素敏感性、高分辨率收敛与联合 LHS 不确定性审计，以及摘要级文献证据与模型参数对照；结果仍是探索性模型约束，不是自然发现，也未经过外部评审。
+**当前状态：** 已建立 Phase 1–11 的可复现探索性模型链：分段聚集、1D 流动—沉降、DLVO 筛选、DLVO—输运耦合可行域、周期性流动（断层阀运动学代理）、二维 Darcy 断层阀离线耦合与绝对时间尺度约束、三类候选桥接机制检验、单因素敏感性、高分辨率收敛与联合 LHS 不确定性审计、摘要级文献证据审计，以及网络核验的外部证据更新（胶体金实验、DLVO 盐度边界、独立断层阀模型对照）；结果仍是探索性模型约束，不是自然发现，也未经过外部评审。
 
 ## 文件
 
@@ -12,7 +12,7 @@
 - `RESEARCH_PLAN.md`：12 个月路线图
 - `PROPOSAL.md`：一页中文提案
 - `MANUSCRIPT.md`：v0.1 工作论文（方法、结果、局限；编号数字可经 `src/audit_manuscript.py` 追溯到 `results/`）
-- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 10 幅图）
+- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 11 幅图）
 - `docs/phase1_report.md`：Phase 1 模型、结果与局限
 - `docs/phase2_report.md`：Phase 2 1D 流动—聚集—沉降结果与局限
 - `docs/phase3_dlvo_report.md`：Phase 3 DLVO 筛选与流体化学约束
@@ -23,6 +23,8 @@
 - `docs/phase8_report.md`：Phase 8 单因素参数敏感性与分箱分辨率审计
 - `docs/phase9_report.md`：Phase 9 高分辨率收敛与联合 LHS 不确定性审计
 - `docs/phase10_report.md`：Phase 10 文献证据约束审计与模型参数对照
+- `docs/phase11_report.md`：Phase 11 网络核验证据更新与 DLVO/断层阀一致性检查
+- `literature/web_evidence_excerpts.json`：网络核验来源的引文摘录（2026-12-16 获取）
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
 - `literature/evidence_notes.md`：初步证据笔记（天然 Au/Ag 微粒与聚集线索）
 - `src/aggregation.py`：分段 Smoluchowski 模型（Brownian + shear + differential settling）
@@ -30,7 +32,7 @@
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
 - `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`：参数扫描、证据审计与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`：参数扫描、证据审计与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
@@ -117,6 +119,14 @@
 - 证据缺口：摘要中无 ζ 电位/离子强度、聚集速率/α、天然断层阀定量周期与占空比、通道化流速/路径长度直接测量；尚无全文核对与独立实验。
 - 图见 `figures/phase10_evidence.png`。
 
+## Phase 11 关键观察
+
+- 新增 3 个网络核验来源（Liu et al. 2019 胶体金实验；Barton 2019 温压 DLVO；Bhuyan & Panigrahi 2026 二维断层阀模型），15 条证据行逐字校验 0 不匹配。
+- Liu et al. 2019：硫/柠檬酸胶体金实验在加 0.5–1.5 wt% 胶体硅、Na₂S 体系中可稳定到 300 °C，350 °C 聚集沉积；胶体金浓度可达 0.5 mmol（约 95 ppm），比模型基准 $C_0=10$ mg/L 高 9.5 倍。$C_0$ 只在“高浓度、含硅/硫胶体稳定”的体系中可代表金颗粒质量，不能当作典型黑烟囱流体 Au 浓度。
+- Barton 2019：经典 DLVO 适用上限 0.2 M NaCl；Phase 3 网格 15 个离子强度中 4 个 $>0.2$ M（26.67% 网格点超界）；从最近 0.08483 M 到 0.61054 M，$\\alpha$ 在 $|\\psi|=40/60/80$ mV 分别增加 0.2367/0.5730/0.2627，但超界点不能当定量预测。
+- Bhuyan & Panigrahi 2026 五旋回破裂间隔 58.3–147.6 yr，并警告重复旋回可能不自维持；Phase 6 周期 1168.38 yr 为其 7.92–20.04 倍，二者参数化不同，均非天然周期测量。
+- 图见 `figures/phase11_evidence_update.png`。
+
 ## 复现
 
 ```bash
@@ -141,6 +151,8 @@ python src/run_phase9.py
 python src/plot_phase9.py
 python src/run_phase10.py
 python src/plot_phase10.py
+python src/run_phase11.py
+python src/plot_phase11.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```
