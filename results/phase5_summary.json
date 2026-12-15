@@ -1,0 +1,55 @@
+{
+  "n_grid": 21,
+  "n_alpha_rows": 27,
+  "T_mean_s": 561.7740362082047,
+  "C0_mg_L": 10.0,
+  "G_mean_per_s": 100.0,
+  "capture_H_m": 0.001,
+  "steady": {
+    "retained_fraction": 0.765497517380863,
+    "downstream_half_fraction_of_deposit": 0.4313067896764669,
+    "downstream_half_yield": 0.33016427672684545,
+    "equivalent_first_order_downstream_fraction": 0.32626112504620586,
+    "downstream_localization_advantage": 0.10504566463026105,
+    "mass_relative_error": 7.096006449103243e-08
+  },
+  "max_downstream_half_yield": {
+    "value": 0.37975773044629296,
+    "duty": 0.25,
+    "period_ratio_P_over_T": 1.0,
+    "retained_fraction": 0.7603118158689152,
+    "downstream_half_fraction_of_deposit": 0.4994762971193476
+  },
+  "max_downstream_half_fraction_of_deposit": {
+    "value": 0.57939600485792,
+    "duty": 0.25,
+    "period_ratio_P_over_T": 8.0
+  },
+  "max_downstream_localization_advantage": {
+    "value": 0.17080665127756184,
+    "duty": 0.25,
+    "period_ratio_P_over_T": 1.0
+  },
+  "max_delta_downstream_yield_vs_steady": {
+    "value": 0.04959345371944751,
+    "duty": 0.25,
+    "period_ratio_P_over_T": 1.0
+  },
+  "min_retained_fraction": {
+    "value": 0.28925527642119125,
+    "duty": 0.25,
+    "period_ratio_P_over_T": 8.0
+  },
+  "max_retained_fraction": {
+    "value": 0.7654801208676637,
+    "duty": 0.75,
+    "period_ratio_P_over_T": 0.125
+  },
+  "n_points_yield_above_steady": 13,
+  "n_points_downstream_share_above_steady": 21,
+  "n_points_retention_below_steady": 21,
+  "max_mass_error": 2.2449825309855953e-07,
+  "max_transit_time_deviation_s": 1.1368683772161603e-13,
+  "max_quadrature_share_diff_8_vs_10": 1.2418125081736786e-05,
+  "note": "Kinematic square-wave fault-valve proxy; DLVO/chemistry and 2-D Darcy pressure geometry not included. Parameters illustrative, not calibrated."
+}
