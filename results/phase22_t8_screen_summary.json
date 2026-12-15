@@ -1,0 +1,65 @@
+{
+  "candidate": "T8 microbial templating versus colloidal silver sulfide aggregation in Burgess Shale-type black shales",
+  "n_queries": 6,
+  "n_records": 36,
+  "n_closest_doi_resolved": 6,
+  "screen_scope_note": "Rapid Crossref metadata screen on 2026-12-16; not systematic review; novelty not certified and journal acceptance not guaranteed.",
+  "queries": [
+    "Burgess Shale silver enrichment",
+    "microbial silver enrichment black shale",
+    "silver sulfide nanoparticles black shale organic matter",
+    "silver isotope black shale",
+    "silver isotope organic matter sediment",
+    "black shale base metal enrichment sedimentology isotope"
+  ],
+  "closest_works": [
+    {
+      "doi": "10.1139/cjes-2021-0035",
+      "title": "Evidence for microbially mediated silver enrichment in a middle Cambrian Burgess Shale-type deposit, Mackenzie Mountains, northwestern Canada",
+      "year": 2022,
+      "venue": "Canadian Journal of Earth Sciences",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1139/cjes-2021-0035"
+    },
+    {
+      "doi": "10.4095/296333",
+      "title": "Base-metal enrichment in Stage-5 (mid-Cambrian) black shale of the Hess River Formation, Misty Creek Embayment (NT), Selwyn Basin",
+      "year": 2015,
+      "venue": "",
+      "type": "report",
+      "url": "https://doi.org/10.4095/296333"
+    },
+    {
+      "doi": "10.1038/s41467-024-54726-9",
+      "title": "The hyper-enrichment of silver through the aggregation of silver sulfide nanoparticles",
+      "year": 2024,
+      "venue": "Nature Communications",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1038/s41467-024-54726-9"
+    },
+    {
+      "doi": "10.1029/2020gc009097",
+      "title": "The Isotopic Composition of Silver in Ore Minerals",
+      "year": 2020,
+      "venue": "Geochemistry, Geophysics, Geosystems",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1029/2020gc009097"
+    },
+    {
+      "doi": "10.1016/j.gca.2019.12.016",
+      "title": "Basinal hydrographic and redox controls on selenium enrichment and isotopic composition in Paleozoic black shales",
+      "year": 2020,
+      "venue": "Geochimica et Cosmochimica Acta",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1016/j.gca.2019.12.016"
+    },
+    {
+      "doi": "10.1016/j.oregeorev.2015.09.018",
+      "title": "Sulfide mineral chemistry investigation of sediment-hosted stratiform copper deposits, Nahand-Ivand area, NW Iran",
+      "year": 2016,
+      "venue": "Ore Geology Reviews",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1016/j.oregeorev.2015.09.018"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Phase 20：面向“矿物学岩石学矿床学；同位素地球化学和沉积学”的独立论文科研机会
 
-> 状态：按用户专业与方向定制的第二批科研机会（2026-12-16，v0.8.0 发布后续工作）。不是已完成研究，也不是“未被发现”的保证；7 个方向均为待验证假说/待执行论文方案。快速筛选使用 Crossref 元数据（7 个方向、27 组检索、162 条记录；当时 OpenAlex 搜索接口返回 HTTP 429）；最近邻文献 DOI 元数据另存 `literature/phase20_closest_works.json`。这是元数据级快速筛选，不是系统综述；所有目标期刊类型只是投稿定位意向，不是接收承诺；1–5 分仅为内部启发式排序。
+> 状态：按用户专业与方向定制的第二批科研机会（2026-12-16，v0.8.0 发布后续工作）。不是已完成研究，也不是“未被发现”的保证；8 个方向（T1–T7 首批 + Phase 22 新增 T8）均为待验证假说/待执行论文方案。快速筛选使用 Crossref 元数据：首批 7 个方向 27 组检索、162 条记录（当时 OpenAlex 搜索接口返回 HTTP 429）；Phase 22 为 T8 追加 6 组检索、36 条记录与 6 个最近邻 DOI 核验。最近邻文献 DOI 元数据另存 `literature/phase20_closest_works.json`、`literature/phase22_closest_works.json`。这是元数据级快速筛选，不是系统综述；所有目标期刊类型只是投稿定位意向，不是接收承诺；1–5 分仅为内部启发式排序。
 
 ## 0. 与用户背景的匹配
 
@@ -8,7 +8,7 @@
 - **方向匹配**：同位素地球化学（原位 S、Ag、Zn/Cd、Fe、C/N/O、团簇同位素等）与沉积学（沉积相、成岩序列、纹层/结核/黏土矿物、现代沉积类比）
 - **设计原则**：每个方向都可以单独成一篇论文，有独立问题、独立最小可发表单元、最近邻差异和证伪测试；不依赖 AGGREGATE 模型链全部成立。
 
-## 1. 七个方向总览
+## 1. 八个方向总览
 
 完整字段（假说、最近邻工作、差异、计划图表、方法、最小单元、证伪、风险、第一步）见 `results/phase20_opportunity_portfolio.csv` 与 `results/phase20_summary.json`。
 
@@ -21,8 +21,9 @@
 | T5 | 黏土岩型 REE 纳米颗粒聚集的同位素/微量元素指纹 | 矿物学/地球化学 + 沉积成矿模型 | 近端试点 | 5 | 4.2 |
 | T6 | 热泉硅华/热液湖沉积的胶体金属脉冲档案 | 沉积学/地层学 + 同位素地球化学 | 近端试点 | 5 | 4.0 |
 | T7 | 缺氧沉积物颗粒穿梭的金属同位素判别 | 现代类比同位素 + 黑色页岩应用 + 模型 | 高风险高回报 | 5 | 4.2 |
+| T8 | Burgess Shale 型黑色页岩微生物 vs 胶体银富集 | 沉积学 + 矿物学 + Ag/S/C/N 同位素判别 | 高风险高回报 | 5 | 4.6 |
 
-> 所有 7 个方向与用户专业/方向契合度自评均为 5/5；近端试点优先：T3、T1、T5、T6；高风险高回报：T2、T4、T7。近端试点指数据/实验路径相对清晰，不代表容易达到子刊水平；最终由数据和同行评审决定。
+> 所有 8 个方向与用户专业/方向契合度自评均为 5/5；近端试点优先：T3、T1、T5、T6；高风险高回报：T2、T4、T7、T8。近端试点指数据/实验路径相对清晰，不代表容易达到子刊水平；最终由数据和同行评审决定。
 
 ## 2. 逐项论文构想
 
@@ -110,6 +111,18 @@
 - **风险/周期**：高；多同位素分析、现代样品与低含量金属挑战（18–30 个月）。
 - **第一个最小试点**：选一个现代缺氧盆地和 Zn 或 Cd 同位素端元，做颗粒/溶解相预实验确认可分性。
 
+### T8 Burgess Shale 型黑色页岩微生物 vs 胶体银富集（Phase 22 新增）
+
+- **工作标题**：*Microbial templating versus colloidal silver sulfide aggregation in Burgess Shale-type black shales: a coupled textural-isotope test*
+- **核心假说**：Burgess Shale 型黑色页岩中纳米—微米 Ag 颗粒（与有机质/粪化石相关）可能来自微生物模板/生物富集，也可能来自水柱 Ag₂S 纳米颗粒的胶体聚集与沉降；两者在空间关联、S/C/N 同位素与 Ag 同位素/粒径上有不同预测，不同微相可能有不同贡献比例。
+- **独立论文与创新点**：Kimmig & Pratt 2022 依据结构/产状提出微生物介导银富集，但未做 Ag 同位素或非生物胶体聚集的定量判别；Chai 2024 证明热液 Ag₂S 纳米颗粒聚集但非黑色页岩。这个方向可独立成为沉积学+矿床学+同位素地球化学论文。
+- **最近邻与差异**：Kimmig & Pratt 2022（DOI `10.1139/cjes-2021-0035`，Burgess Shale 型微生物银富集）；Hess River 2015（DOI `10.4095/296333`，中寒武世黑色页岩贱金属富集区域背景）；Chai 2024（DOI `10.1038/s41467-024-54726-9`，热液 Ag₂S 纳米颗粒聚集）；Ag 同位素综述 2020（DOI `10.1029/2020gc009097`）；Se 同位素黑色页岩 2020（DOI `10.1016/j.gca.2019.12.016`）。Phase 22 Crossref 6 组检索、36 条记录未发现直接同题“结构+同位素判别微生物 vs 胶体聚集”研究。
+- **计划图表（尚未做）**：沉积相/纹层/化石层与 Ag 品位—矿物学柱状图；粪化石/微生物席/基质/纹层 FIB-SEM/TEM/EDS + LA-ICP-MS Ag 颗粒空间分布；原位 S 同位素（及有机 C/N、Ag 同位素）跨微环境对比；微生物模板 vs 非生物胶体聚集判别图与空间统计。
+- **最小可发表单元**：一个 Burgess Shale 型剖面 + 至少两个微环境配对结构与同位素数据 + 判别框架。
+- **证伪测试**：若 Ag 全部为后期热液/成岩叠加且无原生纳米相，或两种路径在同位素/结构上不可区分，或 Ag 主要在碎屑/火山颗粒中，则判别失败。
+- **风险/周期**：高；样品可及性、Ag 低含量/不均一、Ag 同位素前处理（18–24 个月）。
+- **第一个最小试点**：获取 Burgess Shale 型富 Ag 剖面样品，先做 FIB-SEM/TEM 与空间关联统计，确认自生 Ag 纳米颗粒跨微相分布后再做同位素。
+
 ## 3. 与 Phase 19 既有 8 个方向的关系（按用户背景重排）
 
 - **强契合**：Phase 19 I4（Ag 同位素胶体指纹，直接同位素矿床学）、I1（胶体聚集时钟，矿床学+可选同位素标定）、I3（分形絮体沉降/沉积絮体物理）。
@@ -120,6 +133,7 @@
 
 - 本阶段用 Crossref 公共 API 做 27 组检索（7 个方向，每方向 3–4 组），保存 162 条元数据记录于 `literature/phase20_crossref_screen.csv/json`；检索日期 2026-12-16。
 - 首次尝试 OpenAlex 搜索返回 HTTP 429，故改用 Crossref；所有最近邻 DOI 的题名/年份/期刊由 Crossref/既有保存记录写入 `literature/phase20_closest_works.json`（27 个 DOI 全部解析成功），脚本 `src/run_phase20.py` 强制校验 DOI 存在于保存元数据中。
+- Phase 22 为新增 T8 方向单独做了 6 组 Crossref 检索、36 条记录（`literature/phase22_t8_screen.csv/json`）和 6 个最近邻 DOI 核验（`literature/phase22_closest_works.json`）；摘要见 `results/phase22_t8_screen_summary.json` 与 `docs/phase22_t8_screening.md`。快速筛选未发现直接同题论文，已通过入选 Phase 20 组合。
 - 快速筛选未发现各方向的直接同题论文，但**不等于“未被发现”**；部分 Crossref 检索结果噪音较大，正式立项前需做系统综述、全文精读与查新。
 
 ## 5. 执行优先级建议
@@ -128,17 +142,18 @@
 2. **T1 沉积容矿胶体硫化物沉降**：矿床学+沉积学+原位 S 同位素结合，选好矿床/岩芯后可较快产出。
 3. **T5 REE 黏土岩纳米聚集同位素**：已有 2026 报道作为靶点，可做差异化同位素/微量元素判据。
 4. **T6 热泉/湖泊沉积胶体金属档案**：沉积学野外/岩芯+同位素，适合作为长期主线之一。
-5. 高风险高回报：T2（非经典硫化物同位素）、T4（Ag₂S 成岩 Ag 同位素）、T7（颗粒穿梭多同位素）。
+5. 高风险高回报：T2（非经典硫化物同位素）、T4（Ag₂S 成岩 Ag 同位素）、T7（颗粒穿梭多同位素）、T8（Burgess Shale 型微生物 vs 胶体银富集）。
 
-图见 `figures/phase20_isotope_sediment_opportunities.png`：7 个方向内部启发式分数（蓝点=新颖/影响均分，绿方块=近期可行性；仅内部排序，非同行评审）。
+图见 `figures/phase20_isotope_sediment_opportunities.png`：8 个方向内部启发式分数（蓝点=新颖/影响均分，绿方块=近期可行性；仅内部排序，非同行评审）。
 
 ## 6. 复现
 
 ```bash
 python src/screen_phase20.py   # 联网重新查询 Crossref 元数据（本次 OpenAlex 429 改用 Crossref）
+python src/screen_phase22.py   # 联网重新查询 T8 的 Crossref 元数据与最近邻 DOI
 python src/run_phase20.py
 python src/plot_phase20.py
 python -m pytest tests -q
 ```
 
-结果：`results/phase20_opportunity_portfolio.csv`、`results/phase20_summary.json`；筛选与最近邻元数据：`literature/phase20_crossref_screen.csv/json`、`literature/phase20_closest_works.json`；图：`figures/phase20_isotope_sediment_opportunities.png`。
+结果：`results/phase20_opportunity_portfolio.csv`、`results/phase20_summary.json`、`results/phase22_t8_screen_summary.json`；筛选与最近邻元数据：`literature/phase20_crossref_screen.csv/json`、`literature/phase20_closest_works.json`、`literature/phase22_t8_screen.csv/json`、`literature/phase22_closest_works.json`；图：`figures/phase20_isotope_sediment_opportunities.png`。

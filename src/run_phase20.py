@@ -18,6 +18,10 @@ RES.mkdir(exist_ok=True)
 
 screen = json.loads((LIT / "phase20_crossref_screen.json").read_text(encoding="utf-8"))
 closest = json.loads((LIT / "phase20_closest_works.json").read_text(encoding="utf-8"))
+closest22_path = LIT / "phase22_closest_works.json"
+if closest22_path.exists():
+    for k, v in json.loads(closest22_path.read_text(encoding="utf-8")).items():
+        closest.setdefault(k, v)
 phase19 = json.loads((LIT / "phase19_openalex_screen.json").read_text(encoding="utf-8"))
 saved_sources = []
 for fn in ["fulltext_evidence_excerpts.json", "web_evidence_excerpts.json"]:
@@ -293,6 +297,42 @@ P = [
         "tier": "high_risk_high_reward",
         "first_next_step": "先选择一个现代缺氧盆地和一对 Zn 或 Cd 同位素端元，做颗粒/溶解相预实验确认可分性。",
     },
+    {
+        "idea_id": "T8",
+        "short_name": "黑色页岩微生物vs胶体银富集",
+        "working_title": "Microbial templating versus colloidal silver sulfide aggregation in Burgess Shale-type black shales: a coupled textural-isotope test",
+        "paper_type": "sedimentology + mineralogy + in-situ/bulk isotope geochemistry case study",
+        "one_sentence_thesis": ("Burgess Shale 型黑色页岩中纳米—微米级 Ag 颗粒（与有机质/粪化石相关）究竟来自微生物模板/生物富集，"
+                                "还是水柱中 Ag2S 纳米颗粒的胶体聚集与沉降？用结构—Ag/S/C/N 同位素—沉积相联合判别可给出独立答案。"),
+        "core_hypothesis": ("两种路径给出不同可检验预测：微生物模板路径预测 Ag 颗粒与微生物席/粪化石/化石表面强空间关联，并伴随微生物硫酸盐还原的 S 同位素与有机 C/N 信号；"
+                            "胶体聚集路径预测 Ag 颗粒/絮体跨纹层分布、与化石组织无专属性，并具有与聚集/混合相关的 Ag 同位素与粒径特征；"
+                            "不同微相可能两者贡献比例不同。"),
+        "why_novel_standalone": ("Kimmig & Pratt 2022 依据结构/产状提出微生物介导的银富集，但缺少 Ag 同位素与“非生物胶体聚集 vs 微生物模板”的定量判别；"
+                                 "Chai 2024 证明热液 Ag2S 纳米颗粒聚集但非黑色页岩。该方向可独立成为沉积学+矿床学+同位素地球化学论文。"),
+        "closest_dois": ["10.1139/cjes-2021-0035", "10.4095/296333", "10.1038/s41467-024-54726-9", "10.1029/2020gc009097", "10.1016/j.gca.2019.12.016"],
+        "distinction_from_closest": ("Kimmig & Pratt 2022 提出微生物介导 Ag 富集但未测 Ag 同位素或定量比较非生物胶体聚集；"
+                                     "Hess River 2015 报道中寒武世黑色页岩贱金属富集（区域背景）；Chai 2024 是热液矿床 Ag2S 聚集体而非黑色页岩；"
+                                     "Ag 同位素 2020 综述矿石 Ag 同位素但未涉及 Burgess Shale/微生物 vs 胶体；Se 同位素 2020 提供黑色页岩氧化还原同位素框架但非 Ag。"
+                                     "Phase 22 Crossref 6 组检索、36 条记录未见直接同题论文。"),
+        "planned_figures": ("图 1 剖面的沉积相/纹层/化石层与 Ag 品位—矿物学柱状图；"
+                            "图 2 粪化石、微生物席、基质与纹层的 FIB-SEM/TEM/EDS 及 LA-ICP-MS Ag 颗粒空间分布；"
+                            "图 3 原位 S 同位素（及有机 C/N、Ag 同位素）跨微环境对比；"
+                            "图 4 微生物模板 vs 非生物胶体聚集的判别图/端元模型与统计空间关联检验。"),
+        "methods_and_data": ("Burgess Shale 型银富集剖面/样品（如 Mackenzie Mountains 或同类剖面）；"
+                             "沉积相与微相编录；薄片/CL；FIB-SEM/TEM/EDS；LA-ICP-MS 元素填图；"
+                             "SIMS 原位 S 同位素；Ag 同位素（MC-ICP-MS，低含量/前处理挑战）；有机 C/N 同位素；空间统计与端元混合模型。"),
+        "minimal_publishable_unit": "一个 Burgess Shale 型剖面 + 至少两个微环境的配对结构与同位素数据 + 判别框架即可独立成文。",
+        "falsification_test": ("若 Ag 相全部为后期热液/成岩叠加且无原生纳米颗粒证据，或微生物模板与非生物胶体聚集无法在同位素/结构上区分（如 Ag 同位素变化低于分析精度、空间关联模糊），"
+                               "或 Ag 主要赋存于碎屑/火山颗粒而非自生纳米相，则核心判别失败。"),
+        "risks": "高：样品可及性、Ag 含量低且不均一、Ag 同位素前处理与分析难度；建议先做结构/空间统计筛查。",
+        "connection": "直接连接 AGGREGATE 的 Ag2S 纳米颗粒聚集机制（Phase 12/13/18）与沉积学/同位素方向；符合 Phase 20 T1/T4/T7 的黑色页岩—金属富集主线。",
+        "target_venue_type": "矿床学/沉积学/地球化学综合期刊（Geology、Economic Geology、Chemical Geology、Communications Earth & Environment 类型；仅为目标类型）",
+        "effort": "中—高（样品+分析 18–24 个月）",
+        "fit_to_profile": 5,
+        "scores": {"novelty": 5, "impact": 5, "feasibility": 3, "standalone": 5},
+        "tier": "high_risk_high_reward",
+        "first_next_step": "先获取一个 Burgess Shale 型富 Ag 剖面样品做 FIB-SEM/TEM 与空间关联统计，确认 Ag 纳米颗粒为自生且跨微相分布后再做同位素。",
+    },
 ]
 
 for p in P:
@@ -372,6 +412,15 @@ summary = {
         "U3: Sulfur isotope heterogeneity of diagenetic pyrite across particle-attachment vs classical growth (if T2 refined)",
         "U4: Carbonate-hosted MVT replacement textures and clumped-isotope resetting",
     ],
+    "new_candidate_screened_phase22": {
+        "idea_id": "T8",
+        "name": "Microbial templating versus colloidal silver sulfide aggregation in Burgess Shale-type black shales",
+        "decision": "accepted into portfolio (fits user specialty; rapid screen found no direct isotope-texture discrimination study)",
+        "screen_records": 36,
+        "screen_queries": 6,
+        "closest_dois_resolved": 6,
+        "screen_files": ["literature/phase22_t8_screen.json", "literature/phase22_t8_screen.csv", "literature/phase22_closest_works.json"],
+    },
     "next_step": ("Each future automation run should include the user's specialty (mineralogy/petrology/ore deposits; isotope "
                   "geochemistry and sedimentology), screen one new candidate or advance one T1-T7 pilot step, and save any new "
                   "literature metadata; local commits only."),

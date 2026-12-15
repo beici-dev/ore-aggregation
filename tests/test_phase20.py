@@ -11,7 +11,8 @@ def test_phase20_portfolio_structure_and_counts():
     p = pd.read_csv(ROOT / "results" / "phase20_opportunity_portfolio.csv")
     screen = pd.read_csv(ROOT / "literature" / "phase20_crossref_screen.csv")
     assert "同位素地球化学" in s["user_profile"] and "沉积学" in s["user_profile"]
-    assert s["n_ideas"] == len(p) == 7
+    assert s["n_ideas"] == len(p) == 8
+    assert "T8" in set(p["idea_id"])
     assert s["n_crossref_records"] == len(screen) == 162
     assert s["n_queries"] == 27
     assert p["idea_id"].is_unique
@@ -27,9 +28,10 @@ def test_phase20_portfolio_structure_and_counts():
 def test_phase20_closest_dois_resolve():
     s = json.loads((ROOT / "results" / "phase20_summary.json").read_text(encoding="utf-8"))
     closest = json.loads((ROOT / "literature" / "phase20_closest_works.json").read_text(encoding="utf-8"))
+    closest22 = json.loads((ROOT / "literature" / "phase22_closest_works.json").read_text(encoding="utf-8"))
     screen = json.loads((ROOT / "literature" / "phase20_crossref_screen.json").read_text(encoding="utf-8"))
     p19 = json.loads((ROOT / "literature" / "phase19_openalex_screen.json").read_text(encoding="utf-8"))
-    known = set(closest)
+    known = set(closest) | set(closest22)
     for r in screen + p19:
         if r.get("doi"):
             known.add(r["doi"].lower())

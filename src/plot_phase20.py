@@ -23,10 +23,11 @@ labels = {
     "T5": "REE claystone nanoparticle aggregation",
     "T6": "Lacustrine / geothermal colloidal metal archive",
     "T7": "Metal isotopes of particulate shuttle to euxinic sediments",
+    "T8": "Microbial vs colloidal Ag enrichment (Burgess Shale-type)",
 }
-order = ["T1", "T2", "T3", "T4", "T5", "T6", "T7"]
+order = ["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8"]
 by_id = {p["idea_id"]: p for p in s["portfolio"]}
-fig, ax = plt.subplots(figsize=(7.4, 4.2), constrained_layout=True)
+fig, ax = plt.subplots(figsize=(7.4, 4.6), constrained_layout=True)
 for i, iid in enumerate(order):
     y = len(order) - 1 - i
     p = by_id[iid]
@@ -42,7 +43,7 @@ ax.set_yticks(range(len(order))[::-1])
 ax.set_yticklabels([f"{iid}  {labels[iid]}" for iid in order], fontsize=7.0)
 ax.set_xlim(1.5, 6.0)
 ax.set_xticks([2, 3, 4, 5])
-ax.set_ylim(-0.65, 6.9)
+ax.set_ylim(-0.65, len(order) + 0.95)
 ax.set_xlabel("Internal heuristic score (1-5; subjective pre-screening only)")
 ax.set_title("Tailored opportunities: isotope geochemistry + sedimentology + ore deposits\n"
              "Internal heuristic pre-screening only; not peer-review or journal-level assessment",
