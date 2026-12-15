@@ -1,0 +1,188 @@
+{
+  "candidate": "T1 sediment-hosted colloidal sulfide fallout",
+  "analysis_type": "pilot settling-vs-advection scaling; no new measurements",
+  "no_new_measurements": true,
+  "source_data": {
+    "settling_velocities": "results/phase15_settling_scaling.csv",
+    "fluid_properties": "results/phase13_summary.json (Ag 130C benchmark; not sediment-hosted brine calibration)"
+  },
+  "assumptions": {
+    "geometry": "plug-flow layer of thickness H; removal dC/dx = -(v_s/(u H)) C",
+    "Stokes_number": "St = v_s * L / (u * H); deposited fraction = 1 - exp(-St)",
+    "u50": "u for 50% deposition over L = v_s * L / (H * ln 2)",
+    "u90": "u for 90% deposition over L = v_s * L / (H * ln 10)",
+    "grid": {
+      "L_m": [
+        10.0,
+        100.0,
+        1000.0
+      ],
+      "H_m": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "u_m_per_s": [
+        1e-09,
+        1e-08,
+        1e-07,
+        1e-06,
+        1e-05
+      ]
+    },
+    "illustrative_not_natural": true
+  },
+  "n_particle_classes": 25,
+  "n_grid_rows": 1125,
+  "stokes_warning_classes": [
+    {
+      "Df": 2.8,
+      "r_nm": 10000.0,
+      "Re": 0.1252583611774148
+    },
+    {
+      "Df": 3.0,
+      "r_nm": 10000.0,
+      "Re": 0.5728128136256955
+    }
+  ],
+  "reference_scenario_L1000m_H10m_u1e-7": {
+    "Df2_r5nm": {
+      "St": 1.6180106542226227,
+      "deposited_fraction": 0.8017072201234987
+    },
+    "Df2_r25nm": {
+      "St": 8.09005327111311,
+      "deposited_fraction": 0.9996934265748094
+    },
+    "Df2_r100nm": {
+      "St": 32.36021308445244,
+      "deposited_fraction": 0.9999999999999911
+    },
+    "Df2_r1000nm": {
+      "St": 323.6021308445249,
+      "deposited_fraction": 1.0
+    },
+    "Df2_r10000nm": {
+      "St": 3236.0213084452844,
+      "deposited_fraction": 1.0
+    },
+    "Df2.3_r5nm": {
+      "St": 1.6180106542226227,
+      "deposited_fraction": 0.8017072201234987
+    },
+    "Df2.3_r25nm": {
+      "St": 13.11119820142532,
+      "deposited_fraction": 0.9999979775445217
+    },
+    "Df2.3_r100nm": {
+      "St": 79.49144128280675,
+      "deposited_fraction": 1.0
+    },
+    "Df2.3_r1000nm": {
+      "St": 1586.0627715414573,
+      "deposited_fraction": 1.0
+    },
+    "Df2.3_r10000nm": {
+      "St": 31646.1127723177,
+      "deposited_fraction": 1.0
+    },
+    "Df2.5_r5nm": {
+      "St": 1.6180106542226227,
+      "deposited_fraction": 0.8017072201234987
+    },
+    "Df2.5_r25nm": {
+      "St": 18.089909055803453,
+      "deposited_fraction": 0.9999999860795806
+    },
+    "Df2.5_r100nm": {
+      "St": 144.71927244642762,
+      "deposited_fraction": 1.0
+    },
+    "Df2.5_r1000nm": {
+      "St": 4576.425222531592,
+      "deposited_fraction": 1.0
+    },
+    "Df2.5_r10000nm": {
+      "St": 144719.27244642767,
+      "deposited_fraction": 1.0
+    },
+    "Df2.8_r5nm": {
+      "St": 1.6180106542226227,
+      "deposited_fraction": 0.8017072201234987
+    },
+    "Df2.8_r25nm": {
+      "St": 29.317530444859994,
+      "deposited_fraction": 0.9999999999998148
+    },
+    "Df2.8_r100nm": {
+      "St": 355.49653267557795,
+      "deposited_fraction": 1.0
+    },
+    "Df2.8_r1000nm": {
+      "St": 22430.314822889886,
+      "deposited_fraction": 1.0
+    },
+    "Df2.8_r10000nm": {
+      "St": 1415257.1876505315,
+      "deposited_fraction": 1.0
+    },
+    "Df3_r5nm": {
+      "St": 1.6180106542226227,
+      "deposited_fraction": 0.8017072201234987
+    },
+    "Df3_r25nm": {
+      "St": 40.45026635556555,
+      "deposited_fraction": 1.0
+    },
+    "Df3_r100nm": {
+      "St": 647.2042616890488,
+      "deposited_fraction": 1.0
+    },
+    "Df3_r1000nm": {
+      "St": 64720.4261689049,
+      "deposited_fraction": 1.0
+    },
+    "Df3_r10000nm": {
+      "St": 6472042.616890491,
+      "deposited_fraction": 1.0
+    }
+  },
+  "selected_thresholds_L1000m_H10m": {
+    "Df2_r5nm": {
+      "u_50pct_deposition_m_per_s": 2.3342959469524848e-07,
+      "u_90pct_deposition_m_per_s": 7.026930987895553e-08
+    },
+    "Df2_r100nm": {
+      "u_50pct_deposition_m_per_s": 4.668591893904967e-06,
+      "u_90pct_deposition_m_per_s": 1.4053861975791098e-06
+    },
+    "Df2_r1000nm": {
+      "u_50pct_deposition_m_per_s": 4.668591893904975e-05,
+      "u_90pct_deposition_m_per_s": 1.4053861975791121e-05
+    },
+    "Df3_r5nm": {
+      "u_50pct_deposition_m_per_s": 2.3342959469524848e-07,
+      "u_90pct_deposition_m_per_s": 7.026930987895553e-08
+    },
+    "Df3_r100nm": {
+      "u_50pct_deposition_m_per_s": 9.337183787809938e-05,
+      "u_90pct_deposition_m_per_s": 2.8107723951582205e-05
+    },
+    "Df3_r1000nm": {
+      "u_50pct_deposition_m_per_s": 0.00933718378780994,
+      "u_90pct_deposition_m_per_s": 0.0028107723951582213
+    }
+  },
+  "falsifiable_predictions": [
+    "If colloidal fallout dominates a sediment-hosted deposit, coarse/compact flocs should deposit more proximally than fine/porous ones for a given flow/depth scenario.",
+    "Measured fluid flow velocity, path length and depositional depth can be inserted into St = v_s L/(u H) to predict the deposited size/density class; if natural sorting contradicts this, a single passive-fallout mechanism is inadequate.",
+    "If observed basinal flow velocities are far above u50 for all observed particle classes, particles remain suspended and local deposition requires aggregation/chemical trapping/flow stagnation."
+  ],
+  "limitations": [
+    "No natural flow velocity, path length or water depth measurements were added; grids are scenarios.",
+    "Settling velocities come from the Ag2S 130 C fractal-floc proxy and compact mass grid, not sediment-hosted brine calibration.",
+    "Large aggregates (Re > 0.1 in the Ag-benchmark fluid) are flagged; Stokes settling is not valid there.",
+    "Plug-flow layer model ignores turbulence, resuspension, floc breakup, chemical reaction and variable permeability."
+  ]
+}

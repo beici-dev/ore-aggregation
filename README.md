@@ -34,6 +34,7 @@
 - `docs/phase19_research_opportunities.md`：Phase 19 独立论文级科研机会组合（8 个方向，含快速新颖性筛选）
 - `docs/phase20_isotope_sediment_opportunities.md`：Phase 20 面向同位素地球化学+沉积学+矿床学的 8 个定制独立论文方向（含 T8）
 - `docs/phase22_t8_screening.md`：Phase 22 新候选 T8 快速筛选记录（Burgess Shale 型黑色页岩微生物 vs 胶体银富集）
+- `docs/phase23_t1_transport_scaling.md`：Phase 23 T1 沉积容矿胶体硫化物沉降—平流尺度筛查（无新测量）
 - `docs/phase21_t3_detection_design.md`：Phase 21 T3 颗粒附着碳酸盐团簇同位素的检测功效与分阶段实验设计（无新测量）
 - `literature/web_evidence_excerpts.json`：网络核验来源的引文摘录（2026-12-16 获取）
 - `literature/fulltext_evidence_excerpts.json`：Phase 12 开放获取全文/作者稿的引文摘录（2026-12-16 获取）
@@ -44,7 +45,7 @@
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
 - `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/run_phase14.py`、`src/run_phase15.py`、`src/run_phase16.py`、`src/run_phase17.py`、`src/run_phase18.py`、`src/run_phase19.py`、`src/run_phase20.py`、`src/run_phase21.py`、`src/screen_phase19.py`、`src/screen_phase20.py`、`src/screen_phase22.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`、`src/plot_phase14.py`、`src/plot_phase15.py`、`src/plot_phase16.py`、`src/plot_phase17.py`、`src/plot_phase18.py`、`src/plot_phase19.py`、`src/plot_phase20.py`、`src/plot_phase21.py`：参数扫描、证据审计与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/run_phase14.py`、`src/run_phase15.py`、`src/run_phase16.py`、`src/run_phase17.py`、`src/run_phase18.py`、`src/run_phase19.py`、`src/run_phase20.py`、`src/run_phase21.py`、`src/run_phase23.py`、`src/screen_phase19.py`、`src/screen_phase20.py`、`src/screen_phase22.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`、`src/plot_phase14.py`、`src/plot_phase15.py`、`src/plot_phase16.py`、`src/plot_phase17.py`、`src/plot_phase18.py`、`src/plot_phase19.py`、`src/plot_phase20.py`、`src/plot_phase21.py`、`src/plot_phase23.py`：参数扫描、证据审计与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
@@ -202,7 +203,7 @@
 
 ## Phase 20 关键观察（同位素地球化学+沉积学+矿床学定制方向）
 
-- 按专业“矿物学岩石学矿床学”、方向“同位素地球化学和沉积学”定制 7 个独立论文候选（T1–T7）：沉积容矿胶体硫化物沉降、非经典硫化物生长同位素分馏、颗粒附着碳酸盐团簇同位素、Ag2S 成岩 Ag 同位素、REE 黏土岩纳米聚集同位素、热泉/湖泊胶体金属脉冲档案、缺氧沉积物颗粒穿梭金属同位素。
+- 按专业“矿物学岩石学矿床学”、方向“同位素地球化学和沉积学”定制 8 个独立论文候选（T1–T8）：沉积容矿胶体硫化物沉降、非经典硫化物生长同位素分馏、颗粒附着碳酸盐团簇同位素、Ag2S 成岩 Ag 同位素、REE 黏土岩纳米聚集同位素、热泉/湖泊胶体金属脉冲档案、缺氧沉积物颗粒穿梭金属同位素、Burgess Shale 型黑色页岩微生物 vs 胶体银富集。
 - 快速筛选：Crossref 元数据 27 组检索、162 条记录（OpenAlex 搜索返回 HTTP 429 后改用 Crossref）；最近邻 27 个 DOI 元数据全部保存并校验；**不是系统综述，不保证“未被发现”或子刊接收**。
 - 近端试点：T3、T1、T5、T6；高风险高回报：T2、T4、T7、T8（Phase 22 新增：Burgess Shale 型黑色页岩微生物 vs 胶体银富集，6 组 Crossref 检索/36 条记录/6 个最近邻 DOI）。
 - 图见 `figures/phase20_isotope_sediment_opportunities.png`；详见 `docs/phase20_isotope_sediment_opportunities.md` 与 `docs/phase22_t8_screening.md`。
@@ -214,6 +215,15 @@
 - 样品异质性会抬高门槛：n=5、功效 0.8 时，若样品/分析标准差比 r=1，则所需倍数从 1.7719σ 增至 2.5058σ。
 - 预注册分阶段设计 D1–D6：D1 测分析精度 σ；D2/D3 在 25/50 °C 比较经典 vs ACC→颗粒附着方解石；D4 混合线性校准；D5 天然沉积档案筛查；D6 决策门。
 - 条件性假设 σ 情景、功效表与设计矩阵见 `results/phase21_*.csv/json`；图见 `figures/phase21_t3_detection_design.png`；详见 `docs/phase21_t3_detection_design.md`。
+
+## Phase 23 关键观察（T1 沉降—平流尺度筛查）
+
+- 针对 Phase 20 近端方向 T1（沉积容矿胶体硫化物沉降）做一维沉降层/平流尺度试算：无新测量，$L,H,u$ 网格为示意参数，不是天然盆地观测；沉降速度来自 Phase 15 的 Ag₂S 130 °C 分形代理。
+- 25 个颗粒类别 × 45 网格 = 1125 行；50% 沉积临界流速 $u_{50}=v_sL/(H\ln 2)$。在 $L=1000$ m、$H=10$ m 时，$u_{50}$ 从 Df=2/5 nm 的 $2.334\times10^{-7}$ m/s 增至 1 µm 的 $4.669\times10^{-5}$ m/s；Df=3/1 µm 为 $9.337\times10^{-3}$ m/s，比多孔絮体高约 200 倍。
+- 参考情景 $L=1000$ m、$H=10$ m、$u=10^{-7}$ m/s 下，5 nm 颗粒沉积分数 0.8017，Df=2/25 nm 为 0.99969，≥100 nm 几乎为 1。
+- Stokes 警告：Ag 基准流体中仅 Df=2.8/10 µm（Re=0.1253）与 Df=3/10 µm（Re=0.5728）超出 Re≤0.1；其余类别可用。
+- 可证伪预测：被动沉降主导的沉积容矿矿石应显示粒径/密度（Df）—搬运距离分选；若观测流场远高于 $u_{50}$ 却仍大量就地富集，则需附加捕集机制。
+- 图见 `figures/phase23_t1_settling_regime.png`；详见 `docs/phase23_t1_transport_scaling.md`。
 
 ## 复现
 
@@ -264,6 +274,8 @@ python src/run_phase20.py
 python src/plot_phase20.py
 python src/run_phase21.py
 python src/plot_phase21.py
+python src/run_phase23.py
+python src/plot_phase23.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```
