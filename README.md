@@ -13,11 +13,13 @@
 - `PROPOSAL.md`：一页中文提案
 - `docs/phase1_report.md`：Phase 1 模型、结果与局限
 - `docs/phase2_report.md`：Phase 2 1D 流动—聚集—沉降结果与局限
+- `docs/phase3_dlvo_report.md`：Phase 3 DLVO 筛选与流体化学约束
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
 - `src/aggregation.py`：分段 Smoluchowski 模型（Brownian + shear + differential settling）
 - `src/transport.py`：1D 栓塞流聚集—沉降输运模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/plot_phase1.py`、`src/plot_phase2.py`：参数扫描与作图
-- `tests/test_aggregation.py`、`tests/test_transport.py`：质量守恒、零黏附、核函数测试
+- `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`：参数扫描与作图
+- `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`：质量守恒、零黏附、核函数与 Debye 长度测试
 - `results/`、`figures/`：可复现结果与图
 
 ## Phase 1 关键观察
@@ -36,6 +38,13 @@
 - 解释：存在一个有限的“下游聚焦窗口”；停留时间过短则沉积量太小，过长则在入口附近过早沉完。这是对断层阀脉动持续时间的一个可检验假说。
 - 质量守恒最大相对误差 $1.56\times10^{-5}$；图见 `figures/phase2_transport.png`、`figures/phase2_profiles.png`。
 
+## Phase 3 关键观察
+
+- 5 nm 等球、250°C、$A_H=10^{-20}$ J、$\varepsilon_r=30$ 的 DLVO 筛选：165 个 $(I,|\psi|)$ 点中，$\alpha\ge0.1$ 有 117 点，$\alpha\ge0.01$ 有 149 点，最小 $\alpha\approx8.3\times10^{-4}$。
+- 高表面电位会显著压低黏附效率：$I=0.1$ M 时，$|\psi|=60$ mV 给出 $\alpha\approx0.337$，$|\psi|=80$ mV 降到 $\alpha\approx0.077$；低盐度 $I=0.001$ M、$|\psi|=80$ mV 时 $\alpha\approx0.012$。
+- 这与 Phase 1 的浓度/黏附门槛相交：流体化学若使 $|\psi|$ 高或盐度低，微粒聚集—沉降路径会被 DLVO 能垒进一步抑制。
+- DLVO 参数尚未标定，仅提出待验证的物理化学窗口；图见 `figures/phase3_dlvo_alpha.png`。
+
 ## 复现
 
 ```bash
@@ -44,6 +53,8 @@ python src/run_phase1.py
 python src/plot_phase1.py
 python src/run_phase2.py
 python src/plot_phase2.py
+python src/run_phase3.py
+python src/plot_phase3.py
 python -m pytest tests -q
 ```
 
