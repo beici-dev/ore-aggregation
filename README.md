@@ -1,0 +1,42 @@
+# 物以类聚：流体中成矿微粒的聚集—输运—定位—放大机制
+
+**Project AGGREGATE**（Phase 1 bootstrap）
+
+**核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
+
+**当前状态：** 已建立 Phase 1 的可复现颗粒聚集基线模型；结果只是探索性参数约束，不是自然发现，也未经过外部评审。
+
+## 文件
+
+- `CHARTER.md`：研究宪章、三个子问题、假说与证伪标准
+- `RESEARCH_PLAN.md`：12 个月路线图
+- `PROPOSAL.md`：一页中文提案
+- `docs/phase1_report.md`：Phase 1 模型、结果与局限
+- `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
+- `src/aggregation.py`：分段 Smoluchowski 模型（Brownian + shear + differential settling）
+- `src/run_phase1.py`、`src/plot_phase1.py`：参数扫描与作图
+- `tests/test_aggregation.py`：质量守恒、零黏附、核函数测试
+- `results/`、`figures/`：可复现结果与图
+
+## Phase 1 关键观察
+
+- 在 $C_0=1$ mg L$^{-1}$、5 nm 单体、30 min 条件下，即使 $\alpha=1$ 且 $G=100$ s$^{-1}$，$>1\ \mu$m 聚集体质量分数也仅约 $10^{-6}$；
+- 在 $C_0=10$ mg L$^{-1}$、$\alpha=1$ 时，$G=1$ 和 $G=100$ s$^{-1}$ 的 $>1\ \mu$m 质量分数分别为 0.026 和 0.161；
+- 90 个网格点中只有 5 个点超过 0.01；质量守恒最大相对误差约 $1.0\times10^{-9}$。
+- 解释：微粒聚集路径的可行性高度依赖颗粒负载、黏附效率和有效停留时间；下一步需要 DLVO/表面化学约束和断层阀耦合。
+
+## 复现
+
+```bash
+python src/fetch_literature.py   # 可选：重新获取 OpenAlex 筛选表
+python src/run_phase1.py
+python src/plot_phase1.py
+python -m pytest tests -q
+```
+
+## 下一步
+
+1. 完成 30–50 篇核心文献的全文筛选与参数提取（含实验约束）；
+2. 用 DLVO/表面化学模型替换集总 $\alpha$；
+3. 将模型耦合到二维 Darcy 断层阀流动与脉动排泄模型；
+4. 与可能的导师/合作者讨论自然样品与实验验证路径。

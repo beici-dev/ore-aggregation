@@ -1,0 +1,49 @@
+{
+  "model": "sectional Smoluchowski aggregation (Brownian + shear + differential settling)",
+  "t_end_s": 1800.0,
+  "alphas": [
+    0.0001,
+    0.00031622776601683794,
+    0.001,
+    0.0031622776601683794,
+    0.01,
+    0.03162277660168379,
+    0.1,
+    0.31622776601683794,
+    1.0
+  ],
+  "G_s-1": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "C0_kg_m3": [
+    0.001,
+    0.01
+  ],
+  "default_params": {
+    "T": 523.15,
+    "mu": 0.00015,
+    "rho_p": 3500.0,
+    "rho_f": 850.0,
+    "r0": 5e-09,
+    "r_max": 0.001,
+    "n_bins": 48,
+    "C0": 0.001,
+    "alpha": 0.01,
+    "G": 1.0,
+    "include_settling_kernel": true
+  },
+  "code_sha256": "474502728a50b9620066b1586e3a5acc754d57479c0e589daa2197a0354ec89b",
+  "runtime_s": 13.52,
+  "summary": {
+    "t_end_s": 1800.0,
+    "n_grid_points": 90,
+    "max_mass_relative_error": 1.0418963828093995e-09,
+    "max_mass_fraction_gt1um": 0.1611647360882291,
+    "grid_points_with_frac_gt1um_above_0.01": 5,
+    "note": "Exploratory sweep; numeric defaults are illustrative hydrothermal values, not site-calibrated."
+  }
+}

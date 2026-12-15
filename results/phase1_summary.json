@@ -1,0 +1,8 @@
+{
+  "t_end_s": 1800.0,
+  "n_grid_points": 90,
+  "max_mass_relative_error": 1.0418963828093995e-09,
+  "max_mass_fraction_gt1um": 0.1611647360882291,
+  "grid_points_with_frac_gt1um_above_0.01": 5,
+  "note": "Exploratory sweep; numeric defaults are illustrative hydrothermal values, not site-calibrated."
+}
