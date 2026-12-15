@@ -1,10 +1,10 @@
 # 物以类聚：流体中成矿微粒的聚集—输运—定位—放大机制
 
-**Project AGGREGATE**（Phase 8）
+**Project AGGREGATE**（Phase 9）
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** 已建立 Phase 1–8 的可复现探索性模型链：分段聚集、1D 流动—沉降、DLVO 筛选、DLVO—输运耦合可行域、周期性流动（断层阀运动学代理）、二维 Darcy 断层阀离线耦合与绝对时间尺度约束、三类候选桥接机制检验，以及单因素参数敏感性与分箱分辨率审计；结果只是探索性参数约束，不是自然发现，也未经过外部评审。
+**当前状态：** 已建立 Phase 1–9 的可复现探索性模型链：分段聚集、1D 流动—沉降、DLVO 筛选、DLVO—输运耦合可行域、周期性流动（断层阀运动学代理）、二维 Darcy 断层阀离线耦合与绝对时间尺度约束、三类候选桥接机制检验、单因素敏感性，以及高分辨率收敛与 64 样本联合 LHS 不确定性审计；结果仍是探索性模型约束，不是自然发现，也未经过外部评审。
 
 ## 文件
 
@@ -12,7 +12,7 @@
 - `RESEARCH_PLAN.md`：12 个月路线图
 - `PROPOSAL.md`：一页中文提案
 - `MANUSCRIPT.md`：v0.1 工作论文（方法、结果、局限；编号数字可经 `src/audit_manuscript.py` 追溯到 `results/`）
-- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 8 幅图）
+- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 9 幅图）
 - `docs/phase1_report.md`：Phase 1 模型、结果与局限
 - `docs/phase2_report.md`：Phase 2 1D 流动—聚集—沉降结果与局限
 - `docs/phase3_dlvo_report.md`：Phase 3 DLVO 筛选与流体化学约束
@@ -21,6 +21,7 @@
 - `docs/phase6_report.md`：Phase 6 二维 Darcy 断层阀耦合与时间尺度约束
 - `docs/phase7_report.md`：Phase 7 跨越尺度差距的候选机制检验与求解器回归验证
 - `docs/phase8_report.md`：Phase 8 单因素参数敏感性与分箱分辨率审计
+- `docs/phase9_report.md`：Phase 9 高分辨率收敛与联合 LHS 不确定性审计
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
 - `literature/evidence_notes.md`：初步证据笔记（天然 Au/Ag 微粒与聚集线索）
 - `src/aggregation.py`：分段 Smoluchowski 模型（Brownian + shear + differential settling）
@@ -28,7 +29,7 @@
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
 - `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`：参数扫描与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`：参数扫描与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
@@ -100,6 +101,13 @@
 - 分箱分辨率：$n_{\\mathrm{bins}}=16\\to64$ 时下游回收率从 0.2749 增至 0.3700；48 与 64 的相对变化为回收率 0.0136、下游占比 0.0347，说明分箱离散化仍是约 3.5% 量级的不确定性来源。
 - 最大质量守恒误差 $8.62\\times10^{-8}$；图见 `figures/phase8_sensitivity.png`。
 
+## Phase 9 关键观察
+
+- 分辨率收敛：稳态输运固定点 $n_{\\mathrm{bins}}=48\\to320$ 时下游回收率 0.3651→0.3736（相对变化 0.0235），下游占比 0.5371→0.5818（相对变化 0.0833）；局部阀 $48\\to128$ 的回收率/占比相对变化约 0.0084/0.0083。
+- 高分辨率（$n_{\\mathrm{bins}}=192$）单因素复算：最优 $T_{\\mathrm{eff}}$ 仍为 $1673.5$–$16735.1$ s，最大回收率 0.3471–0.5259，所需加速因子最低 $9.536\\times10^{5}$、最高 $1.907\\times10^{8}$。
+- 64 样本联合 LHS（$\\alpha$ 0.01–1、$C_0$ 1–100 mg/L、$H$ 0.1–10 mm、$G_{\\mathrm{mean}}$ 10–1000 s$^{-1}$、$f$ 0.04–0.16，种子 20261215）：最优 $T_{\\mathrm{eff}}$ 中位 14224.5 s；最大回收率 5/50/95% 分位 0.3253/0.3455/0.4856；所需加速因子下界 5/50/95% 分位 $1.6128\\times10^{5}$/$1.1219\\times10^{6}$/$5.9281\\times10^{6}$；98.4% 样本的加速下界 $>10^{5}$，53.1% $>10^{6}$。
+- 最大质量守恒误差 $6.54\\times10^{-7}$；图见 `figures/phase9_uq.png`。
+
 ## 复现
 
 ```bash
@@ -120,6 +128,8 @@ python src/run_phase7.py
 python src/plot_phase7.py
 python src/run_phase8.py
 python src/plot_phase8.py
+python src/run_phase9.py
+python src/plot_phase9.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```
@@ -129,6 +139,6 @@ python src/audit_manuscript.py
 ## 下一步
 
 1. 完成 30–50 篇核心文献的全文筛选与参数提取（含 Au–Ag–S 体系的实验约束）；
-2. 用实验 ξ 电位/聚集数据标定 DLVO 与 $\alpha$，替换示例参数并做联合概率不确定性传播；
+2. 用实验 ξ 电位/聚集数据标定 DLVO 与 $\alpha$，替换示例参数并做基于观测分布的概率不确定性传播；
 3. 对 Phase 7 三类桥接机制分别寻找独立观测/实验判据：通道化倍率、局部快速阀周期、再悬浮/沉降抑制与下游触发沉积；
-4. 提升分箱分辨率/自适应离散并升级为裂隙尺度流动—颗粒输运—局部沉积触发模型；在外部验证前保持工作论文与探索性结果定位，不将模型结果表述为已证实的成矿机制。
+4. 采用 ≥192 分箱或自适应离散并升级为裂隙尺度流动—颗粒输运—局部沉积触发模型；在外部验证前保持工作论文与探索性结果定位，不将模型结果表述为已证实的成矿机制。

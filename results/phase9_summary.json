@@ -1,0 +1,77 @@
+{
+  "seed": 20261215,
+  "n_samples": 64,
+  "ranges": {
+    "alpha": [
+      0.01,
+      1.0
+    ],
+    "C0_mg_L": [
+      1.0,
+      100.0
+    ],
+    "H_m": [
+      0.0001,
+      0.01
+    ],
+    "G_mean_per_s": [
+      10.0,
+      1000.0
+    ],
+    "duty": [
+      0.04,
+      0.16
+    ]
+  },
+  "uq": {
+    "max_yield_q05": 0.32529010140943576,
+    "max_yield_q50": 0.34551844984292535,
+    "max_yield_q95": 0.48557702260912283,
+    "T_eff_s_q05": 2692.5536528738476,
+    "T_eff_s_q50": 14224.483193588268,
+    "T_eff_s_q95": 99975.13818663897,
+    "acceleration_min_q05": 161276.1302625699,
+    "acceleration_min_q50": 1121938.0939061458,
+    "acceleration_min_q95": 5928087.369595113,
+    "acceleration_max_q05": 3225522.6052513984,
+    "acceleration_max_q50": 22438761.87812292,
+    "acceleration_max_q95": 118561747.39190228,
+    "delta_vs_steady_q05": 0.005717328883816542,
+    "delta_vs_steady_q50": 0.19654813554150166,
+    "delta_vs_steady_q95": 0.37633487932870036,
+    "fraction_max_yield_gt_0.1": 1.0,
+    "fraction_acceleration_min_gt_1e5": 0.984375,
+    "fraction_acceleration_min_gt_1e6": 0.53125,
+    "fraction_acceleration_min_gt_1e7": 0.046875,
+    "fraction_max_yield_above_steady": 1.0,
+    "n_boundary_optimum": 0,
+    "n_radau_fallbacks": 1
+  },
+  "oat_nbins192": {
+    "T_eff_min_s": 1673.5138272852864,
+    "T_eff_max_s": 16735.138272852866,
+    "max_yield_min": 0.34714605490171824,
+    "max_yield_max": 0.5258860303451917,
+    "acceleration_min_abs": 953597.9027319192,
+    "acceleration_max_abs": 190719580.5463839
+  },
+  "resolution_transport": {
+    "n_bins_48_yield": 0.3650520400771303,
+    "n_bins_320_yield": 0.37361325671543993,
+    "relative_yield_change_48_to_320": 0.023452044361951096,
+    "n_bins_48_share": 0.5371094217017839,
+    "n_bins_320_share": 0.5818344003779539,
+    "relative_share_change_48_to_320": 0.08326977124039796
+  },
+  "resolution_valve": {
+    "n_bins_48_yield": 0.4641348362734923,
+    "n_bins_128_yield": 0.4680307379925712,
+    "relative_yield_change_48_to_128": 0.008393900682738832,
+    "n_bins_48_share": 0.4775397171342578,
+    "n_bins_128_share": 0.48148424930995565,
+    "relative_share_change_48_to_128": 0.00826011331448869
+  },
+  "max_mass_relative_error": 6.536351659924833e-07,
+  "note": "High-resolution checks and 64-sample joint Latin-hypercube sweep for the 1-D channelized open-pass approximation; deterministic seed; parameter ranges illustrative, not calibrated to natural data.",
+  "runtime_s": 495.5152955055237
+}
