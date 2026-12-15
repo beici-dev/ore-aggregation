@@ -12,10 +12,12 @@
 - `RESEARCH_PLAN.md`：12 个月路线图
 - `PROPOSAL.md`：一页中文提案
 - `docs/phase1_report.md`：Phase 1 模型、结果与局限
+- `docs/phase2_report.md`：Phase 2 1D 流动—聚集—沉降结果与局限
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
 - `src/aggregation.py`：分段 Smoluchowski 模型（Brownian + shear + differential settling）
-- `src/run_phase1.py`、`src/plot_phase1.py`：参数扫描与作图
-- `tests/test_aggregation.py`：质量守恒、零黏附、核函数测试
+- `src/transport.py`：1D 栓塞流聚集—沉降输运模型
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/plot_phase1.py`、`src/plot_phase2.py`：参数扫描与作图
+- `tests/test_aggregation.py`、`tests/test_transport.py`：质量守恒、零黏附、核函数测试
 - `results/`、`figures/`：可复现结果与图
 
 ## Phase 1 关键观察
@@ -25,12 +27,23 @@
 - 90 个网格点中只有 5 个点超过 0.01；质量守恒最大相对误差约 $1.0\times10^{-9}$。
 - 解释：微粒聚集路径的可行性高度依赖颗粒负载、黏附效率和有效停留时间；下一步需要 DLVO/表面化学约束和断层阀耦合。
 
+## Phase 2 关键观察
+
+- 在 $10$ mg L$^{-1}$、$\alpha=1$、$G=100$ s$^{-1}$、$H=1$ mm 下扫描停留时间 $T\in[10,86400]$ s：
+  - $T=205$ s 时总保留率 0.299，但沉积物下游半段占 62.9%（等效一阶溶解沉淀 45.6%）；
+  - $T=562$ s 时总保留率 0.765，下游半段占 43.1%（等效 32.6%），下游半段绝对回收率最大约 0.330；
+  - $T=1538$ s 时保留率 0.979，但沉积转向入口附近（下游半段 10.8%，等效 12.7%）。
+- 解释：存在一个有限的“下游聚焦窗口”；停留时间过短则沉积量太小，过长则在入口附近过早沉完。这是对断层阀脉动持续时间的一个可检验假说。
+- 质量守恒最大相对误差 $1.56\times10^{-5}$；图见 `figures/phase2_transport.png`、`figures/phase2_profiles.png`。
+
 ## 复现
 
 ```bash
 python src/fetch_literature.py   # 可选：重新获取 OpenAlex 筛选表
 python src/run_phase1.py
 python src/plot_phase1.py
+python src/run_phase2.py
+python src/plot_phase2.py
 python -m pytest tests -q
 ```
 

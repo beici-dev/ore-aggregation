@@ -1,0 +1,26 @@
+{
+  "n_grid": 40,
+  "n_shear_grid": 30,
+  "max_mass_relative_error": 1.5569060942688395e-05,
+  "transit_s_range": [
+    10.0,
+    86399.99999999999
+  ],
+  "C0_mg_L": 10.0,
+  "capture_H_m": 0.001,
+  "max_downstream_half_yield": {
+    "value": 0.33016427672684545,
+    "alpha": 1.0,
+    "G": 100.0,
+    "transit_s": 561.7740362082047,
+    "retained_fraction": 0.765497517380863
+  },
+  "max_downstream_localization_advantage": {
+    "value": 0.18523493721003664,
+    "alpha": 1.0,
+    "G": 100.0,
+    "transit_s": 27.37728744567045,
+    "retained_fraction": 0.013122923067649872
+  },
+  "max_shear_effect_on_retention": 0.011693824415569876
+}
