@@ -89,8 +89,11 @@ class PlugFlowTransport:
 def run_transport(alpha: float, G: float, C0: float, transit_s: float,
                   capture_H_m: float = 1e-3, n_bins: int = 48, r_max: float = 1e-3,
                   method: str = "BDF", rtol: float = 1e-7, atol: float = 1e-11,
-                  max_step: float = float("inf")):
-    p = ModelParams(alpha=alpha, G=G, C0=C0, n_bins=n_bins, r_max=r_max)
+                  max_step: float = float("inf"),
+                  T: float = 523.15, mu: float = 1.5e-4,
+                  rho_p: float = 3500.0, rho_f: float = 850.0, r0: float = 5e-9):
+    p = ModelParams(alpha=alpha, G=G, C0=C0, n_bins=n_bins, r_max=r_max,
+                    T=T, mu=mu, rho_p=rho_p, rho_f=rho_f, r0=r0)
     tr = PlugFlowTransport(p, transit_s=transit_s, capture_H_m=capture_H_m)
     xis, states = tr.simulate(method=method, rtol=rtol, atol=atol, max_step=max_step)
     out = tr.metrics(xis, states)

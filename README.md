@@ -4,7 +4,7 @@
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** v0.7.0 已发布（GitHub/Zenodo/公开平台）；Phase 1–11 的可复现探索性模型链已完成，并在发布后补充 Phase 12：全文/网络核验参数提取与 Au vs Ag 目标体系筛选（详见 `docs/phase12_report.md`；论文 v0.8 待整合）。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
+**当前状态：** v0.7.0 已发布（GitHub/Zenodo/公开平台）；Phase 1–11 的可复现探索性模型链已完成，并在发布后补充 Phase 12（全文/网络核验参数提取与 Au vs Ag 目标体系筛选）和 Phase 13（Ag-first、Poshan 型 ~130 °C 基准更新），详见 `docs/phase12_report.md`、`docs/phase13_report.md`；论文 v0.8 待整合。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
 
 ## 文件
 
@@ -25,6 +25,7 @@
 - `docs/phase10_report.md`：Phase 10 文献证据约束审计与模型参数对照
 - `docs/phase11_report.md`：Phase 11 网络核验证据更新与 DLVO/断层阀一致性检查
 - `docs/phase12_report.md`：Phase 12 全文/网络核验参数提取与 Au vs Ag 目标体系筛选
+- `docs/phase13_report.md`：Phase 13 Ag-first（Poshan 型 ~130 °C）基准更新
 - `literature/web_evidence_excerpts.json`：网络核验来源的引文摘录（2026-12-16 获取）
 - `literature/fulltext_evidence_excerpts.json`：Phase 12 开放获取全文/作者稿的引文摘录（2026-12-16 获取）
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
@@ -34,7 +35,7 @@
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
 - `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`：参数扫描、证据审计与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`：参数扫描、证据审计与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
@@ -137,6 +138,15 @@
 - 目标评分：加权总分 Au 19、Ag 18（满分 24），但 Au 优势仅来自已有实验/DLVO 数据；把“流体浓度与 $C_0$ 重叠”作为硬门槛后，推荐**富 Ag 的 Au–Ag–S 浅成低温体系（Ag₂S/acanthite 为首要天然目标，Poshan 型 ~130 °C）**，El Hilo 型沸腾 Au–Ag 体系作为共同/次目标；Au 实验数据仅作临时 DLVO 类比。
 - 图见 `figures/phase12_evidence.png`。
 
+## Phase 13 关键观察（Ag-first ~130 °C 基准）
+
+- 基准：$T=130$ °C、水近似黏度 $2.1106\times10^{-4}$ Pa s、$\varepsilon_r=48.514$、$\rho_f=934$ kg/m³、$\rho_p=7200$ kg/m³（acanthite 近似）、$r_0=5$ nm。
+- 盐度：Poshan 早期盐度上限 5.1 wt% NaCl 当量约 0.9196 mol/kg 水，为经典 DLVO 0.2 M 上限的 4.60 倍；El Hilo 13.9–18.7 wt% 约 2.762–3.936 mol/kg 水（13.8–19.7 倍）。自然盐度整体超出经典 DLVO 可信范围。
+- 聚集：130 °C、10 mg/L、$\alpha=1$、$G=100$ s⁻¹、30 min 时 $>1\ \mu$m 质量分数仅 0.0031（中位 0.413 $\\mu$m；旧默认 250 °C/3500 密度为 0.161）；30 mg/L 时升至 0.275。
+- 输运：Ag 基准最大下游回收率 0.3406（$T=630.96$ s，保留率 0.6946、下游占比 0.4903）；敏感性最大回收率 0.3284–0.3394、最优 $T$ 398.1–1584.9 s。
+- 通道化开放期通过：$\\alpha=1$ 最大 0.3662（$T_{\\mathrm{eff}}=6791.45$ s），所需加速 $2.350\\times10^{6}$–$4.700\\times10^{7}$ 倍；α=0.1/0.3 最大值 0.3427/0.3536。尺度差距结论未变。
+- 图见 `figures/phase13_ag_benchmark.png`。
+
 ## 复现
 
 ```bash
@@ -165,6 +175,8 @@ python src/run_phase11.py
 python src/plot_phase11.py
 python src/run_phase12.py
 python src/plot_phase12.py
+python src/run_phase13.py
+python src/plot_phase13.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```

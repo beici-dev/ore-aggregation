@@ -1,0 +1,6 @@
+case,salinity_wt_percent_NaCl_equiv,approx_mol_per_kg_water,dlvo_validity_M,ratio_to_dlvo_bound,outside_classical_DLVO,note
+Poshan_early_max,5.1,0.9195889761837274,0.2,4.597944880918637,1,Poshan early stage salinity upper bound
+ElHilo_13.9,13.9,2.7624946240662176,0.2,13.812473120331088,1,El Hilo fluid inclusion lower salinity
+ElHilo_18.7,18.7,3.9358709808864,0.2,19.679354904432,1,El Hilo fluid inclusion upper salinity
+au2025_14,14.0,2.785603998535568,0.2,13.92801999267784,1,El Hilo 2025 sample lower salinity
+au2025_19,19.0,4.013824456443667,0.2,20.069122282218334,1,El Hilo 2025 sample upper salinity

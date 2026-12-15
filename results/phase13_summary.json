@@ -1,0 +1,159 @@
+{
+  "benchmark": {
+    "T_C": 130.0,
+    "T_K": 403.15,
+    "mu_Pa_s": 0.00021105979686151892,
+    "eps_r": 48.51445,
+    "rho_f_kg_m3": 934.0,
+    "rho_p_kg_m3": 7200.0,
+    "r0_nm": 5.0,
+    "note": "Illustrative Poshan-like Ag2S benchmark; water properties from correlations, acanthite density approximate; not calibrated."
+  },
+  "salinity_validity": {
+    "dlvo_upper_M": 0.2,
+    "poshan_early_max_wt_percent": 5.1,
+    "poshan_early_mol_per_kg": 0.9195889761837274,
+    "elhilo_13.9_mol_per_kg": 2.7624946240662176,
+    "elhilo_18.7_mol_per_kg": 3.9358709808864,
+    "all_natural_salinities_outside_classical_DLVO": true
+  },
+  "aggregation_10mgL": {
+    "gt1um_alpha1": 0.003098567202806053,
+    "median_um_alpha1": 0.41339367975844754
+  },
+  "aggregation_30mgL": {
+    "gt1um_alpha1": 0.2753869513999614,
+    "median_um_alpha1": 0.6949276262901027
+  },
+  "transport_baseline": {
+    "max_yield": 0.3405506950172521,
+    "best_transit_s": 630.957344480193,
+    "retained_fraction": 0.69462901179167,
+    "downstream_half_fraction_of_deposit": 0.4902627002849523,
+    "max_localization_advantage": 0.18502648807597033,
+    "max_localization_advantage_transit_s": 25.118864315095795,
+    "max_mass_relative_error": 1.5059587354926407e-08,
+    "radau_fallbacks": 0
+  },
+  "transport_sensitivity": {
+    "max_yield_min": 0.32839979961181703,
+    "max_yield_max": 0.33937745033913147,
+    "best_transit_min_s": 398.1071705534973,
+    "best_transit_max_s": 1584.893192461114,
+    "optima": [
+      {
+        "case": "baseline",
+        "C0_mg_L": 10.0,
+        "r0_nm": 5.0,
+        "rho_p": 7200.0,
+        "best_transit_s": 630.957344480193,
+        "max_yield": 0.3371327340382325,
+        "retained_fraction": 0.7055309748546117,
+        "downstream_half_fraction_of_deposit": 0.4778425697152492,
+        "max_mass_relative_error": 2.61202459661547e-09
+      },
+      {
+        "case": "C0_1mgL",
+        "C0_mg_L": 1.0,
+        "r0_nm": 5.0,
+        "rho_p": 7200.0,
+        "best_transit_s": 1584.893192461114,
+        "max_yield": 0.33493288944994487,
+        "retained_fraction": 0.6992588992342824,
+        "downstream_half_fraction_of_deposit": 0.47898266266859146,
+        "max_mass_relative_error": 1.2149079520185069e-09
+      },
+      {
+        "case": "C0_30mgL",
+        "C0_mg_L": 30.0,
+        "r0_nm": 5.0,
+        "rho_p": 7200.0,
+        "best_transit_s": 398.1071705534973,
+        "max_yield": 0.33937745033913147,
+        "retained_fraction": 0.7037106913049723,
+        "downstream_half_fraction_of_deposit": 0.48226843009843223,
+        "max_mass_relative_error": 2.733792014986136e-08
+      },
+      {
+        "case": "r0_15nm",
+        "C0_mg_L": 10.0,
+        "r0_nm": 14.999999999999998,
+        "rho_p": 7200.0,
+        "best_transit_s": 630.957344480193,
+        "max_yield": 0.3382640439923653,
+        "retained_fraction": 0.7021310332491701,
+        "downstream_half_fraction_of_deposit": 0.48176768718941265,
+        "max_mass_relative_error": 1.9378680882198296e-09
+      },
+      {
+        "case": "r0_25nm",
+        "C0_mg_L": 10.0,
+        "r0_nm": 25.0,
+        "rho_p": 7200.0,
+        "best_transit_s": 630.957344480193,
+        "max_yield": 0.33860595040837155,
+        "retained_fraction": 0.7005325585462109,
+        "downstream_half_fraction_of_deposit": 0.48335505077889296,
+        "max_mass_relative_error": 1.4450662888521038e-12
+      },
+      {
+        "case": "rho_p_3500",
+        "C0_mg_L": 10.0,
+        "r0_nm": 5.0,
+        "rho_p": 3500.0,
+        "best_transit_s": 1000.0,
+        "max_yield": 0.32839979961181703,
+        "retained_fraction": 0.8074337915197541,
+        "downstream_half_fraction_of_deposit": 0.4067204061322502,
+        "max_mass_relative_error": 6.535838781296377e-08
+      }
+    ]
+  },
+  "open_pass_ag": {
+    "alpha1_max_yield": 0.3661975786278571,
+    "alpha1_best_T_eff_s": 6791.4520437195215,
+    "alpha1_best_t_open_s": 541.1695265464638,
+    "alpha1_acceleration_min": 2349805.7051995336,
+    "alpha1_acceleration_max": 46996114.10399068,
+    "all_alpha_optima": [
+      {
+        "alpha": 0.1,
+        "best_t_open_s": 1847.8497974222907,
+        "best_T_eff_s": 23189.744927577398,
+        "max_yield": 0.3427047604802321,
+        "retained_fraction": 0.7792391282211455,
+        "downstream_half_fraction_of_deposit": 0.43979408639625395,
+        "acceleration_min": 688174.5706457988,
+        "acceleration_max": 13763491.412915977
+      },
+      {
+        "alpha": 0.3,
+        "best_t_open_s": 1000.0,
+        "best_T_eff_s": 12549.583283190319,
+        "max_yield": 0.3535924865455669,
+        "retained_fraction": 0.7227443808363592,
+        "downstream_half_fraction_of_deposit": 0.4892358846655992,
+        "acceleration_min": 1271643.2409590113,
+        "acceleration_max": 25432864.819180228
+      },
+      {
+        "alpha": 1.0,
+        "best_t_open_s": 541.1695265464638,
+        "best_T_eff_s": 6791.4520437195215,
+        "max_yield": 0.3661975786278571,
+        "retained_fraction": 0.704335610986837,
+        "downstream_half_fraction_of_deposit": 0.5199191591559338,
+        "acceleration_min": 2349805.7051995336,
+        "acceleration_max": 46996114.10399068
+      }
+    ]
+  },
+  "dlvo_130C_alpha_at_0.1M": {
+    "40.0": 0.4040304539935751,
+    "60.0": 0.04550653901234423,
+    "80.0": 0.001374752568197224
+  },
+  "max_mass_relative_error_all": 0.0012404995437745145,
+  "note": "Post-v0.7 Phase 13 benchmark update; exploratory, not calibrated, no new experimental data.",
+  "runtime_s": 39.15691518783569
+}
