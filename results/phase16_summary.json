@@ -1,0 +1,95 @@
+{
+  "n_Df": 5,
+  "Df_values": [
+    2.0,
+    2.3,
+    2.5,
+    2.8,
+    3.0
+  ],
+  "sigma_ln_values": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "ensemble_optima_ranges": {
+    "max_yield_min": 0.1285174548831277,
+    "max_yield_max": 0.44565243867668175,
+    "median_T_eff_min_s": 6791.4520437195215,
+    "median_T_eff_max_s": 58210.321777087214,
+    "acceleration_min_low": 274154.0034778299,
+    "acceleration_max_high": 46996114.10399068
+  },
+  "examples": {
+    "Df2_sigma0": {
+      "Df": 2.0,
+      "sigma_ln": 0.0,
+      "median_T_eff_s": 42851.16546669848,
+      "expected_downstream_yield": 0.44565243867668175,
+      "expected_retained_fraction": 0.6925040018122928,
+      "expected_downstream_share": 0.6435377088224805,
+      "acceleration_min": 372419.1065777029,
+      "acceleration_max": 7448382.131554059
+    },
+    "Df2_sigma1": {
+      "Df": 2.0,
+      "sigma_ln": 1.0,
+      "median_T_eff_s": 42851.16546669848,
+      "expected_downstream_yield": 0.22675139291647006,
+      "expected_retained_fraction": 0.6019594917599729,
+      "expected_downstream_share": 0.3766887905588265,
+      "acceleration_min": 372419.1065777029,
+      "acceleration_max": 7448382.131554059
+    },
+    "Df2_sigma2": {
+      "Df": 2.0,
+      "sigma_ln": 2.0,
+      "median_T_eff_s": 58210.321777087214,
+      "expected_downstream_yield": 0.1321673476514344,
+      "expected_retained_fraction": 0.576607097836835,
+      "expected_downstream_share": 0.22921560998341087,
+      "acceleration_min": 274154.0034778299,
+      "acceleration_max": 5483080.069556599
+    },
+    "Df3_sigma0": {
+      "Df": 3.0,
+      "sigma_ln": 0.0,
+      "median_T_eff_s": 6791.4520437195215,
+      "expected_downstream_yield": 0.3661975786278571,
+      "expected_retained_fraction": 0.7043356109868371,
+      "expected_downstream_share": 0.5199191591559337,
+      "acceleration_min": 2349805.7051995336,
+      "acceleration_max": 46996114.10399068
+    },
+    "Df3_sigma1": {
+      "Df": 3.0,
+      "sigma_ln": 1.0,
+      "median_T_eff_s": 6791.4520437195215,
+      "expected_downstream_yield": 0.21438988125055744,
+      "expected_retained_fraction": 0.6280429074688845,
+      "expected_downstream_share": 0.3413618380224748,
+      "acceleration_min": 2349805.7051995336,
+      "acceleration_max": 46996114.10399068
+    },
+    "Df3_sigma2": {
+      "Df": 3.0,
+      "sigma_ln": 2.0,
+      "median_T_eff_s": 6791.4520437195215,
+      "expected_downstream_yield": 0.1285174548831277,
+      "expected_retained_fraction": 0.576457039852562,
+      "expected_downstream_share": 0.22294368183273133,
+      "acceleration_min": 2349805.7051995336,
+      "acceleration_max": 46996114.10399068
+    }
+  },
+  "fastflow_fraction": {
+    "target_0.01_min_fraction": 0.02243901105914276,
+    "target_0.05_min_fraction": 0.11219505529571379,
+    "target_0.10_min_fraction": 0.22439011059142758,
+    "target_0.10_max_fraction": 0.2731028646609858
+  },
+  "note": "Lognormal ensemble of Phase 15 open-pass curves and two-population fast-flow fraction bound; screening only, no natural path-length distribution calibrated.",
+  "runtime_s": 0.12472057342529297
+}
