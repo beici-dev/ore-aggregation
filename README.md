@@ -1,10 +1,10 @@
 # 物以类聚：流体中成矿微粒的聚集—输运—定位—放大机制
 
-**Project AGGREGATE**（v0.7.0 working paper / preprint; Phase 11）
+**Project AGGREGATE**（v0.8.0 working paper / preprint; Phase 14）
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** v0.7.0 已发布（GitHub/Zenodo/公开平台）；Phase 1–11 的可复现探索性模型链已完成，并在发布后补充 Phase 12（全文/网络核验参数提取与 Au vs Ag 目标体系筛选）、Phase 13（Ag-first、Poshan 型 ~130 °C 基准更新）和 Phase 14（CCC 经验代理与高盐自然流体稳定性情景），详见 `docs/phase12_report.md`–`docs/phase14_report.md`；论文 v0.8 待整合。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
+**当前状态：** v0.8.0 整合 Phase 1–14：分段聚集、1D 输运、DLVO 筛选与可行域、周期脉动、二维 Darcy 断层阀离线耦合与绝对时间尺度约束、三类桥接机制、单因素与联合 LHS 敏感性、高分辨率收敛审计、摘要级与 9 个来源的全文/网络核验证据、Au vs Ag 目标筛选、Ag-first ~130 °C 基准更新，以及高盐 CCC 经验代理情景（详见 `docs/`）。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
 
 ## 文件
 
@@ -12,7 +12,7 @@
 - `RESEARCH_PLAN.md`：12 个月路线图
 - `PROPOSAL.md`：一页中文提案
 - `MANUSCRIPT.md`：v0.1 工作论文（方法、结果、局限；编号数字可经 `src/audit_manuscript.py` 追溯到 `results/`）
-- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 11 幅图）
+- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 14 幅图）
 - `docs/phase1_report.md`：Phase 1 模型、结果与局限
 - `docs/phase2_report.md`：Phase 2 1D 流动—聚集—沉降结果与局限
 - `docs/phase3_dlvo_report.md`：Phase 3 DLVO 筛选与流体化学约束
@@ -195,9 +195,10 @@ python src/audit_manuscript.py
 
 ## 引用与许可
 
-- 预印本 DOI（v0.7.0）：`10.5281/zenodo.25247591`（concept DOI 为 `10.5281/zenodo.25247590`）
-- GitHub Release：`https://github.com/beici-dev/ore-aggregation/releases/tag/v0.7.0`
-- Zenodo 记录：`https://zenodo.org/records/25247591`
+- 预印本 DOI（v0.8.0）：`10.5281/zenodo.25250636`（concept DOI 为 `10.5281/zenodo.25247590`）
+- 上一版本 DOI（v0.7.0）：`10.5281/zenodo.25247591`
+- GitHub Release：`https://github.com/beici-dev/ore-aggregation/releases/tag/v0.8.0`
+- Zenodo 记录：`https://zenodo.org/records/25250636`
 - 引用信息见 `CITATION.cff`。
 - 许可：MIT（见 `LICENSE`）；第三方文献元数据/引文摘录说明见 `NOTICE`。
 - 工作论文 PDF：`build/paper.pdf`；可编辑稿：`build/paper.docx`。
