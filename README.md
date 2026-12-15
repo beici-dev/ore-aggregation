@@ -1,6 +1,6 @@
 # 物以类聚：流体中成矿微粒的聚集—输运—定位—放大机制
 
-**Project AGGREGATE**（v0.8.0 working paper / preprint; Phase 14）
+**Project AGGREGATE**（v0.8.0 working paper / preprint; v0.9-draft manuscript integrates Phase 15–17 locally）
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
@@ -12,7 +12,7 @@
 - `RESEARCH_PLAN.md`：12 个月路线图
 - `PROPOSAL.md`：一页中文提案
 - `MANUSCRIPT.md`：v0.1 工作论文（方法、结果、局限；编号数字可经 `src/audit_manuscript.py` 追溯到 `results/`）
-- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 14 幅图）
+- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，v0.9-draft 含 17 幅图；公开发布仍为 v0.8.0）
 - `docs/phase1_report.md`：Phase 1 模型、结果与局限
 - `docs/phase2_report.md`：Phase 2 1D 流动—聚集—沉降结果与局限
 - `docs/phase3_dlvo_report.md`：Phase 3 DLVO 筛选与流体化学约束
