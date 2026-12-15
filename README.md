@@ -1,10 +1,10 @@
 # 物以类聚：流体中成矿微粒的聚集—输运—定位—放大机制
 
-**Project AGGREGATE**（Phase 5）
+**Project AGGREGATE**（Phase 6）
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** 已建立 Phase 1–5 的可复现探索性模型链：分段聚集、1D 流动—沉降、DLVO 筛选、DLVO—输运耦合可行域，以及周期性流动（断层阀运动学代理）；结果只是探索性参数约束，不是自然发现，也未经过外部评审。
+**当前状态：** 已建立 Phase 1–6 的可复现探索性模型链：分段聚集、1D 流动—沉降、DLVO 筛选、DLVO—输运耦合可行域、周期性流动（断层阀运动学代理），以及二维 Darcy 断层阀与微粒输运的离线耦合和绝对时间尺度约束；结果只是探索性参数约束，不是自然发现，也未经过外部评审。
 
 ## 文件
 
@@ -12,21 +12,23 @@
 - `RESEARCH_PLAN.md`：12 个月路线图
 - `PROPOSAL.md`：一页中文提案
 - `MANUSCRIPT.md`：v0.1 工作论文（方法、结果、局限；编号数字可经 `src/audit_manuscript.py` 追溯到 `results/`）
-- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 5 幅图）
+- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，含 6 幅图）
 - `docs/phase1_report.md`：Phase 1 模型、结果与局限
 - `docs/phase2_report.md`：Phase 2 1D 流动—聚集—沉降结果与局限
 - `docs/phase3_dlvo_report.md`：Phase 3 DLVO 筛选与流体化学约束
 - `docs/phase4_report.md`：Phase 4 DLVO—输运耦合可行域
 - `docs/phase5_report.md`：Phase 5 周期性流动（断层阀运动学代理）结果与局限
+- `docs/phase6_report.md`：Phase 6 二维 Darcy 断层阀耦合与时间尺度约束
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
 - `literature/evidence_notes.md`：初步证据笔记（天然 Au/Ag 微粒与聚集线索）
 - `src/aggregation.py`：分段 Smoluchowski 模型（Brownian + shear + differential settling）
 - `src/transport.py`：1D 栓塞流聚集—沉降输运模型
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`：参数扫描与作图
+- `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`：参数扫描与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
-- `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`：质量守恒、零黏附、核函数、Debye 长度与周期流测试
+- `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
 
 ## Phase 1 关键观察
@@ -71,6 +73,15 @@
 - 数值检查：最大质量守恒误差 $2.24\\times10^{-7}$，平均停留时间偏差 $1.14\\times10^{-13}$ s，8/10 点求积下游占比最大差 $1.24\\times10^{-5}$；图见 `figures/phase5_valve.png`。
 - 解释：脉动可以促进下游定位，但只在周期与停留时间匹配、开放占比不过低且黏附效率足够高的窗口内；这是可证伪的时序窗口假说，不是二维 Darcy 断层阀模拟。
 
+## Phase 6 关键观察
+
+- 二维单相瞬态 Darcy 断层阀基线（$140\times80$、$h=100$ m、26 旋回，第 19–26 旋回统计）：
+  - 周期 $1168.38\pm2.42$ yr，开启时长 $93.10\pm0.49$ yr，开放占比 $0.07968$，断层中段平均 Darcy 通量 $2.506\times10^{-9}$ m s$^{-1}$。
+  - 以 $L=8000$ m、$\phi=0.005$–$0.1$ 映射得物理输运时间 $505.7$–$10113.9$ yr（$P/T=0.1155$–$2.3104$）。
+- 低开放占比微粒扫描（$T=562$ s 示例）：35 点中 20 点下游回收率高于稳定基线 0.3302；最大 0.3836（$f=0.15$、$P/T=1$）；$f=0.08$、$P/T=1$ 为 0.3831，但 $P/T=4$ 仅 0.1396。$\alpha=0.1/0.3$ 时低开放占比脉动没有正收益。
+- 绝对时间尺度扫描：脉动下游回收率超过 $10^{-3}$ 的最大 $T$ 为 10000 s，而二维映射的物理 $T$ 约 $1.6\times10^{10}$–$3.2\times10^{11}$ s；在该物理尺度下模型下游回收率实际为 0。这表明区域尺度 Darcy 断层阀与毫米级沉降高度直接耦合时无法产生有意义的微粒下游聚焦，需要通道化快速路径、再悬浮/大有效截留高度或局部裂隙阀等附加机制。
+- 最大质量守恒误差 $3.99\times10^{-6}$；图见 `figures/phase6_coupling.png`。
+
 ## 复现
 
 ```bash
@@ -85,6 +96,8 @@ python src/run_phase4.py
 python src/plot_phase4.py
 python src/run_phase5.py
 python src/plot_phase5.py
+python src/run_phase6.py
+python src/plot_phase6.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```
@@ -95,5 +108,5 @@ python src/audit_manuscript.py
 
 1. 完成 30–50 篇核心文献的全文筛选与参数提取（含 Au–Ag–S 体系的实验约束）；
 2. 用实验 ξ 电位/聚集数据标定 DLVO 与 $\alpha$，替换示例参数并做不确定性传播；
-3. 将运动学方波代理升级为二维 Darcy 断层阀流动—脉动压力—裂隙开闭模型；
-4. 与可能的导师/合作者讨论自然样品与实验验证路径；在外部验证前保持工作论文与探索性结果定位。
+3. 针对 Phase 6 的时间尺度差距，建立通道化快速路径/再悬浮/有效截留高度的竞争模型，并与天然流体包裹体、矿石结构和断层阀周期估计比较；
+4. 升级为真正的二维/裂隙尺度流动—颗粒输运耦合，或明确否定当前区域 Darcy 尺度下的直接放大假说；在外部验证前保持工作论文与探索性结果定位。

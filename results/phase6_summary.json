@@ -1,0 +1,76 @@
+{
+  "T_micro_s": 561.7740362082047,
+  "C0_mg_L": 10.0,
+  "G_mean_per_s": 100.0,
+  "capture_H_m": 0.001,
+  "steady": {
+    "retained_fraction": 0.765497517380863,
+    "downstream_half_fraction_of_deposit": 0.4313067896764669,
+    "downstream_half_yield": 0.33016427672684545,
+    "equivalent_first_order_downstream_fraction": 0.32626112504620586,
+    "downstream_localization_advantage": 0.10504566463026105
+  },
+  "darcy": {
+    "grid": {
+      "W_m": 14000.0,
+      "D_m": 8000.0,
+      "h_m": 100.0,
+      "nx": 140,
+      "nz": 80
+    },
+    "cycles_total": 26,
+    "summary_cycles": [
+      19,
+      26
+    ],
+    "steps": 60798,
+    "t_end_yr": 34218.449999986115,
+    "period_mean_yr": 1168.3812499994992,
+    "period_sd_yr": 2.417781966470539,
+    "open_dur_mean_yr": 93.10000000034825,
+    "open_dur_sd_yr": 0.491353816984679,
+    "duty_mean": 0.07968392076727052,
+    "duty_sd": 0.0005799176609289803,
+    "peak_flux_mean_mmyr": 351.64226856564846,
+    "event_vol_mean_m3_per_m": 3736.627457446642,
+    "pulse_share_mean": 0.4568820672846961,
+    "q_mid_mean_m_per_s": 2.506486668609249e-09,
+    "q_mid_mean_sd_m_per_s": 7.515977403789867e-14,
+    "q_mid_peak_mean_m_per_s": 5.796874235884953e-09,
+    "note": "2-D single-phase transient Darcy valve base case; illustrative parameters."
+  },
+  "transit_mapping": {
+    "porosity_min": 0.005,
+    "porosity_max": 0.1,
+    "P_over_T_min_meanflux": 0.11552180286815206,
+    "P_over_T_max_meanflux": 2.3104360573630416,
+    "T_yr_min_meanflux": 505.6972887330204,
+    "T_yr_max_meanflux": 10113.94577466041
+  },
+  "n_lowduty_grid": 35,
+  "max_lowduty_downstream_yield": {
+    "value": 0.38360449946959235,
+    "duty": 0.15,
+    "period_ratio_P_over_T": 1.0,
+    "retained_fraction": 0.7584231346052895,
+    "downstream_half_fraction_of_deposit": 0.5057921916757376
+  },
+  "max_delta_yield_vs_steady": {
+    "value": 0.0534402227427469,
+    "duty": 0.15,
+    "period_ratio_P_over_T": 1.0
+  },
+  "min_retained_fraction": {
+    "value": 0.1277871463547795,
+    "duty": 0.02,
+    "period_ratio_P_over_T": 8.0
+  },
+  "n_lowduty_points_above_steady_yield": 20,
+  "max_mass_error": 3.994101964943653e-06,
+  "max_coupled_yield_at_T_micro": 0.3549372945348281,
+  "min_coupled_yield_at_T_micro": 0.21845280665347977,
+  "scale_max_T_yield_gt_0.001_s": 10000.0,
+  "scale_max_T_steady_yield_gt_0.001_s": 1000.0,
+  "note": "Offline 2-D Darcy valve -> dimensionless timing coupling plus an absolute transit-time scale-gap test. 2-D continuum model does not resolve fracture-aperture shear or channelized fast paths; all parameters illustrative, not calibrated.",
+  "runtime_s": 271.8236982822418
+}

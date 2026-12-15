@@ -1,0 +1,29 @@
+{
+  "grid": {
+    "W_m": 14000.0,
+    "D_m": 8000.0,
+    "h_m": 100.0,
+    "nx": 140,
+    "nz": 80
+  },
+  "cycles_total": 26,
+  "summary_cycles": [
+    19,
+    26
+  ],
+  "steps": 60798,
+  "t_end_yr": 34218.449999986115,
+  "period_mean_yr": 1168.3812499994992,
+  "period_sd_yr": 2.417781966470539,
+  "open_dur_mean_yr": 93.10000000034825,
+  "open_dur_sd_yr": 0.491353816984679,
+  "duty_mean": 0.07968392076727052,
+  "duty_sd": 0.0005799176609289803,
+  "peak_flux_mean_mmyr": 351.64226856564846,
+  "event_vol_mean_m3_per_m": 3736.627457446642,
+  "pulse_share_mean": 0.4568820672846961,
+  "q_mid_mean_m_per_s": 2.506486668609249e-09,
+  "q_mid_mean_sd_m_per_s": 7.515977403789867e-14,
+  "q_mid_peak_mean_m_per_s": 5.796874235884953e-09,
+  "note": "2-D single-phase transient Darcy valve base case; illustrative parameters."
+}
