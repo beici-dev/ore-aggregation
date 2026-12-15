@@ -4,7 +4,7 @@
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** v0.8.0 已发布并整合 Phase 1–14；发布后补充 Phase 15（分形/多孔絮体沉降）、Phase 16（非均一快速路径旅行时间与部分通道化界限）、Phase 17（$\\alpha$ × 分形维数 × 非均一旅行时间联合筛选）、Phase 18（证据缺口矩阵与预注册验证方案，全部协议尚未开始）与 Phase 19（首批 8 个独立论文级科研机会组合，待验证/待筛选），详见 `docs/phase15_report.md`–`docs/phase18_validation_protocol.md` 及 `docs/phase19_research_opportunities.md`。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
+**当前状态：** v0.8.0 已发布并整合 Phase 1–14；发布后补充 Phase 15（分形/多孔絮体沉降）、Phase 16（非均一快速路径旅行时间与部分通道化界限）、Phase 17（$\\alpha$ × 分形维数 × 非均一旅行时间联合筛选）、Phase 18（证据缺口矩阵与预注册验证方案，全部协议尚未开始）、Phase 19（首批 8 个独立论文级科研机会组合）与 Phase 20（面向矿物学岩石学矿床学/同位素地球化学和沉积学的 7 个定制研究方向），详见 `docs/phase15_report.md`–`docs/phase18_validation_protocol.md`、`docs/phase19_research_opportunities.md` 与 `docs/phase20_isotope_sediment_opportunities.md`。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
 
 ## 文件
 
@@ -32,6 +32,7 @@
 - `docs/phase17_report.md`：Phase 17 α × 分形维数 × 非均一旅行时间联合筛选
 - `docs/phase18_validation_protocol.md`：Phase 18 证据缺口矩阵与预注册验证方案（无新实验）
 - `docs/phase19_research_opportunities.md`：Phase 19 独立论文级科研机会组合（8 个方向，含快速新颖性筛选）
+- `docs/phase20_isotope_sediment_opportunities.md`：Phase 20 面向同位素地球化学+沉积学+矿床学的 7 个定制独立论文方向
 - `literature/web_evidence_excerpts.json`：网络核验来源的引文摘录（2026-12-16 获取）
 - `literature/fulltext_evidence_excerpts.json`：Phase 12 开放获取全文/作者稿的引文摘录（2026-12-16 获取）
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
@@ -41,7 +42,7 @@
 - `src/dlvo.py`：筛选级 DLVO 能垒与黏附效率模型
 - `src/valve.py`：周期性流动（断层阀运动学代理） Lagrange 颗粒模型
 - `src/darcy_valve.py`：二维单相瞬态 Darcy 断层阀模型
-- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/run_phase14.py`、`src/run_phase15.py`、`src/run_phase16.py`、`src/run_phase17.py`、`src/run_phase18.py`、`src/run_phase19.py`、`src/screen_phase19.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`、`src/plot_phase14.py`、`src/plot_phase15.py`、`src/plot_phase16.py`、`src/plot_phase17.py`、`src/plot_phase18.py`、`src/plot_phase19.py`：参数扫描、证据审计与作图
+- `src/run_phase1.py`、`src/run_phase2.py`、`src/run_phase3.py`、`src/run_phase4.py`、`src/run_phase5.py`、`src/run_phase6.py`、`src/run_phase7.py`、`src/run_phase8.py`、`src/run_phase9.py`、`src/run_phase10.py`、`src/run_phase11.py`、`src/run_phase12.py`、`src/run_phase13.py`、`src/run_phase14.py`、`src/run_phase15.py`、`src/run_phase16.py`、`src/run_phase17.py`、`src/run_phase18.py`、`src/run_phase19.py`、`src/run_phase20.py`、`src/screen_phase19.py`、`src/screen_phase20.py`、`src/plot_phase1.py`、`src/plot_phase2.py`、`src/plot_phase3.py`、`src/plot_phase4.py`、`src/plot_phase5.py`、`src/plot_phase6.py`、`src/plot_phase7.py`、`src/plot_phase8.py`、`src/plot_phase9.py`、`src/plot_phase10.py`、`src/plot_phase11.py`、`src/plot_phase12.py`、`src/plot_phase13.py`、`src/plot_phase14.py`、`src/plot_phase15.py`、`src/plot_phase16.py`、`src/plot_phase17.py`、`src/plot_phase18.py`、`src/plot_phase19.py`、`src/plot_phase20.py`：参数扫描、证据审计与作图
 - `src/audit_manuscript.py`：论文数字—结果文件追溯检查
 - `tests/test_aggregation.py`、`tests/test_transport.py`、`tests/test_dlvo.py`、`tests/test_valve.py`、`tests/test_darcy.py`：质量守恒、零黏附、核函数、Debye 长度、周期流与二维断层阀测试
 - `results/`、`figures/`：可复现结果与图
@@ -197,6 +198,13 @@
 - 待筛查 backlog：重尾品位统计、聚集结构古化学探针、Au–Ag 胶体分异、结构图像机器学习反演。
 - 图见 `figures/phase19_opportunity_map.png`；详见 `docs/phase19_research_opportunities.md`。
 
+## Phase 20 关键观察（同位素地球化学+沉积学+矿床学定制方向）
+
+- 按专业“矿物学岩石学矿床学”、方向“同位素地球化学和沉积学”定制 7 个独立论文候选（T1–T7）：沉积容矿胶体硫化物沉降、非经典硫化物生长同位素分馏、颗粒附着碳酸盐团簇同位素、Ag2S 成岩 Ag 同位素、REE 黏土岩纳米聚集同位素、热泉/湖泊胶体金属脉冲档案、缺氧沉积物颗粒穿梭金属同位素。
+- 快速筛选：Crossref 元数据 27 组检索、162 条记录（OpenAlex 搜索返回 HTTP 429 后改用 Crossref）；最近邻 27 个 DOI 元数据全部保存并校验；**不是系统综述，不保证“未被发现”或子刊接收**。
+- 近端试点：T3、T1、T5、T6；高风险高回报：T2、T4、T7。
+- 图见 `figures/phase20_isotope_sediment_opportunities.png`；详见 `docs/phase20_isotope_sediment_opportunities.md`。
+
 ## 复现
 
 ```bash
@@ -240,6 +248,9 @@ python src/plot_phase18.py
 python src/screen_phase19.py   # 可选：联网重新查询 OpenAlex
 python src/run_phase19.py
 python src/plot_phase19.py
+python src/screen_phase20.py   # 可选：联网重新查询 Crossref
+python src/run_phase20.py
+python src/plot_phase20.py
 python -m pytest tests -q
 python src/audit_manuscript.py
 ```
