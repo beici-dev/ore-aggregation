@@ -1,0 +1,34 @@
+{
+  "n_cases": 13,
+  "n_rows": 325,
+  "T_open_grid_s": [
+    31.622776601683793,
+    31622.776601683792
+  ],
+  "baseline": {
+    "best_t_open_s": 421.6965034285823,
+    "best_T_eff_s": 5292.115390007145,
+    "max_yield": 0.3617402894209526,
+    "acceleration_min": 3015541.3445925675,
+    "acceleration_max": 60310826.89185136
+  },
+  "oat_parameter_ranges": {
+    "T_eff_min_s": 1673.5138272852864,
+    "T_eff_max_s": 16735.138272852866,
+    "max_yield_min": 0.33040660212913336,
+    "max_yield_max": 0.4799547640244728,
+    "acceleration_min": 953597.9027319192,
+    "acceleration_max": 190719580.5463839
+  },
+  "resolution_48_vs_64": {
+    "yield_48": 0.3650520400771303,
+    "yield_64": 0.37000727619106777,
+    "relative_yield_change": 0.013574054024983597,
+    "share_48": 0.5371094217017839,
+    "share_64": 0.5557650223837822,
+    "relative_share_change": 0.03473333352241283
+  },
+  "max_mass_relative_error": 8.616089597346388e-08,
+  "note": "One-at-a-time sensitivity of the 1-D channelized open-pass optimum; not a probabilistic uncertainty analysis. All parameters illustrative.",
+  "runtime_s": 42.890037059783936
+}
