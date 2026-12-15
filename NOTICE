@@ -1,0 +1,23 @@
+Copyright 2026 beici-dev
+
+This work is licensed under the MIT License. See LICENSE.
+
+Scope and third-party material
+-------------------------------
+- Code, model outputs, figures, reports, and the working manuscript were
+  produced for Project AGGREGATE and are provided under the MIT License.
+- `literature/literature_screen.csv` and `literature/openalex_screening.json`
+  contain bibliographic metadata and short abstract snippets retrieved from
+  OpenAlex for screening. The underlying articles remain subject to their own
+  licences; no article PDFs or figures are redistributed here.
+- `literature/web_evidence_excerpts.json` contains brief quoted excerpts from
+  public abstracts/pages (Liu et al. 2019; Barton 2019; Bhuyan & Panigrahi
+  2026) with source URLs, DOIs, and retrieval date for provenance. These
+  excerpts remain subject to the terms of their original sources.
+- Python dependencies are listed in `requirements.txt` and are not vendored.
+
+Status
+------
+This is an exploratory, uncalibrated modelling working paper / preprint. It
+has not been peer reviewed and must not be presented as a confirmed natural
+ore-forming mechanism or deposit prediction.
