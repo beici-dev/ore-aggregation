@@ -1,18 +1,18 @@
 # 物以类聚：流体中成矿微粒的聚集—输运—定位—放大机制
 
-**Project AGGREGATE**（v0.8.0 working paper / preprint; v0.9-draft manuscript integrates Phase 15–17 locally）
+**Project AGGREGATE**（v0.9.0 working paper / preprint；整合 Phase 1–25）
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** v0.8.0 已发布并整合 Phase 1–14；发布后补充 Phase 15（分形/多孔絮体沉降）、Phase 16（非均一快速路径旅行时间与部分通道化界限）、Phase 17（$\\alpha$ × 分形维数 × 非均一旅行时间联合筛选）、Phase 18（证据缺口矩阵与预注册验证方案，全部协议尚未开始）、Phase 19（首批 8 个独立论文级科研机会组合）与 Phase 20（面向矿物学岩石学矿床学/同位素地球化学和沉积学的 8 个定制研究方向，含 Phase 22 新增 T8）、Phase 21（T3 检测功效设计）、Phase 22（T8 快速筛选）、Phase 23–24（T1 沉降—平流与聚集—沉降耦合相图）与 Phase 25（T1 降阶双向耦合输运），详见 `docs/phase15_report.md`–`docs/phase18_validation_protocol.md`、`docs/phase19_research_opportunities.md`、`docs/phase20_isotope_sediment_opportunities.md`、`docs/phase22_t8_screening.md`、`docs/phase23_t1_transport_scaling.md`、`docs/phase24_t1_coupled_phase_diagram.md` 与 `docs/phase25_t1_two_way_coupling.md`。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
+**当前状态：** v0.9.0 已发布并整合 Phase 1–25（v0.8.0 基线为 Phase 1–14；v0.9.0 新增 Phase 15 分形/多孔絮体沉降、Phase 16 非均一快速路径旅行时间与部分通道化界限、Phase 17 $\\alpha$ × 分形维数 × 非均一旅行时间联合筛选、Phase 18 证据缺口矩阵与预注册验证方案（全部协议尚未开始）、Phase 19 首批 8 个独立论文级科研机会组合、Phase 20 面向矿物学岩石学矿床学/同位素地球化学和沉积学的 8 个定制研究方向（含 Phase 22 新增 T8）、Phase 21 T3 检测功效设计、Phase 22 T8 快速筛选、Phase 23–24 T1 沉降—平流与聚集—沉降耦合相图、Phase 25 T1 降阶双向耦合输运），详见 `docs/phase15_report.md`–`docs/phase18_validation_protocol.md`、`docs/phase19_research_opportunities.md`、`docs/phase20_isotope_sediment_opportunities.md`、`docs/phase22_t8_screening.md`、`docs/phase23_t1_transport_scaling.md`、`docs/phase24_t1_coupled_phase_diagram.md` 与 `docs/phase25_t1_two_way_coupling.md`。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
 
 ## 文件
 
 - `CHARTER.md`：研究宪章、三个子问题、假说与证伪标准
 - `RESEARCH_PLAN.md`：12 个月路线图
 - `PROPOSAL.md`：一页中文提案
-- `MANUSCRIPT.md`：v0.1 工作论文（方法、结果、局限；编号数字可经 `src/audit_manuscript.py` 追溯到 `results/`）
-- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，v0.9-draft 含 17 幅图；公开发布仍为 v0.8.0）
+- `MANUSCRIPT.md`：v0.9.0 工作论文（方法、结果、局限；编号数字可经 `src/audit_manuscript.py` 追溯到 `results/`）
+- `build/paper.docx`、`build/paper.pdf`：工作论文编译稿（由 `MANUSCRIPT.md` 生成，v0.9.0 含 24 幅图）
 - `docs/phase1_report.md`：Phase 1 模型、结果与局限
 - `docs/phase2_report.md`：Phase 2 1D 流动—聚集—沉降结果与局限
 - `docs/phase3_dlvo_report.md`：Phase 3 DLVO 筛选与流体化学约束
@@ -305,10 +305,10 @@ python src/audit_manuscript.py
 
 ## 引用与许可
 
-- 预印本 DOI（v0.8.0）：`10.5281/zenodo.25250636`（concept DOI 为 `10.5281/zenodo.25247590`）
-- 上一版本 DOI（v0.7.0）：`10.5281/zenodo.25247591`
-- GitHub Release：`https://github.com/beici-dev/ore-aggregation/releases/tag/v0.8.0`
-- Zenodo 记录：`https://zenodo.org/records/25250636`
+- 预印本 DOI（v0.9.0）：`10.5281/zenodo.25332415`（concept DOI 为 `10.5281/zenodo.25247590`）
+- 上一版本 DOI（v0.8.0）：`10.5281/zenodo.25250636`
+- GitHub Release：`https://github.com/beici-dev/ore-aggregation/releases/tag/v0.9.0`
+- Zenodo 记录：`https://zenodo.org/records/25332415`
 - 引用信息见 `CITATION.cff`。
 - 许可：MIT（见 `LICENSE`）；第三方文献元数据/引文摘录说明见 `NOTICE`。
 - 工作论文 PDF：`build/paper.pdf`；可编辑稿：`build/paper.docx`。

@@ -6,10 +6,12 @@ Scope and third-party material
 -------------------------------
 - Code, model outputs, figures, reports, and the working manuscript were
   produced for Project AGGREGATE and are provided under the MIT License.
-- `literature/literature_screen.csv` and `literature/openalex_screening.json`
+- `literature/literature_screen.csv`, `literature/openalex_screening.json`,
+  `literature/phase19_openalex_screen.*`, `literature/phase20_crossref_screen.*`,
+  `literature/phase22_t8_screen.*` and `literature/phase*_closest_works.json`
   contain bibliographic metadata and short abstract snippets retrieved from
-  OpenAlex for screening. The underlying articles remain subject to their own
-  licences; no article PDFs or figures are redistributed here.
+  OpenAlex/Crossref for screening. The underlying articles remain subject to
+  their own licences; no article PDFs or figures are redistributed here.
 - `literature/web_evidence_excerpts.json` contains brief quoted excerpts from
   public abstracts/pages (Liu et al. 2019; Barton 2019; Bhuyan & Panigrahi
   2026) with source URLs, DOIs, and retrieval date for provenance. These
