@@ -309,10 +309,10 @@ python src/audit_manuscript.py
 
 ## 引用与许可
 
-- 预印本 DOI（v0.9.0）：`10.5281/zenodo.25332415`（concept DOI 为 `10.5281/zenodo.25247590`）
+- 预印本 DOI（最新同步版 v0.9.1）：`10.5281/zenodo.25344403`（concept DOI 为 `10.5281/zenodo.25247590`）
 - 上一版本 DOI（v0.8.0）：`10.5281/zenodo.25250636`
 - GitHub Release：`https://github.com/beici-dev/ore-aggregation/releases/tag/v0.9.0`
-- Zenodo 记录：`https://zenodo.org/records/25332415`
+- Zenodo 记录：`https://zenodo.org/records/25344403`
 - 引用信息见 `CITATION.cff`。
 - 许可：MIT（见 `LICENSE`）；第三方文献元数据/引文摘录说明见 `NOTICE`。
 - 工作论文 PDF：`build/paper.pdf`；可编辑稿：`build/paper.docx`。

@@ -3,12 +3,12 @@ message: "If you use this working paper or code, please cite the archived releas
 title: "Project AGGREGATE: exploratory modelling of particle aggregation, transport, and fault-valve scale constraints in hydrothermal ore systems"
 authors:
   - name: "beici-dev"
-version: "0.9.0"
+version: "0.9.1"
 date-released: "2026-12-17"
-doi: "10.5281/zenodo.25332415"
+doi: "10.5281/zenodo.25344403"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25332415"
+    value: "10.5281/zenodo.25344403"
     description: "This release (preprint)"
   - type: doi
     value: "10.5281/zenodo.25247590"
