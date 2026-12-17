@@ -1,0 +1,119 @@
+{
+  "candidate": "T1 sediment-hosted colloidal sulfide fallout",
+  "analysis_type": "sequential aggregation + plug-flow settling phase diagram; no new measurements",
+  "no_new_measurements": true,
+  "coupling": "one-way: aggregation computed independently; v_eff(t) inserted into St = v_eff*L/(u*H)",
+  "benchmark_conditions": {
+    "T_K": 403.15,
+    "mu_Pa_s": 0.00021105979686151892,
+    "rho_f_kg_m3": 934.0,
+    "rho_p_kg_m3": 7200.0,
+    "r0_m": 5e-09,
+    "G_s-1": 100.0,
+    "n_bins": 48,
+    "r_max_m": 0.001,
+    "note": "Ag 130 C benchmark fluid/particle parameters used as scenario, not sediment-hosted brine calibration"
+  },
+  "grid": {
+    "Df": [
+      2.0,
+      2.5,
+      3.0
+    ],
+    "C0_mg_L": [
+      10.0,
+      30.0
+    ],
+    "alpha": [
+      0.0705,
+      0.3,
+      1.0
+    ],
+    "times_s": [
+      0.0,
+      60.0,
+      600.0,
+      1800.0
+    ],
+    "L_ref_m": 1000.0,
+    "H_ref_m": 10.0,
+    "u_grid_m_per_s": [
+      1e-08,
+      1e-07,
+      1e-06,
+      1e-05,
+      0.0001
+    ]
+  },
+  "n_scenarios": 18,
+  "n_timeseries_rows": 72,
+  "n_regime_rows": 360,
+  "max_mass_relative_error": 0.0012404995437745145,
+  "v_eff_t1800_range_m_per_s": [
+    4.813155262122484e-08,
+    0.003329742223013245
+  ],
+  "u50_t1800_range_m_per_s": [
+    6.943915227692726e-06,
+    0.48038025925798017
+  ],
+  "examples_t1800": {
+    "Df2_C0_10_alpha1": {
+      "Df": 2.0,
+      "C0_mg_L": 10.0,
+      "alpha": 1.0,
+      "t_s": 1800.0,
+      "v_eff_m_per_s": 1.2865150346101404e-07,
+      "u50_L1000m_H10m_m_per_s": 1.8560488604611427e-05,
+      "u90_L1000m_H10m_m_per_s": 5.587263804167549e-06,
+      "mass_relative_error": 2.594654662509411e-12
+    },
+    "Df3_C0_10_alpha1": {
+      "Df": 3.0,
+      "C0_mg_L": 10.0,
+      "alpha": 1.0,
+      "t_s": 1800.0,
+      "v_eff_m_per_s": 1.2300611661110476e-05,
+      "u50_L1000m_H10m_m_per_s": 0.0017746031443385039,
+      "u90_L1000m_H10m_m_per_s": 0.0005342087768455072,
+      "mass_relative_error": 2.6517282845273846e-12
+    },
+    "Df2_C0_30_alpha1": {
+      "Df": 2.0,
+      "C0_mg_L": 30.0,
+      "alpha": 1.0,
+      "t_s": 1800.0,
+      "v_eff_m_per_s": 2.3424872837226927e-07,
+      "u50_L1000m_H10m_m_per_s": 3.379494787572187e-05,
+      "u90_L1000m_H10m_m_per_s": 1.0173293012493023e-05,
+      "mass_relative_error": 2.64494330848329e-12
+    },
+    "Df2_C0_10_alpha0.0705": {
+      "Df": 2.0,
+      "C0_mg_L": 10.0,
+      "alpha": 0.0705,
+      "t_s": 1800.0,
+      "v_eff_m_per_s": 4.813155262122484e-08,
+      "u50_L1000m_H10m_m_per_s": 6.943915227692726e-06,
+      "u90_L1000m_H10m_m_per_s": 2.090326770883394e-06,
+      "mass_relative_error": 2.5794882454696697e-12
+    },
+    "Df3_C0_10_alpha0.0705": {
+      "Df": 3.0,
+      "C0_mg_L": 10.0,
+      "alpha": 0.0705,
+      "t_s": 1800.0,
+      "v_eff_m_per_s": 1.5806423760507243e-06,
+      "u50_L1000m_H10m_m_per_s": 0.0002280384917347328,
+      "u90_L1000m_H10m_m_per_s": 6.864642617812742e-05,
+      "mass_relative_error": 2.6036347778618892e-12
+    }
+  },
+  "limitations": [
+    "No measurements; Ag 130 C fluid parameters and G=100 s^-1 are scenario assumptions, not sediment-hosted brine calibration.",
+    "One-way sequential coupling ignores feedback of deposition on aggregation/size distribution.",
+    "Model uses compact mass grid with effective-density Df settling proxy; no breakup, resuspension, turbulence or chemical reaction.",
+    "Large aggregate bins may have setup truncation; max_mass_relative_error is reported."
+  ],
+  "runtime_s": 11.213344812393188
+}
