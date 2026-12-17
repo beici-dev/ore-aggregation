@@ -15,7 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RES = ROOT / "results"
 FIG = ROOT / "figures"
 plt.style.use(["science", "no-latex"])
-COLORS = ["#0173B2", "#DE8F05", "#029E73", "#CC78BC", "#CA9161"]
+COLORS = ["#0F4D92", "#1F7A7A", "#973F4E", "#A26E12", "#4F7A4E", "#6A56A3"]
 
 summary = json.loads((RES / "phase18_summary.json").read_text(encoding="utf-8"))
 a = summary["model_anchors"]

@@ -6,6 +6,10 @@
 
 **当前状态：** v0.9.0 已发布并整合 Phase 1–25（v0.8.0 基线为 Phase 1–14；v0.9.0 新增 Phase 15 分形/多孔絮体沉降、Phase 16 非均一快速路径旅行时间与部分通道化界限、Phase 17 $\\alpha$ × 分形维数 × 非均一旅行时间联合筛选、Phase 18 证据缺口矩阵与预注册验证方案（全部协议尚未开始）、Phase 19 首批 8 个独立论文级科研机会组合、Phase 20 面向矿物学岩石学矿床学/同位素地球化学和沉积学的 8 个定制研究方向（含 Phase 22 新增 T8）、Phase 21 T3 检测功效设计、Phase 22 T8 快速筛选、Phase 23–24 T1 沉降—平流与聚集—沉降耦合相图、Phase 25 T1 降阶双向耦合输运），详见 `docs/phase15_report.md`–`docs/phase18_validation_protocol.md`、`docs/phase19_research_opportunities.md`、`docs/phase20_isotope_sediment_opportunities.md`、`docs/phase22_t8_screening.md`、`docs/phase23_t1_transport_scaling.md`、`docs/phase24_t1_coupled_phase_diagram.md` 与 `docs/phase25_t1_two_way_coupling.md`。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
 
+![图 1. Phase 1 聚集—剪切—浓度参数扫描](figures/phase1_regimes.png)
+
+*图 1. Phase 1 探索性参数扫描：不同剪切率与浓度下粒径大于 1 μm 的聚集体质量分数（模型结果，非天然样品实测数据）。全部图件颜色已统一为经色觉缺陷与明度差审计的语义色板；数据与绘图脚本分离，编号可追溯至 `results/`。*
+
 ## 文件
 
 - `CHARTER.md`：研究宪章、三个子问题、假说与证伪标准

@@ -16,7 +16,7 @@ FIG = ROOT / "figures"
 FIG.mkdir(exist_ok=True)
 
 plt.style.use(["science", "no-latex"])
-COLORS = ["#0173B2", "#DE8F05", "#029E73", "#CC78BC", "#CA9161"]
+COLORS = ["#0F4D92", "#1F7A7A", "#973F4E", "#A26E12", "#4F7A4E", "#6A56A3"]
 
 g = pd.read_csv(RES / "phase1_grid.csv")
 cs = pd.read_csv(RES / "phase1_concentration_sweep.csv")

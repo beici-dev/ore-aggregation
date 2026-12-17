@@ -13,7 +13,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RES = ROOT / "results"
 FIG = ROOT / "figures"
 plt.style.use(["science", "no-latex"])
-COLORS = ["#0173B2", "#DE8F05", "#029E73", "#CC78BC", "#CA9161"]
+COLORS = ["#0F4D92", "#1F7A7A", "#973F4E", "#A26E12", "#4F7A4E", "#6A56A3"]
 
 g = pd.read_csv(RES / "phase2_transport_grid.csv")
 gs = pd.read_csv(RES / "phase2_shear_sweep.csv")
