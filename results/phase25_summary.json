@@ -1,0 +1,94 @@
+{
+  "candidate": "T1 sediment-hosted colloidal sulfide fallout",
+  "analysis_type": "reduced-order two-way coupled aggregation-settling transport; no new measurements",
+  "no_new_measurements": true,
+  "model_equations": {
+    "mass_balance": "dm/dt = -v_eff(t, C_local)/H * m; C_local = C0*m",
+    "control": "no_feedback holds C_local=C0",
+    "geometry": "plug-flow parcel, path L_ref, layer thickness H_ref"
+  },
+  "grid": {
+    "Df": [
+      2.0,
+      3.0
+    ],
+    "alpha": [
+      0.0705,
+      1.0
+    ],
+    "precompute_C0_mg_L": [
+      1.0,
+      3.0,
+      10.0,
+      30.0
+    ],
+    "evaluated_C0_mg_L": [
+      1.0,
+      3.0,
+      10.0,
+      30.0
+    ],
+    "times_s": [
+      0.0,
+      60.0,
+      600.0,
+      1800.0
+    ],
+    "L_ref_m": 1000.0,
+    "H_ref_m": 10.0,
+    "u_grid_m_per_s": [
+      1e-08,
+      1e-07,
+      1e-06,
+      1e-05,
+      0.0001
+    ]
+  },
+  "n_aggregation_grid_runs": 16,
+  "n_regime_rows": 160,
+  "max_aggregation_mass_relative_error": 0.0012404995437745145,
+  "plateau_assumption": "v_eff held at t=1800 s value for t>1800 s; no aggregation beyond 1800 s",
+  "feedback_minus_no_feedback_deposited_fraction_range": [
+    -0.14134681452805453,
+    3.6637359812630166e-15
+  ],
+  "examples": {
+    "Df2_C0_10_a1_u1e-7": {
+      "feedback_deposited_fraction": 1.0,
+      "no_feedback_deposited_fraction": 0.9999999999999979,
+      "feedback_distance_50pct_m": 6.199462425801989,
+      "no_feedback_distance_50pct_m": 5.387837281458532
+    },
+    "Df2_C0_10_a1_u1e-5": {
+      "feedback_deposited_fraction": 0.6464933244559014,
+      "no_feedback_deposited_fraction": 0.7237665240306461,
+      "feedback_distance_50pct_m": 619.9462425801989,
+      "no_feedback_distance_50pct_m": 538.7837281458533
+    },
+    "Df2_C0_10_a1_u1e-4": {
+      "feedback_deposited_fraction": 0.11792393876449347,
+      "no_feedback_deposited_fraction": 0.12071421795372295,
+      "feedback_distance_50pct_m": "",
+      "no_feedback_distance_50pct_m": ""
+    },
+    "Df3_C0_10_a1_u1e-5": {
+      "feedback_deposited_fraction": 0.9999999994420259,
+      "no_feedback_deposited_fraction": 1.0,
+      "feedback_distance_50pct_m": 7.684824368293459,
+      "no_feedback_distance_50pct_m": 5.643262259736291
+    },
+    "Df2_C0_10_a0.0705_u1e-5": {
+      "feedback_deposited_fraction": 0.35981171294152525,
+      "no_feedback_deposited_fraction": 0.38202881872633665,
+      "feedback_distance_50pct_m": "",
+      "no_feedback_distance_50pct_m": ""
+    }
+  },
+  "limitations": [
+    "No new measurements; Ag 130 C benchmark and G=100 s^-1 are scenarios, not sediment-hosted brine calibration.",
+    "Reduced-order model: aggregation precomputed independently; local concentration feedback applied through interpolated v_eff, not full size-resolved transport.",
+    "Plateau extrapolation after 1800 s; interpolation outside 1-30 mg/L clamped; no breakup, resuspension, turbulence or chemical reaction.",
+    "L/H/u values are illustrative; single C0 trajectory with plug flow, not 2-D Darcy flow."
+  ],
+  "runtime_s": 26.048553466796875
+}
