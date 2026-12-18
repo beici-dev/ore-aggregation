@@ -1,0 +1,93 @@
+{
+  "status": "exploratory_2d_resuspension_pilot_not_natural_calibration",
+  "field": {
+    "grid": {
+      "W_m": 14000.0,
+      "D_m": 8000.0,
+      "h_m": 100.0,
+      "nx": 140,
+      "nz": 80
+    },
+    "steady_qmid_m_s": 3.4443745040749173e-10,
+    "scale_to_phase6_qmid": 7.277044542177147,
+    "mass_balance_out_in": 1.0000000000001237,
+    "n_streamlines": 11,
+    "T_ref_yr_range": [
+      5629.528145455834,
+      6660.812004754474
+    ],
+    "path_length_m_range": [
+      8966.189262443819,
+      9133.274858476465
+    ],
+    "half_fraction_range": [
+      0.5655849034876685,
+      0.6114999564316453
+    ],
+    "T_range_s_all_phi": [
+      17765439740.303703,
+      420398481842.4796
+    ],
+    "shear_rate_s-1": 100.0,
+    "note": "representative steady open-valve field scaled to Phase 6 q_mid_mean"
+  },
+  "grid": {
+    "alpha": [
+      0.000226,
+      0.0705,
+      0.3,
+      1.0
+    ],
+    "Df": [
+      2.0,
+      3.0
+    ],
+    "phi": [
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1
+    ],
+    "H_m": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "G_s-1": 100.0,
+    "C0_mg_L": 10.0,
+    "n_bins": 48,
+    "r_max_m": 0.001
+  },
+  "best_resuspended_yield": {
+    "alpha": 0.000226,
+    "Df": 2.0,
+    "phi": 0.005,
+    "lambda_m-1": 2.1134890398366478e-07,
+    "mean_y_down": 0.19947956218139992,
+    "min_y_down": 0.18179558565263554,
+    "max_y_down": 0.21137102401484476
+  },
+  "best_no_resuspension_yield": {
+    "alpha": 1.0,
+    "Df": 3.0,
+    "phi": 0.1,
+    "H_m": 0.01,
+    "mean_y_down": 2.769939833058288e-11
+  },
+  "best_yield_with_fperm_le1": {
+    "alpha": 0.000226,
+    "Df": 2.0,
+    "phi": 0.005,
+    "H_m": 0.001,
+    "max_y_down": 0.19947956218139992,
+    "lambda_m-1": 2.1134890398366478e-07,
+    "f_perm": 2.1134890398366477e-10,
+    "tau_b_given_taur_1day_yr": 12954175.465064483
+  },
+  "n_scan_rows": 3385,
+  "max_mass_error": 0.0006500458831633082,
+  "runtime_s": 528.4017374515533
+}

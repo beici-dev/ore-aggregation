@@ -1,0 +1,57 @@
+{
+  "status": "pilot_computed_not_natural_calibration",
+  "grid": {
+    "alpha": [
+      0.000226,
+      0.0705,
+      0.3,
+      1.0
+    ],
+    "C0_mg_L": [
+      1.0,
+      10.0,
+      50.0
+    ],
+    "Df": [
+      2.0,
+      2.5,
+      3.0
+    ],
+    "H_m": [
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "t_open_s": [
+      10.0,
+      1000000.0,
+      25
+    ],
+    "n_bins": 64
+  },
+  "T2D_range_s": [
+    15958592758.921165,
+    319171855178.42334
+  ],
+  "n_combos_expected": 108,
+  "n_combos_completed": 108,
+  "n_scan_points": 2720,
+  "failed_combos": [],
+  "max_mass_relative_error": 5.284803410443573e-07,
+  "n_peak_at_boundary": 0,
+  "n_feasible_target_0.10": 108,
+  "fraction_feasible_target_0.10": 1.0,
+  "max_yield_range": [
+    0.29208270681537946,
+    0.6422403625263107
+  ],
+  "f_min_0.10_range_when_feasible": [
+    0.15570494449561056,
+    0.34236878002917276
+  ],
+  "accel_min_range_at_peak": [
+    1600.9039907795914,
+    18665170.177561905
+  ],
+  "runtime_s": 0.499497652053833
+}

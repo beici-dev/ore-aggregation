@@ -1,0 +1,40 @@
+{
+  "status": "exploratory_shear_scan_not_natural_calibration",
+  "n_combos_expected": 108,
+  "n_combos_completed": 108,
+  "n_points_per_combo": 29,
+  "total_points": 3132,
+  "G_values_s-1": [
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1254.958328319032,
+    10000.0
+  ],
+  "alphas": [
+    0.000226,
+    0.0705,
+    1.0
+  ],
+  "Df_values": [
+    2.0,
+    3.0
+  ],
+  "C0_H_pairs": [
+    {
+      "C0_mg_L": 10.0,
+      "H_m": 0.001
+    },
+    {
+      "C0_mg_L": 1.0,
+      "H_m": 0.01
+    },
+    {
+      "C0_mg_L": 10.0,
+      "H_m": 0.01
+    }
+  ],
+  "failed": [],
+  "runtime_s": 0.21004128456115723
+}

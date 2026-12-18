@@ -3,12 +3,12 @@ message: "If you use this working paper or code, please cite the archived releas
 title: "Project AGGREGATE: exploratory modelling of particle aggregation, transport, and fault-valve scale constraints in hydrothermal ore systems"
 authors:
   - name: "beici-dev"
-version: "0.9.1"
-date-released: "2026-12-17"
-doi: "10.5281/zenodo.25344403"
+version: "0.10.0"
+date-released: "2026-12-18"
+doi: "10.5281/zenodo.25364382"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25344403"
+    value: "10.5281/zenodo.25364382"
     description: "This release (preprint)"
   - type: doi
     value: "10.5281/zenodo.25247590"
@@ -21,4 +21,6 @@ keywords:
   - nanoparticle aggregation
   - fault-valve
   - DLVO
+  - channelization
+  - resuspension
   - reproducibility

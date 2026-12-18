@@ -1,10 +1,10 @@
 # 物以类聚：流体中成矿微粒的聚集—输运—定位—放大机制
 
-**Project AGGREGATE**（v0.9.0 working paper / preprint；整合 Phase 1–25）
+**Project AGGREGATE**（v0.10.0 发布；主工作论文 v0.9.0 整合 Phase 1–25，并附 I6 最小通道化下界四轮探索报告）
 
 **核心问题：** 流体中的成矿物质能否通过微粒聚集，而不是仅靠溶解态离子/分子富集与沉淀，实现超常富集，并在流体构造动力学作用下放大为大规模成矿？
 
-**当前状态：** v0.9.0 已发布并整合 Phase 1–25（v0.8.0 基线为 Phase 1–14；v0.9.0 新增 Phase 15 分形/多孔絮体沉降、Phase 16 非均一快速路径旅行时间与部分通道化界限、Phase 17 $\\alpha$ × 分形维数 × 非均一旅行时间联合筛选、Phase 18 证据缺口矩阵与预注册验证方案（全部协议尚未开始）、Phase 19 首批 8 个独立论文级科研机会组合、Phase 20 面向矿物学岩石学矿床学/同位素地球化学和沉积学的 8 个定制研究方向（含 Phase 22 新增 T8）、Phase 21 T3 检测功效设计、Phase 22 T8 快速筛选、Phase 23–24 T1 沉降—平流与聚集—沉降耦合相图、Phase 25 T1 降阶双向耦合输运），详见 `docs/phase15_report.md`–`docs/phase18_validation_protocol.md`、`docs/phase19_research_opportunities.md`、`docs/phase20_isotope_sediment_opportunities.md`、`docs/phase22_t8_screening.md`、`docs/phase23_t1_transport_scaling.md`、`docs/phase24_t1_coupled_phase_diagram.md` 与 `docs/phase25_t1_two_way_coupling.md`。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
+**当前状态：** v0.9.0 主工作论文整合 Phase 1–25（v0.8.0 基线为 Phase 1–14；v0.9.0 新增 Phase 15 分形/多孔絮体沉降、Phase 16 非均一快速路径旅行时间与部分通道化界限、Phase 17 $\\alpha$ × 分形维数 × 非均一旅行时间联合筛选、Phase 18 证据缺口矩阵与预注册验证方案（全部协议尚未开始）、Phase 19 首批 8 个独立论文级科研机会组合、Phase 20 面向矿物学岩石学矿床学/同位素地球化学和沉积学的 8 个定制研究方向（含 Phase 22 新增 T8）、Phase 21 T3 检测功效设计、Phase 22 T8 快速筛选、Phase 23–24 T1 沉降—平流与聚集—沉降耦合相图、Phase 25 T1 降阶双向耦合输运），详见 `docs/phase15_report.md`–`docs/phase18_validation_protocol.md`、`docs/phase19_research_opportunities.md`、`docs/phase20_isotope_sediment_opportunities.md`、`docs/phase22_t8_screening.md`、`docs/phase23_t1_transport_scaling.md`、`docs/phase24_t1_coupled_phase_diagram.md` 与 `docs/phase25_t1_two_way_coupling.md`。**v0.10.0 发布新增 I6 最小通道化下界四轮独立探索报告**（`i6_channelization_bound/`；不改动主工作论文正文，不改变已审计的 439 个数字）：前两轮参数扫描与无量纲主曲线、第三轮剪切/路径长度扩展与 $L^*/b$ 判据、第四轮二维 Darcy 流线 + 准稳态再悬浮/永久埋藏与天然脉系对比。**所有结果仍是探索性模型约束，不是自然发现，未经同行评审，也不构成矿床预测。**
 
 ![图 1. Phase 1 聚集—剪切—浓度参数扫描](figures/phase1_regimes.png)
 
@@ -42,6 +42,8 @@
 - `docs/phase24_t1_coupled_phase_diagram.md`：Phase 24 T1 聚集—平流—沉降耦合相图（无新测量）
 - `docs/phase25_t1_two_way_coupling.md`：Phase 25 T1 降阶双向耦合聚集—沉降输运（无新测量）
 - `docs/phase21_t3_detection_design.md`：Phase 21 T3 颗粒附着碳酸盐团簇同位素的检测功效与分阶段实验设计（无新测量）
+- `i6_channelization_bound/`：I6 最小通道化下界四轮探索（v0.10.0 新增）：报告 `README.md`、`SCALING.md`、`SHEAR_LENGTH.md`、`round4_2d_resuspension/ROUND4_2D_RESUSPENSION.md`，代码、结果与图件；第四轮直接检验 I6 证伪条件并对比天然脉系几何
+- `tests/test_i6_round4.py`：第四轮质量守恒顶箱聚集回归测试（零沉积总质量守恒）
 - `literature/web_evidence_excerpts.json`：网络核验来源的引文摘录（2026-12-16 获取）
 - `literature/fulltext_evidence_excerpts.json`：Phase 12 开放获取全文/作者稿的引文摘录（2026-12-16 获取）
 - `literature/literature_screen.csv`：OpenAlex 元数据筛选表（53 条，未逐篇全文核对）
@@ -246,6 +248,15 @@
 - $u=10^{-5}$ m/s、$D_f=2$、$C_0=10$ mg/L、$\alpha=1$：反馈沉积 0.6465 vs 对照 0.7238，50% 沉积距离 619.95 m vs 538.78 m；$D_f=3$ 时约 7.68 m vs 5.64 m 且沉积≈1。
 - 图见 `figures/phase25_t1_two_way_regime.png`；详见 `docs/phase25_t1_two_way_coupling.md`。
 
+## I6 最小通道化下界四轮探索（v0.10.0 新增）
+
+> 以下为 Phase 19 候选方向 I6 的独立探索性数值小试，不属于主工作论文 Phase 1–25 的已审计数字体系；所有结果均为未标定降阶模型，不是天然矿床预测。
+
+- **第一轮（参数扫描）**：108 组合 × 25 点时间扫描；插值峰值的最大下游半段产率 $Y_{\max}=0.2985$–$0.6807$、最优有效停留时间 $T_{\mathrm{eff}}=951$–$1.046\times10^7$ s、达到 $Y^\star=0.10$ 所需最小快速流比例 $f_{\mathrm{fast,min}}=0.1469$–$0.3350$；详见 `i6_channelization_bound/README.md`。
+- **第二轮（无量纲塌缩）**：引入 $t_B$、$v_0$、$\\Pi_H=H/(v_0t_B)$、$\\tau=t/t_B$，得到按 $D_f$ 分族的峰值主曲线与同 $\\Pi_H$ 不变性；详见 `i6_channelization_bound/SCALING.md`。
+- **第三轮（剪切与路径长度）**：$G=0.1$–$10^4$ s$^{-1}$；用 $\\Gamma=G\\mu r_0^3/(k_BT)$ 拟合 $\\tau_{\\mathrm{opt}}/\\tau_{\\mathrm{opt},0}=1/(1+(X/5.13)^{0.913})$（$R^2=0.991$），得到长度—开度判据 $L^*/b=Gt_{\\mathrm{opt}}^*$；基准 $\phi$ 下 $L^*/b=66.4$–$7.96\\times10^9$（随 $G$ 变化）；详见 `i6_channelization_bound/SHEAR_LENGTH.md`。
+- **第四轮（二维 Darcy + 再悬浮/永久埋藏，检验核心证伪条件）**：在 Phase 6 网格上求解开放断层稳态 Darcy 场并按 Phase 6 $q_{\\mathrm{mid}}$ 缩放，追踪 11 条流线（$T_{2D}=1.78\\times10^{10}$–$4.20\\times10^{11}$ s）；用质量守恒顶箱 48 分箱聚集模型与准稳态汇 $k_{\\mathrm{eff}}=f_{\\mathrm{perm}}v_s/H=\\lambda v_s$ 扫描 $\\lambda$。**无再悬浮时最大下游半段产率仅 $2.77\\times10^{-11}$（数值为零），I6 成立；允许可逆再悬浮时 $D_f=2$ 全部孔隙度可达约 0.195–0.199，$D_f=3$ 仅在短输运时间端约 0.195（$\\phi=0.05$ 约 0.065），核心证伪条件在极低 $f_{\\mathrm{perm}}$ 参数域被满足**（$H=1$ mm 需 $f_{\\mathrm{perm}}\\sim10^{-11}$–$10^{-10}$）。因此 I6 收窄为条件性下界：仅在不可逆/弱再悬浮下要求通道化。天然脉系 $L/b$ 对比（Poshan/El Hilo 窄脉约 $2\\times10^4$–$5\\times10^5$；Caylloma/Osilo 宽脉约 40–$5\\times10^3$）与条带厚度量级相容，但条带间距不被 I6 约束。详见 `i6_channelization_bound/round4_2d_resuspension/ROUND4_2D_RESUSPENSION.md` 与图 `i6_channelization_bound/round4_2d_resuspension/figures/round4_2d_resuspension.png`。
+
 ## 复现
 
 ```bash
@@ -303,16 +314,24 @@ python src/run_phase25.py
 python src/plot_phase25.py
 python -m pytest tests -q
 python src/audit_manuscript.py
+
+# I6 四轮探索（v0.10.0 新增）
+cd i6_channelization_bound
+python plot_pilot_i6.py
+python scaling_i6.py && python plot_scaling_i6.py
+python analyze_shear_i6.py && python plot_shear_i6.py
+cd round4_2d_resuspension
+python verify_round4.py && python plot_round4.py   # run_2d_resuspension.py 约 9 分钟
 ```
 
 另可用 Pandoc 由 `MANUSCRIPT.md` 重建 `build/paper.docx`，再用 Word/LibreOffice 转为 PDF。
 
 ## 引用与许可
 
-- 预印本 DOI（最新同步版 v0.9.1）：`10.5281/zenodo.25344403`（concept DOI 为 `10.5281/zenodo.25247590`）
-- 上一版本 DOI（v0.8.0）：`10.5281/zenodo.25250636`
-- GitHub Release：`https://github.com/beici-dev/ore-aggregation/releases/tag/v0.9.0`
-- Zenodo 记录：`https://zenodo.org/records/25344403`
+- 预印本 DOI（最新同步版 v0.10.0）：`10.5281/zenodo.25364382`（concept DOI 为 `10.5281/zenodo.25247590`）
+- 上一版本 DOI（v0.9.1）：`10.5281/zenodo.25344403`；v0.9.0：`10.5281/zenodo.25332415`；v0.8.0：`10.5281/zenodo.25250636`
+- GitHub Release：`https://github.com/beici-dev/ore-aggregation/releases/tag/v0.10.0`
+- Zenodo 记录：`https://zenodo.org/records/25364382`
 - 引用信息见 `CITATION.cff`。
 - 许可：MIT（见 `LICENSE`）；第三方文献元数据/引文摘录说明见 `NOTICE`。
 - 工作论文 PDF：`build/paper.pdf`；可编辑稿：`build/paper.docx`。
@@ -323,3 +342,4 @@ python src/audit_manuscript.py
 2. 用实验 ξ 电位/聚集数据标定 DLVO 与 $\alpha$，替换示例参数并做基于观测分布的概率不确定性传播；
 3. 对 Phase 7/10 的桥接与观测判据做独立检验：局部快速路径长度（约 $10^2$–$10^3$ m）、通道化流速、局部阀周期、再悬浮/截留高度；
 4. 采用 ≥192 分箱或自适应离散并升级为裂隙尺度流动—颗粒输运—局部沉积触发模型；在外部验证前保持工作论文与探索性结果定位，不将模型结果表述为已证实的成矿机制。
+5. I6 第四轮已把绝对下界收窄为条件性下界：下一步用实验/天然观测约束 $k_r$、$k_b$、$H$ 与天然水力开度，并把 Phase 6 瞬态阀循环与再悬浮/埋藏方程显式耦合。
